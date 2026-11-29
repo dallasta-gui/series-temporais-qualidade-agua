@@ -1,0 +1,21 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Cópia de segurança local dos notebooks originais
+_original/
+
+# Resultados pesados (são regenerados pelos notebooks)
+resultados/**/*.pkl
+resultados/previsao/modelos_autogluon/
+resultados/imputacao/EF*.csv
+resultados/previsao/previsoes_teste_*.csv
+resultados/validacao_imputacao/resultados_*.csv
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

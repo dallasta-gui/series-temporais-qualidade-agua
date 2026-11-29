@@ -1,0 +1,31 @@
+Estação;Variável;Valores válidos;Abaixo do mínimo;Acima do máximo;Total marcado;% marcado;Menor valor;Maior valor
+EF01;Oxigênio dissolvido;83512;0;0;0;0,0;0,04;8,89
+EF01;Condutividade elétrica;81192;0;0;0;0,0;26,2;179,25
+EF01;pH;81457;1;0;1;0,0012276415777649557;3,69;8,21
+EF01;Temperatura da água;84780;0;0;0;0,0;12,23;29,37
+EF01;Turbidez;82574;0;0;0;0,0;0,13;224,31
+EF02;Oxigênio dissolvido;67624;131;0;131;0,1937182065538862;-0,14;8,98
+EF02;Condutividade elétrica;64712;0;908;908;1,4031400667573248;161,46;18425,49
+EF02;pH;67078;0;0;0;0,0;6,29;7,77
+EF02;Temperatura da água;71535;0;0;0;0,0;16,03;30,11
+EF02;Turbidez;70167;18;72;90;0,12826542391722603;-0,86;1304,52
+EF03;Oxigênio dissolvido;71147;19;0;19;0,02670527218294517;-0,03;7,82
+EF03;Condutividade elétrica;70500;0;0;0;0,0;56,71;795,38
+EF03;pH;70806;0;0;0;0,0;5,73;9,54
+EF03;Temperatura da água;72118;0;0;0;0,0;16,22;31,48
+EF03;Turbidez;66445;2;161;163;0,2453156746181052;-114,17;3766,1
+EF06;Oxigênio dissolvido;82358;0;0;0;0,0;0,0;12,92
+EF06;Condutividade elétrica;82633;0;0;0;0,0;43,6;817,97
+EF06;pH;78942;0;0;0;0,0;5,04;9,0
+EF06;Temperatura da água;83328;0;0;0;0,0;15,2;32,22
+EF06;Turbidez;81206;0;47;47;0,05787749673669433;0,2;1392,25
+EF07;Oxigênio dissolvido;84193;0;0;0;0,0;0,03;11,98
+EF07;Condutividade elétrica;84544;0;0;0;0,0;76,99;166,98
+EF07;pH;83584;0;0;0;0,0;6,3;10,05
+EF07;Temperatura da água;84706;0;0;0;0,0;16,51;31,8
+EF07;Turbidez;82554;0;0;0;0,0;0,0;98,93
+EF08;Oxigênio dissolvido;79920;0;1039;1039;1,30005005005005;0,0;25,1
+EF08;Condutividade elétrica;78571;0;0;0;0,0;101,9;239,58
+EF08;pH;76022;0;69;69;0,09076320012627924;6,21;11,44
+EF08;Temperatura da água;80943;0;0;0;0,0;16,46;33,56
+EF08;Turbidez;79544;3;1;4;0,005028663381273258;-0,07;1033,33

@@ -1,0 +1,31 @@
+Estação;Variável;Avaliados;Constantes;% constante;Janela insuficiente;Não avaliados (CQ1)
+EF01;Oxigênio dissolvido;83121;0;0,0;391;0
+EF01;Condutividade elétrica;80640;180;0,22;552;0
+EF01;pH;80973;0;0,0;483;1
+EF01;Temperatura da água;84458;0;0,0;322;0
+EF01;Turbidez;82074;290;0,35;500;0
+EF02;Oxigênio dissolvido;66025;14975;22,68;1468;131
+EF02;Condutividade elétrica;62261;86;0,14;1543;908
+EF02;pH;65796;6;0,01;1282;0
+EF02;Temperatura da água;70375;0;0,0;1160;0
+EF02;Turbidez;68599;3;0,0;1478;90
+EF03;Oxigênio dissolvido;69916;176;0,25;1212;19
+EF03;Condutividade elétrica;69226;11;0,02;1274;0
+EF03;pH;69614;0;0,0;1192;0
+EF03;Temperatura da água;71067;0;0,0;1051;0
+EF03;Turbidez;64522;0;0,0;1760;163
+EF06;Oxigênio dissolvido;81596;14;0,02;762;0
+EF06;Condutividade elétrica;81847;0;0,0;786;0
+EF06;pH;77782;0;0,0;1160;0
+EF06;Temperatura da água;82658;0;0,0;670;0
+EF06;Turbidez;80167;0;0,0;992;47
+EF07;Oxigênio dissolvido;83940;0;0,0;253;0
+EF07;Condutividade elétrica;84245;430;0,51;299;0
+EF07;pH;83239;52;0,06;345;0
+EF07;Temperatura da água;84453;0;0,0;253;0
+EF07;Turbidez;82117;74;0,09;437;0
+EF08;Oxigênio dissolvido;78093;23;0,03;788;1039
+EF08;Condutividade elétrica;77761;87;0,11;810;0
+EF08;pH;75281;444;0,59;672;69
+EF08;Temperatura da água;80386;174;0,22;557;0
+EF08;Turbidez;78937;21;0,03;603;4

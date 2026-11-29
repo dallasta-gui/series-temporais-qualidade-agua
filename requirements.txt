@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+scipy>=1.11
+statsmodels>=0.14
+prophet>=1.1.5
+joblib>=1.3
+numba>=0.58          # opcional: acelera o DTW
+autogluon.timeseries>=1.1   # só para 04_previsao.ipynb
+jupyter

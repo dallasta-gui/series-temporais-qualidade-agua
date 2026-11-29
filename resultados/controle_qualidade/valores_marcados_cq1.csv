@@ -1,0 +1,2472 @@
+Estação;Variável;Data;Valor;Marcação
+EF01;pH;2018-11-15 06:00:00;3,69;abaixo
+EF02;Oxigênio dissolvido;2026-01-14 07:00:00;-0,07;abaixo
+EF02;Oxigênio dissolvido;2026-01-14 08:00:00;-0,08;abaixo
+EF02;Oxigênio dissolvido;2026-01-14 09:00:00;-0,07;abaixo
+EF02;Oxigênio dissolvido;2026-01-14 10:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-14 11:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-14 12:00:00;-0,11;abaixo
+EF02;Oxigênio dissolvido;2026-01-16 02:00:00;-0,06;abaixo
+EF02;Oxigênio dissolvido;2026-01-16 04:00:00;-0,02;abaixo
+EF02;Oxigênio dissolvido;2026-01-16 05:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-16 06:00:00;-0,08;abaixo
+EF02;Oxigênio dissolvido;2026-01-16 14:00:00;-0,07;abaixo
+EF02;Oxigênio dissolvido;2026-01-16 15:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 05:00:00;-0,08;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 06:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 07:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 08:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 09:00:00;-0,03;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 11:00:00;-0,05;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 12:00:00;-0,09;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 13:00:00;-0,03;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 14:00:00;-0,05;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 15:00:00;-0,04;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 16:00:00;-0,05;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 17:00:00;-0,1;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 18:00:00;-0,11;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 19:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 20:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 21:00:00;-0,11;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 22:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-17 23:00:00;-0,11;abaixo
+EF02;Oxigênio dissolvido;2026-01-18 00:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-18 01:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-18 02:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-18 03:00:00;-0,11;abaixo
+EF02;Oxigênio dissolvido;2026-01-18 04:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-18 05:00:00;-0,14;abaixo
+EF02;Oxigênio dissolvido;2026-01-18 06:00:00;-0,14;abaixo
+EF02;Oxigênio dissolvido;2026-01-19 10:00:00;-0,04;abaixo
+EF02;Oxigênio dissolvido;2026-01-25 20:00:00;-0,03;abaixo
+EF02;Oxigênio dissolvido;2026-01-25 21:00:00;-0,07;abaixo
+EF02;Oxigênio dissolvido;2026-01-26 17:00:00;-0,07;abaixo
+EF02;Oxigênio dissolvido;2026-01-26 18:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-26 19:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-26 20:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-26 21:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-26 22:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-26 23:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-27 00:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-27 01:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-27 02:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-27 03:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-27 04:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-27 05:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-27 06:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-27 07:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-27 08:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-27 09:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-27 10:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-28 20:00:00;-0,05;abaixo
+EF02;Oxigênio dissolvido;2026-01-28 21:00:00;-0,09;abaixo
+EF02;Oxigênio dissolvido;2026-01-28 22:00:00;-0,09;abaixo
+EF02;Oxigênio dissolvido;2026-01-28 23:00:00;-0,1;abaixo
+EF02;Oxigênio dissolvido;2026-01-29 00:00:00;-0,09;abaixo
+EF02;Oxigênio dissolvido;2026-01-29 01:00:00;-0,09;abaixo
+EF02;Oxigênio dissolvido;2026-01-29 02:00:00;-0,05;abaixo
+EF02;Oxigênio dissolvido;2026-01-29 03:00:00;-0,02;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 02:00:00;-0,02;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 03:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 04:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 05:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 06:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 07:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 08:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 09:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 10:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 11:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 12:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 13:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 14:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 15:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 16:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 17:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 18:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 19:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 20:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 21:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 22:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-30 23:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-31 00:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-31 01:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-01-31 02:00:00;-0,14;abaixo
+EF02;Oxigênio dissolvido;2026-01-31 03:00:00;-0,14;abaixo
+EF02;Oxigênio dissolvido;2026-01-31 04:00:00;-0,14;abaixo
+EF02;Oxigênio dissolvido;2026-01-31 05:00:00;-0,14;abaixo
+EF02;Oxigênio dissolvido;2026-01-31 06:00:00;-0,14;abaixo
+EF02;Oxigênio dissolvido;2026-01-31 07:00:00;-0,14;abaixo
+EF02;Oxigênio dissolvido;2026-01-31 08:00:00;-0,14;abaixo
+EF02;Oxigênio dissolvido;2026-02-01 23:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 00:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 01:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 02:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 03:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 04:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 05:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 06:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 07:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 08:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 09:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 10:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 11:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 12:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 13:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 14:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 15:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 16:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 17:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 18:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 19:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 20:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 21:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 22:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-02 23:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-03 00:00:00;-0,13;abaixo
+EF02;Oxigênio dissolvido;2026-02-03 01:00:00;-0,12;abaixo
+EF02;Oxigênio dissolvido;2026-02-17 23:00:00;-0,02;abaixo
+EF02;Oxigênio dissolvido;2026-02-18 00:00:00;-0,03;abaixo
+EF02;Oxigênio dissolvido;2026-02-18 01:00:00;-0,02;abaixo
+EF02;Oxigênio dissolvido;2026-02-18 02:00:00;-0,02;abaixo
+EF02;Oxigênio dissolvido;2026-06-27 17:00:00;-0,01;abaixo
+EF02;Oxigênio dissolvido;2026-06-27 18:00:00;-0,01;abaixo
+EF02;Oxigênio dissolvido;2026-06-27 19:00:00;-0,02;abaixo
+EF02;Condutividade elétrica;2022-10-11 10:00:00;2972,92;acima
+EF02;Condutividade elétrica;2022-10-11 11:00:00;3208,33;acima
+EF02;Condutividade elétrica;2022-10-11 12:00:00;4365,42;acima
+EF02;Condutividade elétrica;2022-10-11 13:00:00;5536,12;acima
+EF02;Condutividade elétrica;2022-10-11 14:00:00;5729,03;acima
+EF02;Condutividade elétrica;2022-10-11 15:00:00;5770,37;acima
+EF02;Condutividade elétrica;2022-10-11 16:00:00;5753,3;acima
+EF02;Condutividade elétrica;2022-10-11 17:00:00;5577,52;acima
+EF02;Condutividade elétrica;2022-10-11 18:00:00;5583,73;acima
+EF02;Condutividade elétrica;2022-10-11 19:00:00;5422,06;acima
+EF02;Condutividade elétrica;2022-10-11 20:00:00;5418,88;acima
+EF02;Condutividade elétrica;2022-10-11 21:00:00;5467,12;acima
+EF02;Condutividade elétrica;2022-10-11 22:00:00;5395,21;acima
+EF02;Condutividade elétrica;2022-10-11 23:00:00;5444,01;acima
+EF02;Condutividade elétrica;2022-10-12 00:00:00;5425,97;acima
+EF02;Condutividade elétrica;2022-10-12 01:00:00;5384,72;acima
+EF02;Condutividade elétrica;2022-10-12 02:00:00;5423,54;acima
+EF02;Condutividade elétrica;2022-10-12 03:00:00;5496,73;acima
+EF02;Condutividade elétrica;2022-10-12 04:00:00;5445,22;acima
+EF02;Condutividade elétrica;2022-10-12 05:00:00;5437,32;acima
+EF02;Condutividade elétrica;2022-10-12 06:00:00;5557,06;acima
+EF02;Condutividade elétrica;2022-10-12 07:00:00;5611,07;acima
+EF02;Condutividade elétrica;2022-10-12 08:00:00;5704,85;acima
+EF02;Condutividade elétrica;2022-10-12 09:00:00;5760,93;acima
+EF02;Condutividade elétrica;2022-10-12 10:00:00;5828,33;acima
+EF02;Condutividade elétrica;2022-10-12 11:00:00;5917,38;acima
+EF02;Condutividade elétrica;2022-10-12 12:00:00;6009,56;acima
+EF02;Condutividade elétrica;2022-10-12 13:00:00;6068,89;acima
+EF02;Condutividade elétrica;2022-10-12 14:00:00;6098,73;acima
+EF02;Condutividade elétrica;2022-10-12 15:00:00;6096,47;acima
+EF02;Condutividade elétrica;2022-10-12 16:00:00;6120,18;acima
+EF02;Condutividade elétrica;2022-10-12 17:00:00;6162,76;acima
+EF02;Condutividade elétrica;2022-10-12 18:00:00;6134,37;acima
+EF02;Condutividade elétrica;2022-10-12 19:00:00;6286,94;acima
+EF02;Condutividade elétrica;2022-10-12 20:00:00;6424,64;acima
+EF02;Condutividade elétrica;2022-10-12 21:00:00;6493,07;acima
+EF02;Condutividade elétrica;2022-10-12 22:00:00;6638,6;acima
+EF02;Condutividade elétrica;2022-10-12 23:00:00;6682,81;acima
+EF02;Condutividade elétrica;2022-10-13 00:00:00;6616,62;acima
+EF02;Condutividade elétrica;2022-10-13 01:00:00;6595,23;acima
+EF02;Condutividade elétrica;2022-10-13 02:00:00;6611,71;acima
+EF02;Condutividade elétrica;2022-10-13 03:00:00;6674,7;acima
+EF02;Condutividade elétrica;2022-10-13 04:00:00;6734,55;acima
+EF02;Condutividade elétrica;2022-10-13 05:00:00;6765,86;acima
+EF02;Condutividade elétrica;2022-10-13 06:00:00;6864,42;acima
+EF02;Condutividade elétrica;2022-10-13 07:00:00;6887,51;acima
+EF02;Condutividade elétrica;2022-10-13 08:00:00;6588,29;acima
+EF02;Condutividade elétrica;2022-10-13 09:00:00;6428,65;acima
+EF02;Condutividade elétrica;2022-10-13 10:00:00;6500,67;acima
+EF02;Condutividade elétrica;2022-10-13 11:00:00;6357,13;acima
+EF02;Condutividade elétrica;2022-10-13 12:00:00;6237,25;acima
+EF02;Condutividade elétrica;2022-10-13 13:00:00;5827,09;acima
+EF02;Condutividade elétrica;2022-10-13 14:00:00;5816,77;acima
+EF02;Condutividade elétrica;2022-10-13 15:00:00;5755,62;acima
+EF02;Condutividade elétrica;2022-10-13 16:00:00;5879,72;acima
+EF02;Condutividade elétrica;2022-10-13 17:00:00;5979,89;acima
+EF02;Condutividade elétrica;2022-10-13 18:00:00;5806,07;acima
+EF02;Condutividade elétrica;2022-10-13 19:00:00;5681,33;acima
+EF02;Condutividade elétrica;2022-10-13 20:00:00;6150,23;acima
+EF02;Condutividade elétrica;2022-10-13 21:00:00;6354,93;acima
+EF02;Condutividade elétrica;2022-10-13 22:00:00;6251,64;acima
+EF02;Condutividade elétrica;2022-10-13 23:00:00;6022,45;acima
+EF02;Condutividade elétrica;2022-10-14 00:00:00;5947,19;acima
+EF02;Condutividade elétrica;2022-10-14 01:00:00;5863,8;acima
+EF02;Condutividade elétrica;2022-10-14 02:00:00;5870,85;acima
+EF02;Condutividade elétrica;2022-10-14 03:00:00;6054,99;acima
+EF02;Condutividade elétrica;2022-10-14 04:00:00;6135,64;acima
+EF02;Condutividade elétrica;2022-10-14 05:00:00;6138,28;acima
+EF02;Condutividade elétrica;2022-10-14 06:00:00;6125,51;acima
+EF02;Condutividade elétrica;2022-10-14 07:00:00;6257,6;acima
+EF02;Condutividade elétrica;2022-10-14 08:00:00;6206,53;acima
+EF02;Condutividade elétrica;2022-10-14 09:00:00;6274,73;acima
+EF02;Condutividade elétrica;2022-10-14 10:00:00;6301,88;acima
+EF02;Condutividade elétrica;2022-10-14 11:00:00;6379,52;acima
+EF02;Condutividade elétrica;2022-10-14 12:00:00;6562,36;acima
+EF02;Condutividade elétrica;2022-10-14 13:00:00;6681,82;acima
+EF02;Condutividade elétrica;2022-10-14 14:00:00;6814,75;acima
+EF02;Condutividade elétrica;2022-10-14 15:00:00;6894,99;acima
+EF02;Condutividade elétrica;2022-10-14 16:00:00;7199,37;acima
+EF02;Condutividade elétrica;2022-10-14 17:00:00;8816,53;acima
+EF02;Condutividade elétrica;2022-10-14 18:00:00;9673,73;acima
+EF02;Condutividade elétrica;2022-10-14 19:00:00;10362,1;acima
+EF02;Condutividade elétrica;2022-10-14 20:00:00;10605,11;acima
+EF02;Condutividade elétrica;2022-10-14 21:00:00;10701,35;acima
+EF02;Condutividade elétrica;2022-10-14 22:00:00;10459,68;acima
+EF02;Condutividade elétrica;2022-10-14 23:00:00;10625,77;acima
+EF02;Condutividade elétrica;2022-10-15 00:00:00;10726,82;acima
+EF02;Condutividade elétrica;2022-10-15 01:00:00;10878,02;acima
+EF02;Condutividade elétrica;2022-10-15 02:00:00;10956,83;acima
+EF02;Condutividade elétrica;2022-10-15 03:00:00;11038,2;acima
+EF02;Condutividade elétrica;2022-10-15 04:00:00;11013,65;acima
+EF02;Condutividade elétrica;2022-10-15 05:00:00;10824,07;acima
+EF02;Condutividade elétrica;2022-10-15 06:00:00;10664,43;acima
+EF02;Condutividade elétrica;2022-10-15 07:00:00;10692,37;acima
+EF02;Condutividade elétrica;2022-10-15 08:00:00;10705,27;acima
+EF02;Condutividade elétrica;2022-10-15 09:00:00;10490,44;acima
+EF02;Condutividade elétrica;2022-10-15 10:00:00;10593,41;acima
+EF02;Condutividade elétrica;2022-10-15 11:00:00;10585,31;acima
+EF02;Condutividade elétrica;2022-10-15 12:00:00;10316,19;acima
+EF02;Condutividade elétrica;2022-10-15 13:00:00;10460,73;acima
+EF02;Condutividade elétrica;2022-10-15 14:00:00;10759,52;acima
+EF02;Condutividade elétrica;2022-10-15 15:00:00;10806,12;acima
+EF02;Condutividade elétrica;2022-10-15 16:00:00;10779,53;acima
+EF02;Condutividade elétrica;2022-10-15 17:00:00;10969,7;acima
+EF02;Condutividade elétrica;2022-10-15 18:00:00;11147,75;acima
+EF02;Condutividade elétrica;2022-10-15 19:00:00;10766,49;acima
+EF02;Condutividade elétrica;2022-10-15 20:00:00;10844,6;acima
+EF02;Condutividade elétrica;2022-10-15 21:00:00;11386,1;acima
+EF02;Condutividade elétrica;2022-10-15 22:00:00;11335,64;acima
+EF02;Condutividade elétrica;2022-10-15 23:00:00;11404,23;acima
+EF02;Condutividade elétrica;2022-10-16 00:00:00;11440,31;acima
+EF02;Condutividade elétrica;2022-10-16 01:00:00;11428,95;acima
+EF02;Condutividade elétrica;2022-10-16 02:00:00;11350,88;acima
+EF02;Condutividade elétrica;2022-10-16 03:00:00;11194,35;acima
+EF02;Condutividade elétrica;2022-10-16 04:00:00;11067,82;acima
+EF02;Condutividade elétrica;2022-10-16 05:00:00;10925,04;acima
+EF02;Condutividade elétrica;2022-10-16 06:00:00;10930,17;acima
+EF02;Condutividade elétrica;2022-10-16 07:00:00;10943,27;acima
+EF02;Condutividade elétrica;2022-10-16 08:00:00;10981,46;acima
+EF02;Condutividade elétrica;2022-10-16 09:00:00;10942,31;acima
+EF02;Condutividade elétrica;2022-10-16 10:00:00;11042,19;acima
+EF02;Condutividade elétrica;2022-10-16 11:00:00;11126,08;acima
+EF02;Condutividade elétrica;2022-10-16 12:00:00;11124,21;acima
+EF02;Condutividade elétrica;2022-10-16 13:00:00;11159,6;acima
+EF02;Condutividade elétrica;2022-10-16 14:00:00;11114,02;acima
+EF02;Condutividade elétrica;2022-10-16 15:00:00;11029,59;acima
+EF02;Condutividade elétrica;2022-10-16 16:00:00;11057,62;acima
+EF02;Condutividade elétrica;2022-10-16 17:00:00;11161,6;acima
+EF02;Condutividade elétrica;2022-10-16 18:00:00;11132,24;acima
+EF02;Condutividade elétrica;2022-10-16 19:00:00;11292,87;acima
+EF02;Condutividade elétrica;2022-10-16 20:00:00;11471,26;acima
+EF02;Condutividade elétrica;2022-10-16 21:00:00;11468,9;acima
+EF02;Condutividade elétrica;2022-10-16 22:00:00;11444,17;acima
+EF02;Condutividade elétrica;2022-10-16 23:00:00;11459,73;acima
+EF02;Condutividade elétrica;2022-10-17 00:00:00;11347,07;acima
+EF02;Condutividade elétrica;2022-10-17 01:00:00;11195,38;acima
+EF02;Condutividade elétrica;2022-10-17 02:00:00;11262,81;acima
+EF02;Condutividade elétrica;2022-10-17 03:00:00;11138,79;acima
+EF02;Condutividade elétrica;2022-10-17 04:00:00;11409,55;acima
+EF02;Condutividade elétrica;2022-10-17 05:00:00;11549,2;acima
+EF02;Condutividade elétrica;2022-10-17 06:00:00;11606,85;acima
+EF02;Condutividade elétrica;2022-10-17 07:00:00;11508,84;acima
+EF02;Condutividade elétrica;2022-10-17 08:00:00;11405,16;acima
+EF02;Condutividade elétrica;2022-10-17 09:00:00;11490,52;acima
+EF02;Condutividade elétrica;2022-10-17 10:00:00;11356,52;acima
+EF02;Condutividade elétrica;2022-10-17 11:00:00;10872,54;acima
+EF02;Condutividade elétrica;2022-10-17 12:00:00;10749,68;acima
+EF02;Condutividade elétrica;2022-10-17 13:00:00;10774,02;acima
+EF02;Condutividade elétrica;2022-10-17 14:00:00;10811,09;acima
+EF02;Condutividade elétrica;2022-10-17 15:00:00;10730,3;acima
+EF02;Condutividade elétrica;2022-10-17 16:00:00;10619,62;acima
+EF02;Condutividade elétrica;2022-10-17 17:00:00;10531,1;acima
+EF02;Condutividade elétrica;2022-10-17 18:00:00;10855,26;acima
+EF02;Condutividade elétrica;2022-10-17 19:00:00;11091,96;acima
+EF02;Condutividade elétrica;2022-10-17 20:00:00;10952,1;acima
+EF02;Condutividade elétrica;2022-10-17 21:00:00;11064,61;acima
+EF02;Condutividade elétrica;2022-10-17 22:00:00;11143,22;acima
+EF02;Condutividade elétrica;2022-10-17 23:00:00;10962,03;acima
+EF02;Condutividade elétrica;2022-10-18 00:00:00;10957,79;acima
+EF02;Condutividade elétrica;2022-10-18 01:00:00;10983,51;acima
+EF02;Condutividade elétrica;2022-10-18 02:00:00;10942,46;acima
+EF02;Condutividade elétrica;2022-10-18 03:00:00;10879,51;acima
+EF02;Condutividade elétrica;2022-10-18 04:00:00;10685,06;acima
+EF02;Condutividade elétrica;2022-10-18 05:00:00;10513,49;acima
+EF02;Condutividade elétrica;2022-10-18 06:00:00;10462,78;acima
+EF02;Condutividade elétrica;2022-10-18 07:00:00;10227,9;acima
+EF02;Condutividade elétrica;2022-10-18 08:00:00;10923,18;acima
+EF02;Condutividade elétrica;2022-10-18 09:00:00;11366,12;acima
+EF02;Condutividade elétrica;2022-10-18 10:00:00;12156,23;acima
+EF02;Condutividade elétrica;2022-10-18 11:00:00;12007,71;acima
+EF02;Condutividade elétrica;2022-10-18 12:00:00;11920,93;acima
+EF02;Condutividade elétrica;2022-10-18 13:00:00;11782,13;acima
+EF02;Condutividade elétrica;2022-10-18 14:00:00;11639,52;acima
+EF02;Condutividade elétrica;2022-10-18 15:00:00;11490,59;acima
+EF02;Condutividade elétrica;2022-10-18 16:00:00;11270,27;acima
+EF02;Condutividade elétrica;2022-10-18 17:00:00;11021,58;acima
+EF02;Condutividade elétrica;2022-10-18 18:00:00;10850,87;acima
+EF02;Condutividade elétrica;2022-10-18 19:00:00;11387,9;acima
+EF02;Condutividade elétrica;2022-10-18 20:00:00;11976,71;acima
+EF02;Condutividade elétrica;2022-10-18 21:00:00;11782,7;acima
+EF02;Condutividade elétrica;2022-10-18 22:00:00;11515,48;acima
+EF02;Condutividade elétrica;2022-10-18 23:00:00;11100,77;acima
+EF02;Condutividade elétrica;2022-10-19 00:00:00;10890,69;acima
+EF02;Condutividade elétrica;2022-10-19 01:00:00;10735,24;acima
+EF02;Condutividade elétrica;2022-10-19 02:00:00;10531,1;acima
+EF02;Condutividade elétrica;2022-10-19 03:00:00;10406,7;acima
+EF02;Condutividade elétrica;2022-10-19 04:00:00;10283,81;acima
+EF02;Condutividade elétrica;2022-10-19 05:00:00;10121,88;acima
+EF02;Condutividade elétrica;2022-10-19 06:00:00;9746,98;acima
+EF02;Condutividade elétrica;2022-10-19 07:00:00;9565,41;acima
+EF02;Condutividade elétrica;2022-10-19 08:00:00;9486,04;acima
+EF02;Condutividade elétrica;2022-10-19 09:00:00;9399,29;acima
+EF02;Condutividade elétrica;2022-10-19 10:00:00;9247,09;acima
+EF02;Condutividade elétrica;2022-10-19 11:00:00;9169,17;acima
+EF02;Condutividade elétrica;2022-10-19 12:00:00;8967,24;acima
+EF02;Condutividade elétrica;2022-10-19 13:00:00;8889,61;acima
+EF02;Condutividade elétrica;2022-10-19 14:00:00;8806,02;acima
+EF02;Condutividade elétrica;2022-10-19 15:00:00;8618,37;acima
+EF02;Condutividade elétrica;2022-10-19 16:00:00;8518,27;acima
+EF02;Condutividade elétrica;2022-10-19 17:00:00;8967,38;acima
+EF02;Condutividade elétrica;2022-10-19 18:00:00;8844,31;acima
+EF02;Condutividade elétrica;2022-10-19 19:00:00;8653,07;acima
+EF02;Condutividade elétrica;2022-10-19 20:00:00;8591,35;acima
+EF02;Condutividade elétrica;2022-10-19 21:00:00;8385,06;acima
+EF02;Condutividade elétrica;2022-10-19 22:00:00;8187,38;acima
+EF02;Condutividade elétrica;2022-10-19 23:00:00;8180,77;acima
+EF02;Condutividade elétrica;2022-10-20 00:00:00;7944,69;acima
+EF02;Condutividade elétrica;2022-10-20 01:00:00;7924,55;acima
+EF02;Condutividade elétrica;2022-10-20 02:00:00;7858,8;acima
+EF02;Condutividade elétrica;2022-10-20 03:00:00;7836,37;acima
+EF02;Condutividade elétrica;2022-10-20 04:00:00;7696,95;acima
+EF02;Condutividade elétrica;2022-10-20 05:00:00;7436,77;acima
+EF02;Condutividade elétrica;2022-10-20 06:00:00;7521,95;acima
+EF02;Condutividade elétrica;2022-10-20 07:00:00;7473,06;acima
+EF02;Condutividade elétrica;2022-10-20 08:00:00;7550,25;acima
+EF02;Condutividade elétrica;2022-10-20 09:00:00;7430,39;acima
+EF02;Condutividade elétrica;2022-10-20 10:00:00;7183,71;acima
+EF02;Condutividade elétrica;2022-10-20 11:00:00;7106,72;acima
+EF02;Condutividade elétrica;2022-10-20 12:00:00;6893,23;acima
+EF02;Condutividade elétrica;2022-10-20 13:00:00;6767,07;acima
+EF02;Condutividade elétrica;2022-10-20 14:00:00;6300,57;acima
+EF02;Condutividade elétrica;2022-10-20 15:00:00;5203,69;acima
+EF02;Condutividade elétrica;2022-10-20 16:00:00;5302,83;acima
+EF02;Condutividade elétrica;2022-10-20 17:00:00;4894,08;acima
+EF02;Condutividade elétrica;2022-10-20 18:00:00;4474,49;acima
+EF02;Condutividade elétrica;2022-10-20 19:00:00;4755,82;acima
+EF02;Condutividade elétrica;2022-10-20 20:00:00;4354,96;acima
+EF02;Condutividade elétrica;2022-10-20 21:00:00;3735,08;acima
+EF02;Condutividade elétrica;2022-10-20 22:00:00;3755,07;acima
+EF02;Condutividade elétrica;2022-10-20 23:00:00;5312,27;acima
+EF02;Condutividade elétrica;2022-10-21 00:00:00;5904,61;acima
+EF02;Condutividade elétrica;2022-10-21 01:00:00;5852,87;acima
+EF02;Condutividade elétrica;2022-10-21 02:00:00;5984,88;acima
+EF02;Condutividade elétrica;2022-10-21 03:00:00;7093,52;acima
+EF02;Condutividade elétrica;2022-10-21 04:00:00;8011,5;acima
+EF02;Condutividade elétrica;2022-10-21 07:00:00;7588,4;acima
+EF02;Condutividade elétrica;2022-10-21 08:00:00;7644,38;acima
+EF02;Condutividade elétrica;2022-10-21 09:00:00;7861,5;acima
+EF02;Condutividade elétrica;2022-10-21 10:00:00;7776,82;acima
+EF02;Condutividade elétrica;2022-10-21 11:00:00;7643,42;acima
+EF02;Condutividade elétrica;2022-10-21 12:00:00;7496,64;acima
+EF02;Condutividade elétrica;2022-10-21 13:00:00;7395,46;acima
+EF02;Condutividade elétrica;2022-10-21 14:00:00;7259,31;acima
+EF02;Condutividade elétrica;2022-10-21 15:00:00;7124,13;acima
+EF02;Condutividade elétrica;2022-10-21 16:00:00;6798,95;acima
+EF02;Condutividade elétrica;2022-10-21 17:00:00;5987,69;acima
+EF02;Condutividade elétrica;2022-10-21 18:00:00;8862,63;acima
+EF02;Condutividade elétrica;2022-10-21 19:00:00;11185,73;acima
+EF02;Condutividade elétrica;2022-10-21 20:00:00;11043,5;acima
+EF02;Condutividade elétrica;2022-10-21 21:00:00;10903,62;acima
+EF02;Condutividade elétrica;2022-10-21 22:00:00;10785,48;acima
+EF02;Condutividade elétrica;2022-10-21 23:00:00;10443,08;acima
+EF02;Condutividade elétrica;2022-10-22 00:00:00;10177,74;acima
+EF02;Condutividade elétrica;2022-10-22 01:00:00;10116,65;acima
+EF02;Condutividade elétrica;2022-10-22 02:00:00;9988,36;acima
+EF02;Condutividade elétrica;2022-10-22 03:00:00;10160,57;acima
+EF02;Condutividade elétrica;2022-10-22 04:00:00;10059,07;acima
+EF02;Condutividade elétrica;2022-10-22 05:00:00;9926,21;acima
+EF02;Condutividade elétrica;2022-10-22 06:00:00;9983,93;acima
+EF02;Condutividade elétrica;2022-10-22 07:00:00;9840,68;acima
+EF02;Condutividade elétrica;2022-10-22 08:00:00;9773,72;acima
+EF02;Condutividade elétrica;2022-10-22 09:00:00;9632,61;acima
+EF02;Condutividade elétrica;2022-10-22 10:00:00;9703,68;acima
+EF02;Condutividade elétrica;2022-10-22 11:00:00;9856,61;acima
+EF02;Condutividade elétrica;2022-10-22 12:00:00;9839,19;acima
+EF02;Condutividade elétrica;2022-10-22 13:00:00;9916,5;acima
+EF02;Condutividade elétrica;2022-10-22 14:00:00;9817,28;acima
+EF02;Condutividade elétrica;2022-10-22 15:00:00;9622,4;acima
+EF02;Condutividade elétrica;2022-10-22 16:00:00;9395,72;acima
+EF02;Condutividade elétrica;2022-10-22 17:00:00;9526,21;acima
+EF02;Condutividade elétrica;2022-10-22 18:00:00;9923,52;acima
+EF02;Condutividade elétrica;2022-10-22 19:00:00;9813,61;acima
+EF02;Condutividade elétrica;2022-10-22 20:00:00;9580,82;acima
+EF02;Condutividade elétrica;2022-10-22 21:00:00;9196,43;acima
+EF02;Condutividade elétrica;2022-10-22 22:00:00;8720,59;acima
+EF02;Condutividade elétrica;2022-10-22 23:00:00;8825,61;acima
+EF02;Condutividade elétrica;2022-10-23 00:00:00;9469,19;acima
+EF02;Condutividade elétrica;2022-10-23 01:00:00;8996,81;acima
+EF02;Condutividade elétrica;2022-10-23 02:00:00;8448,98;acima
+EF02;Condutividade elétrica;2022-10-23 03:00:00;8343,43;acima
+EF02;Condutividade elétrica;2022-10-23 04:00:00;8459,07;acima
+EF02;Condutividade elétrica;2022-10-23 05:00:00;9442,5;acima
+EF02;Condutividade elétrica;2022-10-23 06:00:00;9642,53;acima
+EF02;Condutividade elétrica;2022-10-23 07:00:00;8994,28;acima
+EF02;Condutividade elétrica;2022-10-23 08:00:00;8589,26;acima
+EF02;Condutividade elétrica;2022-10-23 09:00:00;7877,38;acima
+EF02;Condutividade elétrica;2022-10-23 10:00:00;7412,89;acima
+EF02;Condutividade elétrica;2022-10-23 11:00:00;7417,47;acima
+EF02;Condutividade elétrica;2022-10-23 12:00:00;7401,55;acima
+EF02;Condutividade elétrica;2022-10-23 19:00:00;10727,96;acima
+EF02;Condutividade elétrica;2022-10-23 20:00:00;10513,82;acima
+EF02;Condutividade elétrica;2022-10-23 21:00:00;10354,67;acima
+EF02;Condutividade elétrica;2022-10-23 22:00:00;10281,21;acima
+EF02;Condutividade elétrica;2022-10-23 23:00:00;10161,68;acima
+EF02;Condutividade elétrica;2022-10-24 00:00:00;9924,2;acima
+EF02;Condutividade elétrica;2022-10-24 01:00:00;9764,78;acima
+EF02;Condutividade elétrica;2022-10-24 02:00:00;9759,33;acima
+EF02;Condutividade elétrica;2022-10-24 03:00:00;9629,83;acima
+EF02;Condutividade elétrica;2022-10-24 04:00:00;9457,33;acima
+EF02;Condutividade elétrica;2022-10-24 05:00:00;9202,84;acima
+EF02;Condutividade elétrica;2022-10-24 06:00:00;8980,02;acima
+EF02;Condutividade elétrica;2022-10-24 07:00:00;8719,3;acima
+EF02;Condutividade elétrica;2022-10-24 08:00:00;8488,08;acima
+EF02;Condutividade elétrica;2022-10-24 09:00:00;8305,74;acima
+EF02;Condutividade elétrica;2022-10-24 10:00:00;8225,51;acima
+EF02;Condutividade elétrica;2022-10-24 11:00:00;8056,94;acima
+EF02;Condutividade elétrica;2022-10-24 12:00:00;7941,53;acima
+EF02;Condutividade elétrica;2022-10-24 13:00:00;7879,39;acima
+EF02;Condutividade elétrica;2022-10-24 14:00:00;7539,57;acima
+EF02;Condutividade elétrica;2022-10-24 15:00:00;7191,26;acima
+EF02;Condutividade elétrica;2022-10-24 16:00:00;6846,58;acima
+EF02;Condutividade elétrica;2022-10-24 17:00:00;6743,86;acima
+EF02;Condutividade elétrica;2022-10-24 18:00:00;6820,99;acima
+EF02;Condutividade elétrica;2022-10-24 19:00:00;6650,03;acima
+EF02;Condutividade elétrica;2022-10-24 20:00:00;6520,36;acima
+EF02;Condutividade elétrica;2022-10-24 21:00:00;6372,93;acima
+EF02;Condutividade elétrica;2022-10-24 22:00:00;6060,09;acima
+EF02;Condutividade elétrica;2022-10-24 23:00:00;6031,2;acima
+EF02;Condutividade elétrica;2022-10-25 00:00:00;6012,47;acima
+EF02;Condutividade elétrica;2022-10-25 01:00:00;6020,88;acima
+EF02;Condutividade elétrica;2022-10-25 02:00:00;6087,13;acima
+EF02;Condutividade elétrica;2022-10-25 03:00:00;6017,64;acima
+EF02;Condutividade elétrica;2022-10-25 04:00:00;6085,23;acima
+EF02;Condutividade elétrica;2022-10-25 05:00:00;6036,88;acima
+EF02;Condutividade elétrica;2022-10-25 06:00:00;6020,14;acima
+EF02;Condutividade elétrica;2022-10-25 07:00:00;6012,17;acima
+EF02;Condutividade elétrica;2022-10-25 08:00:00;5846,72;acima
+EF02;Condutividade elétrica;2022-10-25 09:00:00;5753,67;acima
+EF02;Condutividade elétrica;2022-10-25 10:00:00;5682,9;acima
+EF02;Condutividade elétrica;2022-10-25 11:00:00;5725,0;acima
+EF02;Condutividade elétrica;2022-10-25 12:00:00;5710,97;acima
+EF02;Condutividade elétrica;2022-10-25 13:00:00;5739,63;acima
+EF02;Condutividade elétrica;2022-10-25 14:00:00;5696,28;acima
+EF02;Condutividade elétrica;2022-10-25 15:00:00;5704,87;acima
+EF02;Condutividade elétrica;2022-10-25 16:00:00;5587,56;acima
+EF02;Condutividade elétrica;2022-10-25 17:00:00;5639,43;acima
+EF02;Condutividade elétrica;2022-10-25 18:00:00;5609,47;acima
+EF02;Condutividade elétrica;2022-10-25 19:00:00;5656,34;acima
+EF02;Condutividade elétrica;2022-10-25 20:00:00;5861,76;acima
+EF02;Condutividade elétrica;2022-10-25 21:00:00;5972,96;acima
+EF02;Condutividade elétrica;2022-10-25 22:00:00;6010,32;acima
+EF02;Condutividade elétrica;2022-10-25 23:00:00;6016,47;acima
+EF02;Condutividade elétrica;2022-10-26 00:00:00;5952,05;acima
+EF02;Condutividade elétrica;2022-10-26 01:00:00;5922,61;acima
+EF02;Condutividade elétrica;2022-10-26 02:00:00;5988,78;acima
+EF02;Condutividade elétrica;2022-10-26 03:00:00;9697,75;acima
+EF02;Condutividade elétrica;2022-10-26 04:00:00;15198,74;acima
+EF02;Condutividade elétrica;2022-10-26 05:00:00;15304,55;acima
+EF02;Condutividade elétrica;2022-10-26 06:00:00;15116,08;acima
+EF02;Condutividade elétrica;2022-10-26 07:00:00;14895,27;acima
+EF02;Condutividade elétrica;2022-10-26 08:00:00;14740,38;acima
+EF02;Condutividade elétrica;2022-10-26 09:00:00;14232,62;acima
+EF02;Condutividade elétrica;2022-10-26 10:00:00;14878,2;acima
+EF02;Condutividade elétrica;2022-10-26 11:00:00;14951,24;acima
+EF02;Condutividade elétrica;2022-10-26 12:00:00;14820,86;acima
+EF02;Condutividade elétrica;2022-10-26 13:00:00;14692,59;acima
+EF02;Condutividade elétrica;2022-10-26 14:00:00;14648,37;acima
+EF02;Condutividade elétrica;2022-10-26 15:00:00;14375,18;acima
+EF02;Condutividade elétrica;2022-10-26 16:00:00;14180,5;acima
+EF02;Condutividade elétrica;2022-10-26 17:00:00;13792,34;acima
+EF02;Condutividade elétrica;2022-10-26 18:00:00;13577,95;acima
+EF02;Condutividade elétrica;2022-10-26 19:00:00;13574,93;acima
+EF02;Condutividade elétrica;2022-10-26 20:00:00;13271,35;acima
+EF02;Condutividade elétrica;2022-10-26 21:00:00;13059,72;acima
+EF02;Condutividade elétrica;2022-10-26 22:00:00;12812,37;acima
+EF02;Condutividade elétrica;2022-10-26 23:00:00;12777,43;acima
+EF02;Condutividade elétrica;2022-10-27 00:00:00;12609,89;acima
+EF02;Condutividade elétrica;2022-10-27 01:00:00;12797,99;acima
+EF02;Condutividade elétrica;2022-10-27 02:00:00;12868,26;acima
+EF02;Condutividade elétrica;2022-10-27 03:00:00;12665,8;acima
+EF02;Condutividade elétrica;2022-10-27 04:00:00;11801,32;acima
+EF02;Condutividade elétrica;2022-10-27 05:00:00;11702,12;acima
+EF02;Condutividade elétrica;2022-10-27 06:00:00;11590,19;acima
+EF02;Condutividade elétrica;2022-10-27 07:00:00;11720,66;acima
+EF02;Condutividade elétrica;2022-10-27 08:00:00;11775,55;acima
+EF02;Condutividade elétrica;2022-10-27 09:00:00;11737,14;acima
+EF02;Condutividade elétrica;2022-10-27 10:00:00;11450,38;acima
+EF02;Condutividade elétrica;2022-10-27 11:00:00;11102,38;acima
+EF02;Condutividade elétrica;2022-10-27 12:00:00;11473,62;acima
+EF02;Condutividade elétrica;2022-10-27 13:00:00;11312,43;acima
+EF02;Condutividade elétrica;2022-10-27 14:00:00;10980,95;acima
+EF02;Condutividade elétrica;2022-10-27 15:00:00;10372,07;acima
+EF02;Condutividade elétrica;2022-10-27 16:00:00;9884,98;acima
+EF02;Condutividade elétrica;2022-10-27 17:00:00;10472,96;acima
+EF02;Condutividade elétrica;2022-10-27 18:00:00;10460,16;acima
+EF02;Condutividade elétrica;2022-10-27 19:00:00;10374,2;acima
+EF02;Condutividade elétrica;2022-10-27 20:00:00;9873,03;acima
+EF02;Condutividade elétrica;2022-10-27 21:00:00;9296,73;acima
+EF02;Condutividade elétrica;2022-10-27 22:00:00;9793,64;acima
+EF02;Condutividade elétrica;2022-10-27 23:00:00;9543,88;acima
+EF02;Condutividade elétrica;2022-10-28 00:00:00;9377,23;acima
+EF02;Condutividade elétrica;2022-10-28 01:00:00;9283,32;acima
+EF02;Condutividade elétrica;2022-10-28 02:00:00;9549,22;acima
+EF02;Condutividade elétrica;2022-10-28 03:00:00;9363,24;acima
+EF02;Condutividade elétrica;2022-10-28 04:00:00;9331,66;acima
+EF02;Condutividade elétrica;2022-10-28 05:00:00;9124,16;acima
+EF02;Condutividade elétrica;2022-10-28 06:00:00;8983,98;acima
+EF02;Condutividade elétrica;2022-10-28 07:00:00;8933,8;acima
+EF02;Condutividade elétrica;2022-10-28 08:00:00;8867,47;acima
+EF02;Condutividade elétrica;2022-10-28 09:00:00;8516,47;acima
+EF02;Condutividade elétrica;2022-10-28 10:00:00;8044,79;acima
+EF02;Condutividade elétrica;2022-10-28 11:00:00;7772,35;acima
+EF02;Condutividade elétrica;2022-10-28 12:00:00;7114,32;acima
+EF02;Condutividade elétrica;2022-10-28 13:00:00;7753,31;acima
+EF02;Condutividade elétrica;2022-10-28 14:00:00;7626,15;acima
+EF02;Condutividade elétrica;2022-10-28 15:00:00;7949,01;acima
+EF02;Condutividade elétrica;2022-10-28 16:00:00;8233,31;acima
+EF02;Condutividade elétrica;2022-10-28 17:00:00;8109,77;acima
+EF02;Condutividade elétrica;2022-10-28 18:00:00;8082,15;acima
+EF02;Condutividade elétrica;2022-10-28 19:00:00;8170,76;acima
+EF02;Condutividade elétrica;2022-10-28 20:00:00;8177,28;acima
+EF02;Condutividade elétrica;2022-10-28 21:00:00;8064,7;acima
+EF02;Condutividade elétrica;2022-10-28 22:00:00;7960,3;acima
+EF02;Condutividade elétrica;2022-10-28 23:00:00;7685,97;acima
+EF02;Condutividade elétrica;2022-10-29 00:00:00;7080,38;acima
+EF02;Condutividade elétrica;2022-10-29 01:00:00;6963,97;acima
+EF02;Condutividade elétrica;2022-10-29 02:00:00;6714,46;acima
+EF02;Condutividade elétrica;2022-10-29 03:00:00;6323,68;acima
+EF02;Condutividade elétrica;2022-10-29 04:00:00;7196,02;acima
+EF02;Condutividade elétrica;2022-10-29 05:00:00;7097,92;acima
+EF02;Condutividade elétrica;2022-10-29 06:00:00;7065,61;acima
+EF02;Condutividade elétrica;2022-10-29 07:00:00;7521,2;acima
+EF02;Condutividade elétrica;2022-10-29 08:00:00;7578,53;acima
+EF02;Condutividade elétrica;2022-10-29 09:00:00;7524,71;acima
+EF02;Condutividade elétrica;2022-10-29 10:00:00;7447,07;acima
+EF02;Condutividade elétrica;2022-10-29 11:00:00;7212,87;acima
+EF02;Condutividade elétrica;2022-10-29 12:00:00;7048,43;acima
+EF02;Condutividade elétrica;2022-10-29 13:00:00;6995,02;acima
+EF02;Condutividade elétrica;2022-10-29 14:00:00;8877,34;acima
+EF02;Condutividade elétrica;2022-10-29 15:00:00;8411,0;acima
+EF02;Condutividade elétrica;2022-10-29 16:00:00;7854,85;acima
+EF02;Condutividade elétrica;2022-10-29 17:00:00;7602,35;acima
+EF02;Condutividade elétrica;2022-10-29 18:00:00;10297,63;acima
+EF02;Condutividade elétrica;2022-10-29 19:00:00;10267,46;acima
+EF02;Condutividade elétrica;2022-10-29 20:00:00;10578,44;acima
+EF02;Condutividade elétrica;2022-10-29 21:00:00;10306,13;acima
+EF02;Condutividade elétrica;2022-10-29 22:00:00;10243,71;acima
+EF02;Condutividade elétrica;2022-10-29 23:00:00;10056,43;acima
+EF02;Condutividade elétrica;2022-10-30 00:00:00;9746,32;acima
+EF02;Condutividade elétrica;2022-10-30 01:00:00;9759,59;acima
+EF02;Condutividade elétrica;2022-10-30 02:00:00;9628,53;acima
+EF02;Condutividade elétrica;2022-10-30 03:00:00;9598,25;acima
+EF02;Condutividade elétrica;2022-10-30 04:00:00;9508,69;acima
+EF02;Condutividade elétrica;2022-10-30 05:00:00;9364,6;acima
+EF02;Condutividade elétrica;2022-10-30 06:00:00;9300,18;acima
+EF02;Condutividade elétrica;2022-10-30 07:00:00;9100,53;acima
+EF02;Condutividade elétrica;2022-10-30 08:00:00;9291,22;acima
+EF02;Condutividade elétrica;2022-10-30 09:00:00;9015,66;acima
+EF02;Condutividade elétrica;2022-10-30 10:00:00;9020,16;acima
+EF02;Condutividade elétrica;2022-10-30 11:00:00;8820,95;acima
+EF02;Condutividade elétrica;2022-10-30 12:00:00;8666,5;acima
+EF02;Condutividade elétrica;2022-10-30 13:00:00;8339,73;acima
+EF02;Condutividade elétrica;2022-10-30 14:00:00;8268,33;acima
+EF02;Condutividade elétrica;2022-10-30 15:00:00;7853,93;acima
+EF02;Condutividade elétrica;2022-10-30 16:00:00;7804,71;acima
+EF02;Condutividade elétrica;2022-10-30 17:00:00;8055,5;acima
+EF02;Condutividade elétrica;2022-10-30 18:00:00;9294,58;acima
+EF02;Condutividade elétrica;2022-10-30 19:00:00;10280,27;acima
+EF02;Condutividade elétrica;2022-10-30 20:00:00;10556,9;acima
+EF02;Condutividade elétrica;2022-10-30 21:00:00;10944,82;acima
+EF02;Condutividade elétrica;2022-10-30 22:00:00;11533,93;acima
+EF02;Condutividade elétrica;2022-10-30 23:00:00;11693,68;acima
+EF02;Condutividade elétrica;2022-10-31 00:00:00;11589,51;acima
+EF02;Condutividade elétrica;2022-10-31 01:00:00;12075,44;acima
+EF02;Condutividade elétrica;2022-10-31 02:00:00;12245,41;acima
+EF02;Condutividade elétrica;2022-10-31 03:00:00;12624,98;acima
+EF02;Condutividade elétrica;2022-10-31 04:00:00;13064,36;acima
+EF02;Condutividade elétrica;2022-10-31 05:00:00;13250,42;acima
+EF02;Condutividade elétrica;2022-10-31 06:00:00;13704,34;acima
+EF02;Condutividade elétrica;2022-10-31 07:00:00;13542,72;acima
+EF02;Condutividade elétrica;2022-10-31 08:00:00;16170,88;acima
+EF02;Condutividade elétrica;2022-10-31 09:00:00;18425,49;acima
+EF02;Condutividade elétrica;2022-10-31 10:00:00;18040,44;acima
+EF02;Condutividade elétrica;2022-10-31 11:00:00;17625,11;acima
+EF02;Condutividade elétrica;2022-10-31 12:00:00;17368,93;acima
+EF02;Condutividade elétrica;2022-10-31 13:00:00;16511,94;acima
+EF02;Condutividade elétrica;2022-10-31 14:00:00;16069,07;acima
+EF02;Condutividade elétrica;2022-10-31 15:00:00;15103,73;acima
+EF02;Condutividade elétrica;2022-10-31 16:00:00;13770,46;acima
+EF02;Condutividade elétrica;2022-10-31 17:00:00;14028,59;acima
+EF02;Condutividade elétrica;2022-10-31 18:00:00;14907,13;acima
+EF02;Condutividade elétrica;2022-10-31 19:00:00;15510,14;acima
+EF02;Condutividade elétrica;2022-10-31 20:00:00;15487,54;acima
+EF02;Condutividade elétrica;2022-10-31 21:00:00;15236,89;acima
+EF02;Condutividade elétrica;2022-10-31 22:00:00;14328,39;acima
+EF02;Condutividade elétrica;2022-10-31 23:00:00;13895,95;acima
+EF02;Condutividade elétrica;2022-11-01 00:00:00;13262,04;acima
+EF02;Condutividade elétrica;2022-11-01 01:00:00;12694,1;acima
+EF02;Condutividade elétrica;2022-11-01 02:00:00;12159,04;acima
+EF02;Condutividade elétrica;2022-11-01 03:00:00;11929,73;acima
+EF02;Condutividade elétrica;2022-11-01 04:00:00;11987,39;acima
+EF02;Condutividade elétrica;2022-11-01 05:00:00;11835,05;acima
+EF02;Condutividade elétrica;2022-11-01 06:00:00;11689,13;acima
+EF02;Condutividade elétrica;2022-11-01 07:00:00;11732,66;acima
+EF02;Condutividade elétrica;2022-11-01 08:00:00;11469,58;acima
+EF02;Condutividade elétrica;2022-11-01 09:00:00;11298,88;acima
+EF02;Condutividade elétrica;2022-11-01 10:00:00;11226,84;acima
+EF02;Condutividade elétrica;2022-11-01 11:00:00;11158,86;acima
+EF02;Condutividade elétrica;2022-11-01 12:00:00;11165,14;acima
+EF02;Condutividade elétrica;2022-11-01 13:00:00;11024,3;acima
+EF02;Condutividade elétrica;2022-11-01 14:00:00;11004,57;acima
+EF02;Condutividade elétrica;2022-11-01 15:00:00;10998,76;acima
+EF02;Condutividade elétrica;2022-11-01 16:00:00;10048,62;acima
+EF02;Condutividade elétrica;2022-11-01 17:00:00;10123,42;acima
+EF02;Condutividade elétrica;2022-11-01 18:00:00;10339,88;acima
+EF02;Condutividade elétrica;2022-11-01 19:00:00;10427,93;acima
+EF02;Condutividade elétrica;2022-11-01 20:00:00;10511,6;acima
+EF02;Condutividade elétrica;2022-11-01 21:00:00;10574,05;acima
+EF02;Condutividade elétrica;2022-11-01 22:00:00;10577,57;acima
+EF02;Condutividade elétrica;2022-11-01 23:00:00;10604,97;acima
+EF02;Condutividade elétrica;2022-11-02 00:00:00;10712,85;acima
+EF02;Condutividade elétrica;2022-11-02 01:00:00;10788,45;acima
+EF02;Condutividade elétrica;2022-11-02 02:00:00;10721,23;acima
+EF02;Condutividade elétrica;2022-11-02 03:00:00;10676,48;acima
+EF02;Condutividade elétrica;2022-11-02 04:00:00;10654,65;acima
+EF02;Condutividade elétrica;2022-11-02 05:00:00;10630,48;acima
+EF02;Condutividade elétrica;2022-11-02 06:00:00;10518,97;acima
+EF02;Condutividade elétrica;2022-11-02 07:00:00;10389,6;acima
+EF02;Condutividade elétrica;2022-11-02 08:00:00;10424,16;acima
+EF02;Condutividade elétrica;2022-11-02 09:00:00;10400,93;acima
+EF02;Condutividade elétrica;2022-11-02 10:00:00;10333,91;acima
+EF02;Condutividade elétrica;2022-11-02 11:00:00;10334,15;acima
+EF02;Condutividade elétrica;2022-11-02 12:00:00;10336,47;acima
+EF02;Condutividade elétrica;2022-11-02 13:00:00;10305,43;acima
+EF02;Condutividade elétrica;2022-11-02 14:00:00;10300,16;acima
+EF02;Condutividade elétrica;2022-11-02 15:00:00;10299,87;acima
+EF02;Condutividade elétrica;2022-11-02 16:00:00;10234,67;acima
+EF02;Condutividade elétrica;2022-11-02 17:00:00;10261,12;acima
+EF02;Condutividade elétrica;2022-11-02 18:00:00;10314,62;acima
+EF02;Condutividade elétrica;2022-11-02 19:00:00;10343,54;acima
+EF02;Condutividade elétrica;2022-11-02 20:00:00;10311,85;acima
+EF02;Condutividade elétrica;2022-11-02 21:00:00;10283,31;acima
+EF02;Condutividade elétrica;2022-11-02 22:00:00;10196,98;acima
+EF02;Condutividade elétrica;2022-11-02 23:00:00;10226,22;acima
+EF02;Condutividade elétrica;2022-11-03 00:00:00;10268,83;acima
+EF02;Condutividade elétrica;2022-11-03 01:00:00;10322,15;acima
+EF02;Condutividade elétrica;2022-11-03 02:00:00;10308,22;acima
+EF02;Condutividade elétrica;2022-11-03 03:00:00;10420,76;acima
+EF02;Condutividade elétrica;2022-11-03 04:00:00;10428,61;acima
+EF02;Condutividade elétrica;2022-11-03 05:00:00;10574,68;acima
+EF02;Condutividade elétrica;2022-11-03 06:00:00;10748,04;acima
+EF02;Condutividade elétrica;2022-11-03 07:00:00;10875,57;acima
+EF02;Condutividade elétrica;2022-11-03 08:00:00;11161,32;acima
+EF02;Condutividade elétrica;2022-11-03 09:00:00;11211,87;acima
+EF02;Condutividade elétrica;2022-11-03 10:00:00;11171,72;acima
+EF02;Condutividade elétrica;2022-11-03 11:00:00;11198,93;acima
+EF02;Condutividade elétrica;2022-11-03 12:00:00;11273,62;acima
+EF02;Condutividade elétrica;2022-11-03 13:00:00;11416,59;acima
+EF02;Condutividade elétrica;2022-11-03 14:00:00;13034,25;acima
+EF02;Condutividade elétrica;2022-11-03 15:00:00;12995,18;acima
+EF02;Condutividade elétrica;2022-11-03 16:00:00;13119,53;acima
+EF02;Condutividade elétrica;2022-11-03 17:00:00;12926,78;acima
+EF02;Condutividade elétrica;2022-11-03 18:00:00;13243,5;acima
+EF02;Condutividade elétrica;2022-11-03 19:00:00;13435,67;acima
+EF02;Condutividade elétrica;2022-11-03 20:00:00;13378,86;acima
+EF02;Condutividade elétrica;2022-11-03 21:00:00;13683,78;acima
+EF02;Condutividade elétrica;2022-11-03 22:00:00;13135,18;acima
+EF02;Condutividade elétrica;2022-11-03 23:00:00;13233,21;acima
+EF02;Condutividade elétrica;2022-11-04 00:00:00;13305,43;acima
+EF02;Condutividade elétrica;2022-11-04 01:00:00;13365,31;acima
+EF02;Condutividade elétrica;2022-11-04 02:00:00;13506,32;acima
+EF02;Condutividade elétrica;2022-11-04 03:00:00;13617,42;acima
+EF02;Condutividade elétrica;2022-11-04 04:00:00;13689,84;acima
+EF02;Condutividade elétrica;2022-11-04 05:00:00;13823,87;acima
+EF02;Condutividade elétrica;2022-11-04 06:00:00;13788,82;acima
+EF02;Condutividade elétrica;2022-11-04 07:00:00;13906,84;acima
+EF02;Condutividade elétrica;2022-11-04 08:00:00;14083,85;acima
+EF02;Condutividade elétrica;2022-11-04 09:00:00;14309,36;acima
+EF02;Condutividade elétrica;2022-11-04 10:00:00;14085,97;acima
+EF02;Condutividade elétrica;2022-11-04 11:00:00;13914,78;acima
+EF02;Condutividade elétrica;2022-11-04 12:00:00;13913,02;acima
+EF02;Condutividade elétrica;2022-11-04 13:00:00;13619,43;acima
+EF02;Condutividade elétrica;2022-11-04 14:00:00;13464,6;acima
+EF02;Condutividade elétrica;2022-11-04 15:00:00;13363,51;acima
+EF02;Condutividade elétrica;2022-11-04 16:00:00;13013,77;acima
+EF02;Condutividade elétrica;2022-11-04 17:00:00;14097,75;acima
+EF02;Condutividade elétrica;2022-11-04 18:00:00;14214,04;acima
+EF02;Condutividade elétrica;2022-11-04 19:00:00;14447,19;acima
+EF02;Condutividade elétrica;2022-11-04 20:00:00;14400,28;acima
+EF02;Condutividade elétrica;2022-11-04 21:00:00;14086,02;acima
+EF02;Condutividade elétrica;2022-11-04 22:00:00;14073,43;acima
+EF02;Condutividade elétrica;2022-11-04 23:00:00;14331,65;acima
+EF02;Condutividade elétrica;2022-11-05 00:00:00;14129,42;acima
+EF02;Condutividade elétrica;2022-11-05 01:00:00;13830,93;acima
+EF02;Condutividade elétrica;2022-11-05 02:00:00;13890,27;acima
+EF02;Condutividade elétrica;2022-11-05 03:00:00;13897,09;acima
+EF02;Condutividade elétrica;2022-11-05 04:00:00;14062,48;acima
+EF02;Condutividade elétrica;2022-11-05 05:00:00;13932,38;acima
+EF02;Condutividade elétrica;2022-11-05 06:00:00;13988,3;acima
+EF02;Condutividade elétrica;2022-11-05 07:00:00;13931,05;acima
+EF02;Condutividade elétrica;2022-11-05 08:00:00;13889,27;acima
+EF02;Condutividade elétrica;2022-11-05 09:00:00;14036,04;acima
+EF02;Condutividade elétrica;2022-11-05 10:00:00;14078,05;acima
+EF02;Condutividade elétrica;2022-11-05 11:00:00;13839,44;acima
+EF02;Condutividade elétrica;2022-11-05 12:00:00;13606,63;acima
+EF02;Condutividade elétrica;2022-11-05 13:00:00;13739,51;acima
+EF02;Condutividade elétrica;2022-11-05 14:00:00;13503,35;acima
+EF02;Condutividade elétrica;2022-11-05 15:00:00;13393,15;acima
+EF02;Condutividade elétrica;2022-11-05 16:00:00;13566,43;acima
+EF02;Condutividade elétrica;2022-11-05 17:00:00;13580,7;acima
+EF02;Condutividade elétrica;2022-11-05 18:00:00;13329,05;acima
+EF02;Condutividade elétrica;2022-11-05 19:00:00;13128,7;acima
+EF02;Condutividade elétrica;2022-11-05 20:00:00;13034,77;acima
+EF02;Condutividade elétrica;2022-11-05 21:00:00;13150,93;acima
+EF02;Condutividade elétrica;2022-11-05 22:00:00;13081,72;acima
+EF02;Condutividade elétrica;2022-11-05 23:00:00;12983,74;acima
+EF02;Condutividade elétrica;2022-11-06 00:00:00;12879,92;acima
+EF02;Condutividade elétrica;2022-11-06 01:00:00;12910,95;acima
+EF02;Condutividade elétrica;2022-11-06 02:00:00;12612,94;acima
+EF02;Condutividade elétrica;2022-11-06 03:00:00;12605,52;acima
+EF02;Condutividade elétrica;2022-11-06 04:00:00;12694,34;acima
+EF02;Condutividade elétrica;2022-11-06 05:00:00;12418,48;acima
+EF02;Condutividade elétrica;2022-11-06 06:00:00;12656,3;acima
+EF02;Condutividade elétrica;2022-11-06 07:00:00;12542,02;acima
+EF02;Condutividade elétrica;2022-11-06 08:00:00;12419,43;acima
+EF02;Condutividade elétrica;2022-11-06 09:00:00;12318,38;acima
+EF02;Condutividade elétrica;2022-11-06 10:00:00;12365,79;acima
+EF02;Condutividade elétrica;2022-11-06 11:00:00;12337,89;acima
+EF02;Condutividade elétrica;2022-11-06 12:00:00;12403,12;acima
+EF02;Condutividade elétrica;2022-11-06 13:00:00;12037,98;acima
+EF02;Condutividade elétrica;2022-11-06 14:00:00;11929,4;acima
+EF02;Condutividade elétrica;2022-11-06 15:00:00;11906,18;acima
+EF02;Condutividade elétrica;2022-11-06 16:00:00;12097,88;acima
+EF02;Condutividade elétrica;2022-11-06 17:00:00;11970,58;acima
+EF02;Condutividade elétrica;2022-11-06 18:00:00;11837,56;acima
+EF02;Condutividade elétrica;2022-11-06 19:00:00;11965,23;acima
+EF02;Condutividade elétrica;2022-11-06 20:00:00;11694,81;acima
+EF02;Condutividade elétrica;2022-11-06 21:00:00;11602,94;acima
+EF02;Condutividade elétrica;2022-11-06 22:00:00;11551,41;acima
+EF02;Condutividade elétrica;2022-11-06 23:00:00;11329,71;acima
+EF02;Condutividade elétrica;2022-11-07 00:00:00;11284,79;acima
+EF02;Condutividade elétrica;2022-11-07 01:00:00;11474,84;acima
+EF02;Condutividade elétrica;2022-11-07 02:00:00;11552,91;acima
+EF02;Condutividade elétrica;2022-11-07 03:00:00;11698,88;acima
+EF02;Condutividade elétrica;2022-11-07 04:00:00;11526,11;acima
+EF02;Condutividade elétrica;2022-11-07 05:00:00;10961,43;acima
+EF02;Condutividade elétrica;2022-11-07 06:00:00;10642,6;acima
+EF02;Condutividade elétrica;2022-11-07 07:00:00;10680,59;acima
+EF02;Condutividade elétrica;2022-11-07 08:00:00;11086,05;acima
+EF02;Condutividade elétrica;2022-11-07 09:00:00;10682,38;acima
+EF02;Condutividade elétrica;2022-11-07 10:00:00;10164,64;acima
+EF02;Condutividade elétrica;2022-11-07 11:00:00;9656,86;acima
+EF02;Condutividade elétrica;2022-11-07 12:00:00;9450,09;acima
+EF02;Condutividade elétrica;2022-11-07 13:00:00;8950,44;acima
+EF02;Condutividade elétrica;2022-11-07 14:00:00;9346,6;acima
+EF02;Condutividade elétrica;2022-11-07 15:00:00;8608,93;acima
+EF02;Condutividade elétrica;2022-11-07 16:00:00;8002,45;acima
+EF02;Condutividade elétrica;2022-11-07 17:00:00;8055,13;acima
+EF02;Condutividade elétrica;2022-11-07 18:00:00;7725,11;acima
+EF02;Condutividade elétrica;2022-11-07 19:00:00;7357,69;acima
+EF02;Condutividade elétrica;2022-11-07 20:00:00;7174,14;acima
+EF02;Condutividade elétrica;2022-11-07 21:00:00;6867,17;acima
+EF02;Condutividade elétrica;2022-11-07 22:00:00;6802,52;acima
+EF02;Condutividade elétrica;2022-11-07 23:00:00;6552,2;acima
+EF02;Condutividade elétrica;2022-11-08 00:00:00;6476,05;acima
+EF02;Condutividade elétrica;2022-11-08 01:00:00;6444,09;acima
+EF02;Condutividade elétrica;2022-11-08 02:00:00;6427,93;acima
+EF02;Condutividade elétrica;2022-11-08 03:00:00;11501,33;acima
+EF02;Condutividade elétrica;2022-11-08 04:00:00;11131,95;acima
+EF02;Condutividade elétrica;2022-11-08 05:00:00;10386,62;acima
+EF02;Condutividade elétrica;2022-11-08 06:00:00;9754,18;acima
+EF02;Condutividade elétrica;2022-11-08 07:00:00;9131,93;acima
+EF02;Condutividade elétrica;2022-11-08 08:00:00;8771,7;acima
+EF02;Condutividade elétrica;2022-11-08 09:00:00;8582,03;acima
+EF02;Condutividade elétrica;2022-11-08 10:00:00;8285,89;acima
+EF02;Condutividade elétrica;2022-11-08 11:00:00;8117,13;acima
+EF02;Condutividade elétrica;2022-11-08 12:00:00;8176,97;acima
+EF02;Condutividade elétrica;2022-11-08 13:00:00;7829,07;acima
+EF02;Condutividade elétrica;2022-11-08 14:00:00;7817,38;acima
+EF02;Condutividade elétrica;2022-11-08 15:00:00;7296,36;acima
+EF02;Condutividade elétrica;2022-11-08 16:00:00;5992,65;acima
+EF02;Condutividade elétrica;2022-11-08 17:00:00;4467,91;acima
+EF02;Condutividade elétrica;2022-11-08 18:00:00;2918,49;acima
+EF02;Condutividade elétrica;2022-11-08 19:00:00;1829,64;acima
+EF02;Condutividade elétrica;2022-11-08 20:00:00;1599,52;acima
+EF02;Condutividade elétrica;2022-11-08 21:00:00;3524,67;acima
+EF02;Condutividade elétrica;2022-11-08 22:00:00;3888,13;acima
+EF02;Condutividade elétrica;2022-11-08 23:00:00;2974,15;acima
+EF02;Condutividade elétrica;2022-11-09 00:00:00;2086,53;acima
+EF02;Condutividade elétrica;2022-11-09 01:00:00;1603,99;acima
+EF02;Condutividade elétrica;2022-11-09 02:00:00;1523,78;acima
+EF02;Condutividade elétrica;2022-11-09 03:00:00;1379,35;acima
+EF02;Condutividade elétrica;2022-11-09 04:00:00;3717,36;acima
+EF02;Condutividade elétrica;2022-11-09 05:00:00;9520,92;acima
+EF02;Condutividade elétrica;2022-11-09 06:00:00;9318,0;acima
+EF02;Condutividade elétrica;2022-11-09 07:00:00;8946,06;acima
+EF02;Condutividade elétrica;2022-11-09 08:00:00;8936,06;acima
+EF02;Condutividade elétrica;2022-11-09 09:00:00;8805,48;acima
+EF02;Condutividade elétrica;2022-11-09 10:00:00;8676,21;acima
+EF02;Condutividade elétrica;2022-11-09 11:00:00;8430,52;acima
+EF02;Condutividade elétrica;2022-11-09 12:00:00;8170,83;acima
+EF02;Condutividade elétrica;2022-11-09 13:00:00;8058,6;acima
+EF02;Condutividade elétrica;2022-11-09 14:00:00;8145,28;acima
+EF02;Condutividade elétrica;2022-11-09 15:00:00;8110,58;acima
+EF02;Condutividade elétrica;2022-11-09 16:00:00;8258,8;acima
+EF02;Condutividade elétrica;2022-11-09 17:00:00;8198,41;acima
+EF02;Condutividade elétrica;2022-11-09 18:00:00;7876,33;acima
+EF02;Condutividade elétrica;2022-11-09 19:00:00;8214,77;acima
+EF02;Condutividade elétrica;2022-11-09 20:00:00;8331,3;acima
+EF02;Condutividade elétrica;2022-11-09 21:00:00;7991,55;acima
+EF02;Condutividade elétrica;2022-11-09 22:00:00;7916,61;acima
+EF02;Condutividade elétrica;2022-11-09 23:00:00;8063,66;acima
+EF02;Condutividade elétrica;2022-11-10 00:00:00;8062,42;acima
+EF02;Condutividade elétrica;2022-11-10 01:00:00;7928,97;acima
+EF02;Condutividade elétrica;2022-11-10 02:00:00;7952,12;acima
+EF02;Condutividade elétrica;2022-11-10 03:00:00;8257,13;acima
+EF02;Condutividade elétrica;2022-11-10 04:00:00;9825,1;acima
+EF02;Condutividade elétrica;2022-11-10 05:00:00;10132,71;acima
+EF02;Condutividade elétrica;2022-11-10 06:00:00;10222,53;acima
+EF02;Condutividade elétrica;2022-11-10 07:00:00;10140,21;acima
+EF02;Condutividade elétrica;2022-11-10 08:00:00;9873,15;acima
+EF02;Condutividade elétrica;2022-11-10 09:00:00;9926,04;acima
+EF02;Condutividade elétrica;2022-11-10 10:00:00;9770,67;acima
+EF02;Condutividade elétrica;2022-11-10 11:00:00;9846,59;acima
+EF02;Condutividade elétrica;2022-11-10 12:00:00;10013,53;acima
+EF02;Condutividade elétrica;2022-11-10 13:00:00;9421,38;acima
+EF02;Condutividade elétrica;2022-11-10 14:00:00;9356,9;acima
+EF02;Condutividade elétrica;2022-11-10 15:00:00;9202,03;acima
+EF02;Condutividade elétrica;2022-11-10 16:00:00;9133,82;acima
+EF02;Condutividade elétrica;2022-11-10 17:00:00;9089,41;acima
+EF02;Condutividade elétrica;2022-11-10 18:00:00;9059,27;acima
+EF02;Condutividade elétrica;2022-11-10 19:00:00;9034,44;acima
+EF02;Condutividade elétrica;2022-11-10 20:00:00;9103,54;acima
+EF02;Condutividade elétrica;2022-11-10 21:00:00;8899,76;acima
+EF02;Condutividade elétrica;2022-11-10 22:00:00;8678,89;acima
+EF02;Condutividade elétrica;2022-11-10 23:00:00;8397,92;acima
+EF02;Condutividade elétrica;2022-11-11 00:00:00;8634,02;acima
+EF02;Condutividade elétrica;2022-11-11 01:00:00;8690,84;acima
+EF02;Condutividade elétrica;2022-11-11 02:00:00;8678,49;acima
+EF02;Condutividade elétrica;2022-11-11 03:00:00;8709,2;acima
+EF02;Condutividade elétrica;2022-11-11 04:00:00;8805,83;acima
+EF02;Condutividade elétrica;2022-11-11 05:00:00;8520,64;acima
+EF02;Condutividade elétrica;2022-11-11 06:00:00;8547,38;acima
+EF02;Condutividade elétrica;2022-11-11 07:00:00;8403,16;acima
+EF02;Condutividade elétrica;2022-11-11 08:00:00;8554,28;acima
+EF02;Condutividade elétrica;2022-11-11 09:00:00;8641,07;acima
+EF02;Condutividade elétrica;2022-11-11 10:00:00;8590,77;acima
+EF02;Condutividade elétrica;2022-11-11 11:00:00;8528,64;acima
+EF02;Condutividade elétrica;2022-11-11 12:00:00;8451,64;acima
+EF02;Condutividade elétrica;2022-11-11 13:00:00;8132,14;acima
+EF02;Condutividade elétrica;2022-11-11 14:00:00;8095,71;acima
+EF02;Condutividade elétrica;2022-11-11 15:00:00;7965,94;acima
+EF02;Condutividade elétrica;2022-11-11 16:00:00;9059,85;acima
+EF02;Condutividade elétrica;2022-11-11 20:00:00;10623,34;acima
+EF02;Condutividade elétrica;2022-11-11 21:00:00;10046,44;acima
+EF02;Condutividade elétrica;2022-11-11 22:00:00;9473,48;acima
+EF02;Condutividade elétrica;2022-11-11 23:00:00;8914,88;acima
+EF02;Condutividade elétrica;2022-11-12 00:00:00;8604,5;acima
+EF02;Condutividade elétrica;2022-11-12 01:00:00;8402,32;acima
+EF02;Condutividade elétrica;2022-11-12 02:00:00;8306,21;acima
+EF02;Condutividade elétrica;2022-11-12 03:00:00;8181,26;acima
+EF02;Condutividade elétrica;2022-11-12 04:00:00;8237,38;acima
+EF02;Condutividade elétrica;2022-11-12 05:00:00;8364,18;acima
+EF02;Condutividade elétrica;2022-11-12 06:00:00;8257,28;acima
+EF02;Condutividade elétrica;2022-11-12 07:00:00;8093,04;acima
+EF02;Condutividade elétrica;2022-11-12 08:00:00;7700,96;acima
+EF02;Condutividade elétrica;2022-11-12 09:00:00;7346,45;acima
+EF02;Condutividade elétrica;2022-11-12 10:00:00;8074,08;acima
+EF02;Condutividade elétrica;2022-11-12 11:00:00;7873,09;acima
+EF02;Condutividade elétrica;2022-11-12 12:00:00;7536,58;acima
+EF02;Condutividade elétrica;2022-11-12 13:00:00;7218,44;acima
+EF02;Condutividade elétrica;2022-11-12 14:00:00;7317,51;acima
+EF02;Condutividade elétrica;2022-11-12 15:00:00;8223,28;acima
+EF02;Condutividade elétrica;2022-11-12 16:00:00;7850,28;acima
+EF02;Condutividade elétrica;2022-11-12 17:00:00;7391,98;acima
+EF02;Condutividade elétrica;2022-11-12 18:00:00;7110,79;acima
+EF02;Condutividade elétrica;2022-11-12 19:00:00;6847,23;acima
+EF02;Condutividade elétrica;2022-11-12 20:00:00;6575,01;acima
+EF02;Condutividade elétrica;2022-11-12 21:00:00;6448,47;acima
+EF02;Condutividade elétrica;2022-11-12 22:00:00;6337,72;acima
+EF02;Condutividade elétrica;2022-11-12 23:00:00;6276,24;acima
+EF02;Condutividade elétrica;2022-11-13 00:00:00;5908,06;acima
+EF02;Condutividade elétrica;2022-11-13 01:00:00;5113,82;acima
+EF02;Condutividade elétrica;2022-11-13 02:00:00;4410,62;acima
+EF02;Condutividade elétrica;2022-11-13 03:00:00;4370,34;acima
+EF02;Condutividade elétrica;2022-11-13 04:00:00;4599,49;acima
+EF02;Condutividade elétrica;2022-11-13 05:00:00;4429,32;acima
+EF02;Condutividade elétrica;2022-11-13 06:00:00;4410,28;acima
+EF02;Condutividade elétrica;2022-11-13 07:00:00;4291,95;acima
+EF02;Condutividade elétrica;2022-11-13 08:00:00;4407,2;acima
+EF02;Condutividade elétrica;2022-11-13 09:00:00;4499,57;acima
+EF02;Condutividade elétrica;2022-11-13 10:00:00;4546,01;acima
+EF02;Condutividade elétrica;2022-11-13 11:00:00;4525,76;acima
+EF02;Condutividade elétrica;2022-11-13 12:00:00;4803,64;acima
+EF02;Condutividade elétrica;2022-11-13 13:00:00;4705,34;acima
+EF02;Condutividade elétrica;2022-11-13 14:00:00;4699,3;acima
+EF02;Condutividade elétrica;2022-11-13 15:00:00;4928,03;acima
+EF02;Condutividade elétrica;2022-11-13 16:00:00;6325,12;acima
+EF02;Condutividade elétrica;2022-11-13 17:00:00;7945,91;acima
+EF02;Condutividade elétrica;2022-11-13 18:00:00;7796,01;acima
+EF02;Condutividade elétrica;2022-11-13 19:00:00;8092,03;acima
+EF02;Condutividade elétrica;2022-11-13 20:00:00;7760,05;acima
+EF02;Condutividade elétrica;2022-11-13 21:00:00;7763,16;acima
+EF02;Condutividade elétrica;2022-11-13 22:00:00;7660,16;acima
+EF02;Condutividade elétrica;2022-11-13 23:00:00;7769,21;acima
+EF02;Condutividade elétrica;2022-11-14 00:00:00;8161,89;acima
+EF02;Condutividade elétrica;2022-11-14 01:00:00;10125,65;acima
+EF02;Condutividade elétrica;2022-11-14 02:00:00;10087,95;acima
+EF02;Condutividade elétrica;2022-11-14 03:00:00;10074,43;acima
+EF02;Condutividade elétrica;2022-11-14 04:00:00;10159,88;acima
+EF02;Condutividade elétrica;2022-11-14 05:00:00;10062,59;acima
+EF02;Condutividade elétrica;2022-11-14 06:00:00;10013,65;acima
+EF02;Condutividade elétrica;2022-11-14 07:00:00;10209,39;acima
+EF02;Condutividade elétrica;2022-11-14 08:00:00;10426,86;acima
+EF02;Condutividade elétrica;2022-11-14 09:00:00;10383,16;acima
+EF02;Condutividade elétrica;2022-11-14 10:00:00;10434,83;acima
+EF02;Condutividade elétrica;2022-11-14 11:00:00;10261,67;acima
+EF02;Condutividade elétrica;2022-11-14 12:00:00;10214,77;acima
+EF02;Condutividade elétrica;2022-11-14 13:00:00;10251,12;acima
+EF02;Condutividade elétrica;2022-11-14 14:00:00;9957,9;acima
+EF02;Condutividade elétrica;2022-11-14 15:00:00;9742,88;acima
+EF02;Condutividade elétrica;2022-11-14 16:00:00;9529,72;acima
+EF02;Condutividade elétrica;2022-11-14 17:00:00;9365,68;acima
+EF02;Condutividade elétrica;2022-11-14 18:00:00;9479,8;acima
+EF02;Condutividade elétrica;2022-11-14 19:00:00;8984,2;acima
+EF02;Condutividade elétrica;2022-11-14 20:00:00;9061,33;acima
+EF02;Condutividade elétrica;2022-11-14 21:00:00;9201,53;acima
+EF02;Condutividade elétrica;2022-11-14 22:00:00;9194,81;acima
+EF02;Condutividade elétrica;2022-11-14 23:00:00;9155,21;acima
+EF02;Condutividade elétrica;2022-11-15 00:00:00;9272,7;acima
+EF02;Condutividade elétrica;2022-11-15 01:00:00;9612,84;acima
+EF02;Condutividade elétrica;2022-11-15 02:00:00;9359,51;acima
+EF02;Condutividade elétrica;2022-11-15 03:00:00;8838,68;acima
+EF02;Condutividade elétrica;2022-11-15 04:00:00;8429,43;acima
+EF02;Condutividade elétrica;2022-11-15 05:00:00;7811,53;acima
+EF02;Condutividade elétrica;2022-11-15 06:00:00;7716,19;acima
+EF02;Condutividade elétrica;2022-11-15 07:00:00;7855,29;acima
+EF02;Condutividade elétrica;2022-11-15 08:00:00;7704,55;acima
+EF02;Condutividade elétrica;2022-11-15 09:00:00;7533,49;acima
+EF02;Condutividade elétrica;2022-11-15 10:00:00;7215,94;acima
+EF02;Condutividade elétrica;2022-11-15 11:00:00;6473,6;acima
+EF02;Condutividade elétrica;2022-11-15 12:00:00;6171,22;acima
+EF02;Condutividade elétrica;2022-11-15 13:00:00;6489,12;acima
+EF02;Condutividade elétrica;2022-11-15 14:00:00;6511,98;acima
+EF02;Condutividade elétrica;2022-11-15 15:00:00;6226,62;acima
+EF02;Condutividade elétrica;2022-11-15 16:00:00;5837,97;acima
+EF02;Condutividade elétrica;2022-11-15 17:00:00;5569,72;acima
+EF02;Condutividade elétrica;2022-11-15 18:00:00;5480,03;acima
+EF02;Condutividade elétrica;2022-11-15 19:00:00;5392,45;acima
+EF02;Condutividade elétrica;2022-11-15 20:00:00;5317,66;acima
+EF02;Condutividade elétrica;2022-11-15 21:00:00;4908,57;acima
+EF02;Condutividade elétrica;2022-11-15 22:00:00;4722,89;acima
+EF02;Condutividade elétrica;2022-11-15 23:00:00;4040,04;acima
+EF02;Condutividade elétrica;2022-11-16 00:00:00;5925,93;acima
+EF02;Condutividade elétrica;2022-11-16 01:00:00;6423,8;acima
+EF02;Condutividade elétrica;2022-11-16 02:00:00;6641,81;acima
+EF02;Condutividade elétrica;2022-11-16 03:00:00;7949,04;acima
+EF02;Condutividade elétrica;2022-11-16 04:00:00;8209,26;acima
+EF02;Condutividade elétrica;2022-11-16 05:00:00;8290,71;acima
+EF02;Condutividade elétrica;2022-11-16 06:00:00;8127,73;acima
+EF02;Condutividade elétrica;2022-11-16 07:00:00;8418,04;acima
+EF02;Condutividade elétrica;2022-11-16 08:00:00;8482,19;acima
+EF02;Condutividade elétrica;2022-11-16 09:00:00;8251,23;acima
+EF02;Condutividade elétrica;2022-11-16 10:00:00;7838,64;acima
+EF02;Condutividade elétrica;2022-11-16 11:00:00;7452,78;acima
+EF02;Condutividade elétrica;2022-11-16 12:00:00;7373,58;acima
+EF02;Condutividade elétrica;2022-11-16 13:00:00;7114,1;acima
+EF02;Condutividade elétrica;2022-11-16 14:00:00;7688,5;acima
+EF02;Condutividade elétrica;2022-11-16 15:00:00;6978,6;acima
+EF02;Condutividade elétrica;2022-11-16 16:00:00;7076,19;acima
+EF02;Condutividade elétrica;2022-11-16 17:00:00;7207,06;acima
+EF02;Condutividade elétrica;2022-11-16 18:00:00;7677,67;acima
+EF02;Condutividade elétrica;2022-11-16 19:00:00;7641,34;acima
+EF02;Condutividade elétrica;2022-11-16 20:00:00;7739,75;acima
+EF02;Condutividade elétrica;2022-11-16 21:00:00;8329,05;acima
+EF02;Condutividade elétrica;2022-11-16 22:00:00;8194,9;acima
+EF02;Condutividade elétrica;2022-11-16 23:00:00;7919,62;acima
+EF02;Condutividade elétrica;2022-11-17 00:00:00;7802,03;acima
+EF02;Condutividade elétrica;2022-11-17 01:00:00;7499,05;acima
+EF02;Condutividade elétrica;2022-11-17 02:00:00;7262,91;acima
+EF02;Condutividade elétrica;2022-11-17 03:00:00;7008,36;acima
+EF02;Condutividade elétrica;2022-11-17 04:00:00;6724,39;acima
+EF02;Condutividade elétrica;2022-11-17 05:00:00;6778,13;acima
+EF02;Condutividade elétrica;2022-11-17 06:00:00;6638,68;acima
+EF02;Condutividade elétrica;2022-11-17 07:00:00;6524,59;acima
+EF02;Condutividade elétrica;2022-11-17 08:00:00;6573,13;acima
+EF02;Condutividade elétrica;2022-11-17 09:00:00;6465,57;acima
+EF02;Condutividade elétrica;2022-11-17 10:00:00;6189,65;acima
+EF02;Condutividade elétrica;2022-11-17 11:00:00;6057,77;acima
+EF02;Condutividade elétrica;2022-11-17 12:00:00;6159,61;acima
+EF02;Condutividade elétrica;2022-11-17 13:00:00;6105,82;acima
+EF02;Condutividade elétrica;2022-11-17 14:00:00;6143,43;acima
+EF02;Condutividade elétrica;2022-11-17 15:00:00;6048,75;acima
+EF02;Condutividade elétrica;2022-11-17 16:00:00;6046,82;acima
+EF02;Condutividade elétrica;2022-11-17 17:00:00;5931,99;acima
+EF02;Condutividade elétrica;2022-11-17 18:00:00;6018,92;acima
+EF02;Condutividade elétrica;2022-11-17 19:00:00;5952,23;acima
+EF02;Condutividade elétrica;2022-11-17 20:00:00;5728,57;acima
+EF02;Condutividade elétrica;2022-11-17 21:00:00;5951,21;acima
+EF02;Condutividade elétrica;2022-11-17 22:00:00;5971,85;acima
+EF02;Condutividade elétrica;2022-11-17 23:00:00;5949,03;acima
+EF02;Condutividade elétrica;2022-11-18 00:00:00;5778,93;acima
+EF02;Condutividade elétrica;2022-11-18 01:00:00;5677,3;acima
+EF02;Condutividade elétrica;2022-11-18 02:00:00;5628,43;acima
+EF02;Condutividade elétrica;2022-11-18 03:00:00;5559,26;acima
+EF02;Condutividade elétrica;2022-11-18 04:00:00;5117,51;acima
+EF02;Condutividade elétrica;2022-11-18 05:00:00;4921,38;acima
+EF02;Condutividade elétrica;2022-11-18 06:00:00;4714,07;acima
+EF02;Condutividade elétrica;2022-11-18 07:00:00;4644,18;acima
+EF02;Condutividade elétrica;2022-11-18 08:00:00;4477,17;acima
+EF02;Condutividade elétrica;2022-11-18 09:00:00;4496,83;acima
+EF02;Condutividade elétrica;2022-11-18 10:00:00;4334,74;acima
+EF02;Condutividade elétrica;2024-03-25 08:00:00;1217,17;acima
+EF02;Condutividade elétrica;2024-03-25 09:00:00;1291,32;acima
+EF02;Condutividade elétrica;2024-03-25 10:00:00;1223,04;acima
+EF02;Condutividade elétrica;2024-03-25 11:00:00;1142,99;acima
+EF02;Condutividade elétrica;2024-03-25 16:00:00;1009,08;acima
+EF02;Condutividade elétrica;2024-03-25 18:00:00;1011,7;acima
+EF02;Turbidez;2017-02-06 08:00:00;1064,52;acima
+EF02;Turbidez;2017-02-06 10:00:00;1042,07;acima
+EF02;Turbidez;2017-02-06 13:00:00;1170,77;acima
+EF02;Turbidez;2017-02-06 14:00:00;1203,66;acima
+EF02;Turbidez;2017-02-06 15:00:00;1153,77;acima
+EF02;Turbidez;2017-02-06 16:00:00;1221,46;acima
+EF02;Turbidez;2017-02-06 17:00:00;1289,47;acima
+EF02;Turbidez;2017-02-06 18:00:00;1284,88;acima
+EF02;Turbidez;2017-02-06 19:00:00;1283,84;acima
+EF02;Turbidez;2017-02-06 20:00:00;1168,54;acima
+EF02;Turbidez;2017-02-06 21:00:00;1172,61;acima
+EF02;Turbidez;2017-02-06 22:00:00;1175,6;acima
+EF02;Turbidez;2017-02-06 23:00:00;1294,94;acima
+EF02;Turbidez;2017-02-07 00:00:00;1277,84;acima
+EF02;Turbidez;2017-02-07 01:00:00;1185,73;acima
+EF02;Turbidez;2017-02-07 02:00:00;1304,52;acima
+EF02;Turbidez;2017-02-07 03:00:00;1277,32;acima
+EF02;Turbidez;2017-02-07 04:00:00;1275,65;acima
+EF02;Turbidez;2017-02-07 05:00:00;1243,33;acima
+EF02;Turbidez;2017-02-07 06:00:00;1289,86;acima
+EF02;Turbidez;2017-02-07 07:00:00;1264,46;acima
+EF02;Turbidez;2017-02-07 08:00:00;1206,21;acima
+EF02;Turbidez;2017-02-07 09:00:00;1254,75;acima
+EF02;Turbidez;2017-02-07 10:00:00;1245,28;acima
+EF02;Turbidez;2017-02-07 11:00:00;1196,59;acima
+EF02;Turbidez;2017-02-07 12:00:00;1233,66;acima
+EF02;Turbidez;2017-02-07 13:00:00;1248,87;acima
+EF02;Turbidez;2017-02-07 14:00:00;1248,29;acima
+EF02;Turbidez;2017-02-07 15:00:00;1118,0;acima
+EF02;Turbidez;2017-02-07 16:00:00;1104,68;acima
+EF02;Turbidez;2017-02-07 17:00:00;1275,96;acima
+EF02;Turbidez;2017-02-07 18:00:00;1217,41;acima
+EF02;Turbidez;2017-02-07 19:00:00;1187,66;acima
+EF02;Turbidez;2017-02-07 20:00:00;1207,12;acima
+EF02;Turbidez;2017-02-07 21:00:00;1286,41;acima
+EF02;Turbidez;2017-02-07 22:00:00;1225,37;acima
+EF02;Turbidez;2017-02-07 23:00:00;1267,65;acima
+EF02;Turbidez;2017-02-08 00:00:00;1063,27;acima
+EF02;Turbidez;2017-02-08 01:00:00;1191,38;acima
+EF02;Turbidez;2017-02-08 02:00:00;1258,54;acima
+EF02;Turbidez;2017-02-08 03:00:00;1169,05;acima
+EF02;Turbidez;2017-02-08 04:00:00;1170,55;acima
+EF02;Turbidez;2017-02-08 05:00:00;1069,65;acima
+EF02;Turbidez;2017-02-08 06:00:00;1173,24;acima
+EF02;Turbidez;2017-02-08 07:00:00;1210,8;acima
+EF02;Turbidez;2017-02-08 08:00:00;1288,12;acima
+EF02;Turbidez;2017-02-08 09:00:00;1146,76;acima
+EF02;Turbidez;2017-02-08 10:00:00;1182,72;acima
+EF02;Turbidez;2017-02-08 11:00:00;1169,78;acima
+EF02;Turbidez;2017-02-08 12:00:00;1233,04;acima
+EF02;Turbidez;2017-02-08 13:00:00;1079,29;acima
+EF02;Turbidez;2017-02-08 14:00:00;1156,07;acima
+EF02;Turbidez;2017-02-08 15:00:00;1171,32;acima
+EF02;Turbidez;2017-02-08 16:00:00;1207,44;acima
+EF02;Turbidez;2017-02-08 17:00:00;1191,78;acima
+EF02;Turbidez;2017-02-08 18:00:00;1285,25;acima
+EF02;Turbidez;2017-02-08 19:00:00;1144,75;acima
+EF02;Turbidez;2017-02-08 20:00:00;1292,07;acima
+EF02;Turbidez;2017-02-08 21:00:00;1122,4;acima
+EF02;Turbidez;2017-02-08 22:00:00;1181,65;acima
+EF02;Turbidez;2017-02-08 23:00:00;1079,61;acima
+EF02;Turbidez;2017-02-09 00:00:00;1207,04;acima
+EF02;Turbidez;2017-02-09 01:00:00;1187,02;acima
+EF02;Turbidez;2017-02-09 02:00:00;1227,87;acima
+EF02;Turbidez;2017-02-09 03:00:00;1145,44;acima
+EF02;Turbidez;2017-02-09 04:00:00;1131,06;acima
+EF02;Turbidez;2017-02-09 05:00:00;1124,87;acima
+EF02;Turbidez;2017-02-09 06:00:00;1220,41;acima
+EF02;Turbidez;2017-02-09 07:00:00;1188,22;acima
+EF02;Turbidez;2017-02-09 08:00:00;1164,57;acima
+EF02;Turbidez;2017-02-09 09:00:00;1205,47;acima
+EF02;Turbidez;2017-02-09 10:00:00;1058,45;acima
+EF02;Turbidez;2021-11-16 20:00:00;-0,15;abaixo
+EF02;Turbidez;2021-11-16 21:00:00;-0,41;abaixo
+EF02;Turbidez;2021-11-16 22:00:00;-0,56;abaixo
+EF02;Turbidez;2021-11-16 23:00:00;-0,66;abaixo
+EF02;Turbidez;2021-11-17 00:00:00;-0,72;abaixo
+EF02;Turbidez;2021-11-17 01:00:00;-0,78;abaixo
+EF02;Turbidez;2021-11-17 02:00:00;-0,82;abaixo
+EF02;Turbidez;2021-11-17 03:00:00;-0,85;abaixo
+EF02;Turbidez;2021-11-17 04:00:00;-0,85;abaixo
+EF02;Turbidez;2021-11-17 05:00:00;-0,86;abaixo
+EF02;Turbidez;2021-11-17 06:00:00;-0,84;abaixo
+EF02;Turbidez;2021-11-17 07:00:00;-0,82;abaixo
+EF02;Turbidez;2021-11-17 08:00:00;-0,8;abaixo
+EF02;Turbidez;2021-11-17 09:00:00;-0,74;abaixo
+EF02;Turbidez;2021-11-17 10:00:00;-0,67;abaixo
+EF02;Turbidez;2021-11-17 11:00:00;-0,58;abaixo
+EF02;Turbidez;2021-11-17 12:00:00;-0,4;abaixo
+EF02;Turbidez;2021-11-17 13:00:00;-0,18;abaixo
+EF03;Oxigênio dissolvido;2021-10-19 20:00:00;-0,01;abaixo
+EF03;Oxigênio dissolvido;2021-10-19 21:00:00;-0,01;abaixo
+EF03;Oxigênio dissolvido;2021-10-19 22:00:00;-0,02;abaixo
+EF03;Oxigênio dissolvido;2021-10-19 23:00:00;-0,02;abaixo
+EF03;Oxigênio dissolvido;2021-10-20 00:00:00;-0,02;abaixo
+EF03;Oxigênio dissolvido;2021-10-20 01:00:00;-0,03;abaixo
+EF03;Oxigênio dissolvido;2021-10-20 02:00:00;-0,02;abaixo
+EF03;Oxigênio dissolvido;2021-10-20 03:00:00;-0,03;abaixo
+EF03;Oxigênio dissolvido;2021-10-20 04:00:00;-0,02;abaixo
+EF03;Oxigênio dissolvido;2021-10-20 05:00:00;-0,01;abaixo
+EF03;Oxigênio dissolvido;2021-10-20 06:00:00;-0,01;abaixo
+EF03;Oxigênio dissolvido;2021-10-20 07:00:00;-0,02;abaixo
+EF03;Oxigênio dissolvido;2021-10-20 08:00:00;-0,02;abaixo
+EF03;Oxigênio dissolvido;2021-10-20 09:00:00;-0,02;abaixo
+EF03;Oxigênio dissolvido;2021-10-20 10:00:00;-0,02;abaixo
+EF03;Oxigênio dissolvido;2021-10-20 11:00:00;-0,02;abaixo
+EF03;Oxigênio dissolvido;2026-08-21 02:00:00;-0,01;abaixo
+EF03;Oxigênio dissolvido;2026-08-21 03:00:00;-0,02;abaixo
+EF03;Oxigênio dissolvido;2026-08-21 04:00:00;-0,01;abaixo
+EF03;Turbidez;2019-02-05 02:00:00;1086,97;acima
+EF03;Turbidez;2019-02-05 03:00:00;1843,68;acima
+EF03;Turbidez;2019-02-06 07:00:00;1362,05;acima
+EF03;Turbidez;2019-03-04 13:00:00;1044,03;acima
+EF03;Turbidez;2019-03-14 16:00:00;1021,39;acima
+EF03;Turbidez;2019-12-13 22:00:00;1004,45;acima
+EF03;Turbidez;2019-12-19 21:00:00;2712,84;acima
+EF03;Turbidez;2019-12-19 22:00:00;1016,16;acima
+EF03;Turbidez;2019-12-19 23:00:00;1277,05;acima
+EF03;Turbidez;2019-12-20 00:00:00;1958,66;acima
+EF03;Turbidez;2019-12-20 01:00:00;1780,33;acima
+EF03;Turbidez;2019-12-20 02:00:00;1070,31;acima
+EF03;Turbidez;2019-12-20 03:00:00;1202,57;acima
+EF03;Turbidez;2019-12-20 04:00:00;2034,23;acima
+EF03;Turbidez;2019-12-20 05:00:00;2094,21;acima
+EF03;Turbidez;2019-12-20 06:00:00;2783,41;acima
+EF03;Turbidez;2019-12-20 07:00:00;2762,21;acima
+EF03;Turbidez;2019-12-20 08:00:00;1797,29;acima
+EF03;Turbidez;2019-12-20 09:00:00;1999,2;acima
+EF03;Turbidez;2019-12-20 10:00:00;1859,95;acima
+EF03;Turbidez;2019-12-20 11:00:00;2700,09;acima
+EF03;Turbidez;2019-12-20 12:00:00;2508,65;acima
+EF03;Turbidez;2019-12-20 13:00:00;2443,35;acima
+EF03;Turbidez;2019-12-20 14:00:00;2827,79;acima
+EF03;Turbidez;2019-12-20 15:00:00;3424,2;acima
+EF03;Turbidez;2019-12-20 16:00:00;2219,27;acima
+EF03;Turbidez;2019-12-20 17:00:00;1800,92;acima
+EF03;Turbidez;2019-12-20 20:00:00;1910,9;acima
+EF03;Turbidez;2019-12-20 21:00:00;1190,89;acima
+EF03;Turbidez;2019-12-21 09:00:00;1298,33;acima
+EF03;Turbidez;2019-12-21 10:00:00;2364,81;acima
+EF03;Turbidez;2019-12-21 11:00:00;1866,34;acima
+EF03;Turbidez;2019-12-21 12:00:00;1697,68;acima
+EF03;Turbidez;2019-12-21 13:00:00;1588,73;acima
+EF03;Turbidez;2019-12-21 17:00:00;2682,43;acima
+EF03;Turbidez;2020-08-18 12:00:00;1115,14;acima
+EF03;Turbidez;2020-11-18 10:00:00;1086,17;acima
+EF03;Turbidez;2020-11-18 11:00:00;1007,33;acima
+EF03;Turbidez;2023-01-21 04:00:00;1216,07;acima
+EF03;Turbidez;2023-01-21 07:00:00;1650,08;acima
+EF03;Turbidez;2023-01-21 08:00:00;3565,48;acima
+EF03;Turbidez;2023-01-21 09:00:00;1555,34;acima
+EF03;Turbidez;2023-01-21 10:00:00;2083,65;acima
+EF03;Turbidez;2023-01-21 11:00:00;3766,1;acima
+EF03;Turbidez;2023-01-21 12:00:00;3361,71;acima
+EF03;Turbidez;2023-01-21 13:00:00;1129,76;acima
+EF03;Turbidez;2023-01-21 14:00:00;1677,93;acima
+EF03;Turbidez;2023-01-21 17:00:00;1778,13;acima
+EF03;Turbidez;2023-01-21 18:00:00;1757,92;acima
+EF03;Turbidez;2023-01-21 21:00:00;1400,35;acima
+EF03;Turbidez;2023-01-21 22:00:00;2022,65;acima
+EF03;Turbidez;2023-01-23 07:00:00;1191,07;acima
+EF03;Turbidez;2023-01-23 08:00:00;1765,6;acima
+EF03;Turbidez;2023-01-23 09:00:00;3183,77;acima
+EF03;Turbidez;2023-01-23 14:00:00;1697,11;acima
+EF03;Turbidez;2023-01-23 16:00:00;1033,61;acima
+EF03;Turbidez;2023-01-23 20:00:00;1311,02;acima
+EF03;Turbidez;2023-01-23 21:00:00;1454,3;acima
+EF03;Turbidez;2023-01-24 06:00:00;1546,13;acima
+EF03;Turbidez;2024-03-24 04:00:00;1000,32;acima
+EF03;Turbidez;2024-12-22 04:00:00;1049,0;acima
+EF03;Turbidez;2024-12-22 05:00:00;1097,35;acima
+EF03;Turbidez;2024-12-22 06:00:00;1051,28;acima
+EF03;Turbidez;2024-12-22 07:00:00;1086,81;acima
+EF03;Turbidez;2025-12-12 10:00:00;1384,67;acima
+EF03;Turbidez;2025-12-12 16:00:00;1103,97;acima
+EF03;Turbidez;2025-12-12 17:00:00;1342,92;acima
+EF03;Turbidez;2025-12-13 00:00:00;1309,93;acima
+EF03;Turbidez;2025-12-13 06:00:00;1026,57;acima
+EF03;Turbidez;2025-12-13 08:00:00;1019,27;acima
+EF03;Turbidez;2025-12-13 09:00:00;1023,52;acima
+EF03;Turbidez;2025-12-13 10:00:00;1122,59;acima
+EF03;Turbidez;2025-12-13 12:00:00;1600,27;acima
+EF03;Turbidez;2025-12-13 13:00:00;1513,5;acima
+EF03;Turbidez;2025-12-13 14:00:00;1266,5;acima
+EF03;Turbidez;2025-12-13 15:00:00;1340,67;acima
+EF03;Turbidez;2025-12-13 16:00:00;1440,17;acima
+EF03;Turbidez;2025-12-13 17:00:00;1523,0;acima
+EF03;Turbidez;2025-12-13 18:00:00;1409,27;acima
+EF03;Turbidez;2025-12-13 19:00:00;1307,08;acima
+EF03;Turbidez;2025-12-13 20:00:00;1184,55;acima
+EF03;Turbidez;2025-12-13 21:00:00;1238,58;acima
+EF03;Turbidez;2025-12-13 22:00:00;1089,62;acima
+EF03;Turbidez;2025-12-13 23:00:00;1067,34;acima
+EF03;Turbidez;2025-12-14 00:00:00;1127,55;acima
+EF03;Turbidez;2025-12-14 01:00:00;1049,76;acima
+EF03;Turbidez;2025-12-14 03:00:00;1264,36;acima
+EF03;Turbidez;2025-12-14 04:00:00;1751,25;acima
+EF03;Turbidez;2025-12-14 05:00:00;1467,5;acima
+EF03;Turbidez;2025-12-14 06:00:00;1371,58;acima
+EF03;Turbidez;2025-12-14 07:00:00;1267,33;acima
+EF03;Turbidez;2025-12-14 08:00:00;1297,0;acima
+EF03;Turbidez;2025-12-14 09:00:00;1148,6;acima
+EF03;Turbidez;2025-12-14 10:00:00;1236,36;acima
+EF03;Turbidez;2025-12-14 11:00:00;1202,18;acima
+EF03;Turbidez;2025-12-14 12:00:00;1175,3;acima
+EF03;Turbidez;2025-12-14 13:00:00;1203,1;acima
+EF03;Turbidez;2025-12-14 14:00:00;1220,75;acima
+EF03;Turbidez;2025-12-14 15:00:00;1134,5;acima
+EF03;Turbidez;2025-12-14 16:00:00;1333,92;acima
+EF03;Turbidez;2025-12-14 17:00:00;1330,08;acima
+EF03;Turbidez;2025-12-14 18:00:00;1287,25;acima
+EF03;Turbidez;2025-12-14 19:00:00;1367,25;acima
+EF03;Turbidez;2025-12-14 20:00:00;1376,33;acima
+EF03;Turbidez;2025-12-14 21:00:00;1237,58;acima
+EF03;Turbidez;2025-12-15 01:00:00;1339,08;acima
+EF03;Turbidez;2025-12-15 02:00:00;1897,7;acima
+EF03;Turbidez;2025-12-15 03:00:00;1290,36;acima
+EF03;Turbidez;2025-12-15 12:00:00;1043,7;acima
+EF03;Turbidez;2025-12-15 15:00:00;1018,26;acima
+EF03;Turbidez;2025-12-15 16:00:00;1214,83;acima
+EF03;Turbidez;2025-12-15 17:00:00;1501,33;acima
+EF03;Turbidez;2025-12-15 18:00:00;1375,73;acima
+EF03;Turbidez;2025-12-15 20:00:00;1121,5;acima
+EF03;Turbidez;2025-12-16 01:00:00;1202,0;acima
+EF03;Turbidez;2025-12-16 15:00:00;1262,67;acima
+EF03;Turbidez;2025-12-16 16:00:00;1426,58;acima
+EF03;Turbidez;2025-12-16 17:00:00;1261,18;acima
+EF03;Turbidez;2025-12-16 18:00:00;1300,83;acima
+EF03;Turbidez;2025-12-16 19:00:00;1187,05;acima
+EF03;Turbidez;2025-12-16 20:00:00;1121,81;acima
+EF03;Turbidez;2025-12-16 22:00:00;1161,87;acima
+EF03;Turbidez;2025-12-16 23:00:00;1516,17;acima
+EF03;Turbidez;2025-12-17 00:00:00;1517,83;acima
+EF03;Turbidez;2025-12-17 01:00:00;1266,33;acima
+EF03;Turbidez;2025-12-17 02:00:00;1129,75;acima
+EF03;Turbidez;2025-12-17 03:00:00;1195,42;acima
+EF03;Turbidez;2025-12-17 04:00:00;1372,75;acima
+EF03;Turbidez;2025-12-17 05:00:00;1570,36;acima
+EF03;Turbidez;2025-12-17 06:00:00;1676,92;acima
+EF03;Turbidez;2025-12-17 07:00:00;1801,0;acima
+EF03;Turbidez;2025-12-17 08:00:00;1618,2;acima
+EF03;Turbidez;2025-12-17 09:00:00;1904,18;acima
+EF03;Turbidez;2025-12-17 10:00:00;1920,86;acima
+EF03;Turbidez;2025-12-17 11:00:00;2409,1;acima
+EF03;Turbidez;2025-12-17 12:00:00;2447,42;acima
+EF03;Turbidez;2025-12-17 13:00:00;2827,42;acima
+EF03;Turbidez;2025-12-17 14:00:00;2445,08;acima
+EF03;Turbidez;2025-12-17 15:00:00;2481,67;acima
+EF03;Turbidez;2025-12-17 16:00:00;2585,67;acima
+EF03;Turbidez;2025-12-17 17:00:00;2509,08;acima
+EF03;Turbidez;2025-12-17 18:00:00;2538,08;acima
+EF03;Turbidez;2025-12-17 19:00:00;2268,08;acima
+EF03;Turbidez;2025-12-17 20:00:00;2030,67;acima
+EF03;Turbidez;2025-12-17 21:00:00;1841,08;acima
+EF03;Turbidez;2025-12-17 22:00:00;1535,75;acima
+EF03;Turbidez;2025-12-17 23:00:00;1577,2;acima
+EF03;Turbidez;2025-12-18 00:00:00;1515,67;acima
+EF03;Turbidez;2025-12-18 01:00:00;1551,58;acima
+EF03;Turbidez;2025-12-18 02:00:00;1501,17;acima
+EF03;Turbidez;2025-12-18 03:00:00;1439,17;acima
+EF03;Turbidez;2025-12-18 04:00:00;1256,33;acima
+EF03;Turbidez;2025-12-18 05:00:00;1306,25;acima
+EF03;Turbidez;2025-12-18 06:00:00;1401,09;acima
+EF03;Turbidez;2025-12-18 07:00:00;1279,67;acima
+EF03;Turbidez;2025-12-18 08:00:00;1095,5;acima
+EF03;Turbidez;2025-12-18 09:00:00;1120,67;acima
+EF03;Turbidez;2025-12-18 10:00:00;1165,18;acima
+EF03;Turbidez;2025-12-18 11:00:00;1265,0;acima
+EF03;Turbidez;2026-04-03 19:00:00;-114,17;abaixo
+EF03;Turbidez;2026-04-03 20:00:00;-62,78;abaixo
+EF03;Turbidez;2026-05-22 21:00:00;1080,63;acima
+EF03;Turbidez;2026-05-22 22:00:00;2155,45;acima
+EF06;Turbidez;2017-03-07 07:00:00;1120,33;acima
+EF06;Turbidez;2017-03-07 08:00:00;1215,45;acima
+EF06;Turbidez;2017-03-07 09:00:00;1053,03;acima
+EF06;Turbidez;2019-01-05 06:00:00;1129,22;acima
+EF06;Turbidez;2019-01-05 07:00:00;1108,4;acima
+EF06;Turbidez;2019-01-05 08:00:00;1033,85;acima
+EF06;Turbidez;2019-01-26 00:00:00;1155,89;acima
+EF06;Turbidez;2019-01-26 01:00:00;1217,02;acima
+EF06;Turbidez;2019-02-13 11:00:00;1075,69;acima
+EF06;Turbidez;2019-02-13 12:00:00;1049,26;acima
+EF06;Turbidez;2019-03-04 11:00:00;1063,65;acima
+EF06;Turbidez;2020-01-10 13:00:00;1035,46;acima
+EF06;Turbidez;2020-12-08 11:00:00;1118,38;acima
+EF06;Turbidez;2020-12-08 12:00:00;1111,62;acima
+EF06;Turbidez;2020-12-08 13:00:00;1069,59;acima
+EF06;Turbidez;2022-03-12 17:00:00;1025,06;acima
+EF06;Turbidez;2022-11-30 09:00:00;1042,84;acima
+EF06;Turbidez;2022-11-30 10:00:00;1080,38;acima
+EF06;Turbidez;2022-11-30 11:00:00;1056,04;acima
+EF06;Turbidez;2023-01-17 01:00:00;1021,17;acima
+EF06;Turbidez;2023-01-17 02:00:00;1176,58;acima
+EF06;Turbidez;2023-01-17 03:00:00;1088,83;acima
+EF06;Turbidez;2023-02-01 02:00:00;1042,65;acima
+EF06;Turbidez;2023-02-01 03:00:00;1392,25;acima
+EF06;Turbidez;2023-02-01 04:00:00;1383,17;acima
+EF06;Turbidez;2023-02-01 05:00:00;1164,24;acima
+EF06;Turbidez;2023-02-01 06:00:00;1033,97;acima
+EF06;Turbidez;2023-02-19 01:00:00;1010,78;acima
+EF06;Turbidez;2023-03-11 07:00:00;1056,56;acima
+EF06;Turbidez;2023-03-11 08:00:00;1080,45;acima
+EF06;Turbidez;2023-03-11 09:00:00;1009,78;acima
+EF06;Turbidez;2023-11-24 03:00:00;1297,92;acima
+EF06;Turbidez;2023-11-24 04:00:00;1240,56;acima
+EF06;Turbidez;2023-11-24 05:00:00;1096,33;acima
+EF06;Turbidez;2023-11-24 06:00:00;1087,08;acima
+EF06;Turbidez;2024-03-09 14:00:00;1047,0;acima
+EF06;Turbidez;2024-11-16 09:00:00;1020,58;acima
+EF06;Turbidez;2024-11-16 10:00:00;1116,73;acima
+EF06;Turbidez;2024-11-16 11:00:00;1087,75;acima
+EF06;Turbidez;2024-11-16 12:00:00;1047,88;acima
+EF06;Turbidez;2025-01-30 02:00:00;1138,0;acima
+EF06;Turbidez;2025-01-30 03:00:00;1050,17;acima
+EF06;Turbidez;2025-01-30 04:00:00;1109,17;acima
+EF06;Turbidez;2025-01-30 05:00:00;1111,58;acima
+EF06;Turbidez;2026-10-25 16:00:00;1017,58;acima
+EF06;Turbidez;2026-10-25 17:00:00;1076,5;acima
+EF06;Turbidez;2026-10-25 18:00:00;1036,25;acima
+EF08;Oxigênio dissolvido;2017-08-27 17:00:00;14,08;acima
+EF08;Oxigênio dissolvido;2017-08-27 18:00:00;14,17;acima
+EF08;Oxigênio dissolvido;2017-08-28 13:00:00;14,18;acima
+EF08;Oxigênio dissolvido;2017-08-28 14:00:00;14,69;acima
+EF08;Oxigênio dissolvido;2017-08-28 15:00:00;14,98;acima
+EF08;Oxigênio dissolvido;2017-08-28 16:00:00;15,69;acima
+EF08;Oxigênio dissolvido;2017-08-28 17:00:00;15,16;acima
+EF08;Oxigênio dissolvido;2017-08-28 18:00:00;14,68;acima
+EF08;Oxigênio dissolvido;2017-08-28 19:00:00;14,02;acima
+EF08;Oxigênio dissolvido;2017-08-29 19:00:00;14,24;acima
+EF08;Oxigênio dissolvido;2017-08-29 20:00:00;14,93;acima
+EF08;Oxigênio dissolvido;2017-08-29 21:00:00;15,35;acima
+EF08;Oxigênio dissolvido;2017-08-29 22:00:00;15,47;acima
+EF08;Oxigênio dissolvido;2017-08-29 23:00:00;15,46;acima
+EF08;Oxigênio dissolvido;2017-08-30 00:00:00;15,06;acima
+EF08;Oxigênio dissolvido;2017-08-30 01:00:00;14,65;acima
+EF08;Oxigênio dissolvido;2017-08-30 02:00:00;14,16;acima
+EF08;Oxigênio dissolvido;2017-09-21 14:00:00;16,38;acima
+EF08;Oxigênio dissolvido;2017-09-21 15:00:00;16,61;acima
+EF08;Oxigênio dissolvido;2017-09-21 16:00:00;15,75;acima
+EF08;Oxigênio dissolvido;2017-09-21 17:00:00;15,93;acima
+EF08;Oxigênio dissolvido;2017-09-21 18:00:00;15,3;acima
+EF08;Oxigênio dissolvido;2017-09-21 19:00:00;14,33;acima
+EF08;Oxigênio dissolvido;2018-02-08 11:00:00;14,05;acima
+EF08;Oxigênio dissolvido;2018-02-08 12:00:00;15,64;acima
+EF08;Oxigênio dissolvido;2018-02-08 13:00:00;16,69;acima
+EF08;Oxigênio dissolvido;2018-02-08 14:00:00;16,8;acima
+EF08;Oxigênio dissolvido;2018-02-08 15:00:00;15,82;acima
+EF08;Oxigênio dissolvido;2018-02-08 16:00:00;16,57;acima
+EF08;Oxigênio dissolvido;2018-02-08 17:00:00;17,09;acima
+EF08;Oxigênio dissolvido;2018-02-08 18:00:00;16,42;acima
+EF08;Oxigênio dissolvido;2018-02-08 19:00:00;15,77;acima
+EF08;Oxigênio dissolvido;2018-02-08 20:00:00;15,42;acima
+EF08;Oxigênio dissolvido;2018-02-08 21:00:00;15,19;acima
+EF08;Oxigênio dissolvido;2018-02-08 22:00:00;14,91;acima
+EF08;Oxigênio dissolvido;2018-02-08 23:00:00;14,61;acima
+EF08;Oxigênio dissolvido;2018-02-09 00:00:00;14,05;acima
+EF08;Oxigênio dissolvido;2018-02-09 16:00:00;14,98;acima
+EF08;Oxigênio dissolvido;2018-02-25 16:00:00;14,78;acima
+EF08;Oxigênio dissolvido;2018-02-25 17:00:00;14,38;acima
+EF08;Oxigênio dissolvido;2018-02-26 14:00:00;17,63;acima
+EF08;Oxigênio dissolvido;2018-02-26 15:00:00;16,87;acima
+EF08;Oxigênio dissolvido;2018-02-28 15:00:00;16,18;acima
+EF08;Oxigênio dissolvido;2018-02-28 16:00:00;16,42;acima
+EF08;Oxigênio dissolvido;2018-02-28 17:00:00;16,14;acima
+EF08;Oxigênio dissolvido;2018-02-28 18:00:00;15,87;acima
+EF08;Oxigênio dissolvido;2018-02-28 19:00:00;15,63;acima
+EF08;Oxigênio dissolvido;2018-02-28 20:00:00;14,05;acima
+EF08;Oxigênio dissolvido;2018-03-01 13:00:00;14,28;acima
+EF08;Oxigênio dissolvido;2018-03-01 14:00:00;14,55;acima
+EF08;Oxigênio dissolvido;2018-03-10 13:00:00;14,51;acima
+EF08;Oxigênio dissolvido;2018-03-10 14:00:00;14,45;acima
+EF08;Oxigênio dissolvido;2018-03-10 15:00:00;14,01;acima
+EF08;Oxigênio dissolvido;2018-03-11 14:00:00;14,56;acima
+EF08;Oxigênio dissolvido;2018-03-11 15:00:00;14,12;acima
+EF08;Oxigênio dissolvido;2018-03-17 15:00:00;14,31;acima
+EF08;Oxigênio dissolvido;2018-03-20 14:00:00;14,37;acima
+EF08;Oxigênio dissolvido;2018-03-20 15:00:00;14,94;acima
+EF08;Oxigênio dissolvido;2018-03-20 16:00:00;15,13;acima
+EF08;Oxigênio dissolvido;2018-03-20 17:00:00;14,24;acima
+EF08;Oxigênio dissolvido;2018-03-21 14:00:00;14,69;acima
+EF08;Oxigênio dissolvido;2018-03-21 15:00:00;14,26;acima
+EF08;Oxigênio dissolvido;2018-03-23 15:00:00;20,14;acima
+EF08;Oxigênio dissolvido;2018-03-23 16:00:00;16,6;acima
+EF08;Oxigênio dissolvido;2018-04-07 18:00:00;14,04;acima
+EF08;Oxigênio dissolvido;2018-04-08 16:00:00;14,83;acima
+EF08;Oxigênio dissolvido;2018-04-08 17:00:00;14,81;acima
+EF08;Oxigênio dissolvido;2018-07-14 19:00:00;14,47;acima
+EF08;Oxigênio dissolvido;2018-07-14 20:00:00;14,54;acima
+EF08;Oxigênio dissolvido;2018-07-16 22:00:00;14,17;acima
+EF08;Oxigênio dissolvido;2018-11-12 13:00:00;14,26;acima
+EF08;Oxigênio dissolvido;2018-11-12 14:00:00;14,72;acima
+EF08;Oxigênio dissolvido;2018-11-12 15:00:00;14,49;acima
+EF08;Oxigênio dissolvido;2019-01-09 14:00:00;16,05;acima
+EF08;Oxigênio dissolvido;2019-01-09 15:00:00;17,41;acima
+EF08;Oxigênio dissolvido;2019-01-09 16:00:00;17,79;acima
+EF08;Oxigênio dissolvido;2019-01-09 17:00:00;18,33;acima
+EF08;Oxigênio dissolvido;2019-01-09 18:00:00;18,38;acima
+EF08;Oxigênio dissolvido;2019-01-09 19:00:00;18,33;acima
+EF08;Oxigênio dissolvido;2019-01-09 20:00:00;17,91;acima
+EF08;Oxigênio dissolvido;2019-01-09 21:00:00;17,14;acima
+EF08;Oxigênio dissolvido;2019-01-09 22:00:00;16,35;acima
+EF08;Oxigênio dissolvido;2019-01-09 23:00:00;14,6;acima
+EF08;Oxigênio dissolvido;2019-01-11 11:00:00;14,47;acima
+EF08;Oxigênio dissolvido;2019-01-11 12:00:00;15,6;acima
+EF08;Oxigênio dissolvido;2019-01-11 13:00:00;17,26;acima
+EF08;Oxigênio dissolvido;2019-01-11 14:00:00;18,44;acima
+EF08;Oxigênio dissolvido;2019-01-11 15:00:00;18,47;acima
+EF08;Oxigênio dissolvido;2019-01-11 16:00:00;17,83;acima
+EF08;Oxigênio dissolvido;2019-01-11 17:00:00;17,21;acima
+EF08;Oxigênio dissolvido;2019-01-11 18:00:00;16,86;acima
+EF08;Oxigênio dissolvido;2019-01-11 19:00:00;15,76;acima
+EF08;Oxigênio dissolvido;2019-01-11 20:00:00;15,68;acima
+EF08;Oxigênio dissolvido;2019-01-11 21:00:00;15,09;acima
+EF08;Oxigênio dissolvido;2019-01-11 22:00:00;14,6;acima
+EF08;Oxigênio dissolvido;2019-01-11 23:00:00;14,28;acima
+EF08;Oxigênio dissolvido;2019-01-12 11:00:00;15,13;acima
+EF08;Oxigênio dissolvido;2019-01-12 12:00:00;16,16;acima
+EF08;Oxigênio dissolvido;2019-01-12 13:00:00;16,74;acima
+EF08;Oxigênio dissolvido;2019-01-12 14:00:00;17,62;acima
+EF08;Oxigênio dissolvido;2019-01-12 15:00:00;17,14;acima
+EF08;Oxigênio dissolvido;2019-01-12 16:00:00;15,94;acima
+EF08;Oxigênio dissolvido;2019-01-12 17:00:00;16,3;acima
+EF08;Oxigênio dissolvido;2019-01-12 18:00:00;16,68;acima
+EF08;Oxigênio dissolvido;2019-01-12 19:00:00;16,04;acima
+EF08;Oxigênio dissolvido;2019-01-12 20:00:00;15,68;acima
+EF08;Oxigênio dissolvido;2019-01-12 21:00:00;14,81;acima
+EF08;Oxigênio dissolvido;2019-01-12 22:00:00;14,52;acima
+EF08;Oxigênio dissolvido;2019-01-12 23:00:00;14,42;acima
+EF08;Oxigênio dissolvido;2019-01-13 16:00:00;15,07;acima
+EF08;Oxigênio dissolvido;2019-01-13 17:00:00;15,64;acima
+EF08;Oxigênio dissolvido;2019-01-13 18:00:00;15,36;acima
+EF08;Oxigênio dissolvido;2019-01-13 19:00:00;14,89;acima
+EF08;Oxigênio dissolvido;2019-01-13 20:00:00;14,6;acima
+EF08;Oxigênio dissolvido;2019-01-13 21:00:00;14,54;acima
+EF08;Oxigênio dissolvido;2019-01-13 22:00:00;14,18;acima
+EF08;Oxigênio dissolvido;2019-01-14 10:00:00;15,16;acima
+EF08;Oxigênio dissolvido;2019-01-14 11:00:00;14,34;acima
+EF08;Oxigênio dissolvido;2019-01-23 15:00:00;14,6;acima
+EF08;Oxigênio dissolvido;2019-01-23 16:00:00;14,35;acima
+EF08;Oxigênio dissolvido;2019-01-29 13:00:00;14,36;acima
+EF08;Oxigênio dissolvido;2019-01-29 14:00:00;15,09;acima
+EF08;Oxigênio dissolvido;2019-01-29 15:00:00;15,22;acima
+EF08;Oxigênio dissolvido;2019-01-29 16:00:00;15,13;acima
+EF08;Oxigênio dissolvido;2019-01-29 17:00:00;14,29;acima
+EF08;Oxigênio dissolvido;2019-01-29 18:00:00;14,94;acima
+EF08;Oxigênio dissolvido;2019-01-29 19:00:00;14,21;acima
+EF08;Oxigênio dissolvido;2019-01-29 20:00:00;14,07;acima
+EF08;Oxigênio dissolvido;2019-01-30 13:00:00;14,17;acima
+EF08;Oxigênio dissolvido;2019-01-30 14:00:00;15,51;acima
+EF08;Oxigênio dissolvido;2019-01-30 15:00:00;16,99;acima
+EF08;Oxigênio dissolvido;2019-01-30 16:00:00;17,46;acima
+EF08;Oxigênio dissolvido;2019-01-30 17:00:00;17,03;acima
+EF08;Oxigênio dissolvido;2019-01-30 18:00:00;16,31;acima
+EF08;Oxigênio dissolvido;2019-01-30 19:00:00;14,6;acima
+EF08;Oxigênio dissolvido;2019-01-30 20:00:00;14,1;acima
+EF08;Oxigênio dissolvido;2019-01-31 14:00:00;18,89;acima
+EF08;Oxigênio dissolvido;2019-01-31 15:00:00;19,72;acima
+EF08;Oxigênio dissolvido;2019-01-31 16:00:00;19,3;acima
+EF08;Oxigênio dissolvido;2019-01-31 17:00:00;19,41;acima
+EF08;Oxigênio dissolvido;2019-01-31 18:00:00;19,19;acima
+EF08;Oxigênio dissolvido;2019-01-31 19:00:00;18,35;acima
+EF08;Oxigênio dissolvido;2019-01-31 20:00:00;17,34;acima
+EF08;Oxigênio dissolvido;2019-01-31 21:00:00;17,41;acima
+EF08;Oxigênio dissolvido;2019-01-31 22:00:00;16,86;acima
+EF08;Oxigênio dissolvido;2019-01-31 23:00:00;15,81;acima
+EF08;Oxigênio dissolvido;2019-02-01 00:00:00;15,49;acima
+EF08;Oxigênio dissolvido;2019-02-01 01:00:00;14,62;acima
+EF08;Oxigênio dissolvido;2019-02-01 08:00:00;14,31;acima
+EF08;Oxigênio dissolvido;2019-02-01 09:00:00;14,07;acima
+EF08;Oxigênio dissolvido;2019-02-01 10:00:00;15,5;acima
+EF08;Oxigênio dissolvido;2019-02-01 11:00:00;16,58;acima
+EF08;Oxigênio dissolvido;2019-02-01 12:00:00;14,39;acima
+EF08;Oxigênio dissolvido;2019-02-01 16:00:00;19,22;acima
+EF08;Oxigênio dissolvido;2019-02-01 17:00:00;18,24;acima
+EF08;Oxigênio dissolvido;2019-02-01 18:00:00;18,35;acima
+EF08;Oxigênio dissolvido;2019-02-01 19:00:00;17,95;acima
+EF08;Oxigênio dissolvido;2019-02-01 20:00:00;16,83;acima
+EF08;Oxigênio dissolvido;2019-02-01 21:00:00;16,65;acima
+EF08;Oxigênio dissolvido;2019-02-01 22:00:00;15,49;acima
+EF08;Oxigênio dissolvido;2019-02-01 23:00:00;15,46;acima
+EF08;Oxigênio dissolvido;2019-02-02 00:00:00;15,5;acima
+EF08;Oxigênio dissolvido;2019-02-02 01:00:00;15,31;acima
+EF08;Oxigênio dissolvido;2019-02-02 02:00:00;14,59;acima
+EF08;Oxigênio dissolvido;2019-02-02 03:00:00;14,14;acima
+EF08;Oxigênio dissolvido;2019-02-02 16:00:00;14,43;acima
+EF08;Oxigênio dissolvido;2019-02-02 17:00:00;15,92;acima
+EF08;Oxigênio dissolvido;2019-02-02 18:00:00;15,98;acima
+EF08;Oxigênio dissolvido;2019-02-02 19:00:00;15,29;acima
+EF08;Oxigênio dissolvido;2019-02-02 20:00:00;14,83;acima
+EF08;Oxigênio dissolvido;2019-02-02 21:00:00;14,34;acima
+EF08;Oxigênio dissolvido;2019-02-02 22:00:00;14,26;acima
+EF08;Oxigênio dissolvido;2019-02-02 23:00:00;14,14;acima
+EF08;Oxigênio dissolvido;2019-02-03 16:00:00;14,18;acima
+EF08;Oxigênio dissolvido;2019-03-25 16:00:00;14,68;acima
+EF08;Oxigênio dissolvido;2019-03-25 17:00:00;16,02;acima
+EF08;Oxigênio dissolvido;2019-03-25 18:00:00;14,74;acima
+EF08;Oxigênio dissolvido;2019-03-25 19:00:00;14,39;acima
+EF08;Oxigênio dissolvido;2019-03-25 20:00:00;14,58;acima
+EF08;Oxigênio dissolvido;2019-04-02 15:00:00;14,51;acima
+EF08;Oxigênio dissolvido;2019-04-02 16:00:00;14,86;acima
+EF08;Oxigênio dissolvido;2019-04-02 17:00:00;14,59;acima
+EF08;Oxigênio dissolvido;2019-04-19 15:00:00;14,37;acima
+EF08;Oxigênio dissolvido;2019-04-19 16:00:00;14,2;acima
+EF08;Oxigênio dissolvido;2020-09-09 17:00:00;14,53;acima
+EF08;Oxigênio dissolvido;2020-09-11 16:00:00;14,05;acima
+EF08;Oxigênio dissolvido;2020-09-13 16:00:00;14,71;acima
+EF08;Oxigênio dissolvido;2020-09-13 17:00:00;14,14;acima
+EF08;Oxigênio dissolvido;2020-09-13 18:00:00;14,09;acima
+EF08;Oxigênio dissolvido;2020-09-13 19:00:00;14,02;acima
+EF08;Oxigênio dissolvido;2020-10-12 15:00:00;14,06;acima
+EF08;Oxigênio dissolvido;2020-10-12 16:00:00;14,34;acima
+EF08;Oxigênio dissolvido;2020-10-12 17:00:00;14,17;acima
+EF08;Oxigênio dissolvido;2020-10-13 12:00:00;14,97;acima
+EF08;Oxigênio dissolvido;2020-10-13 13:00:00;15,79;acima
+EF08;Oxigênio dissolvido;2020-10-13 15:00:00;14,11;acima
+EF08;Oxigênio dissolvido;2020-10-13 16:00:00;16,28;acima
+EF08;Oxigênio dissolvido;2020-10-13 17:00:00;15,74;acima
+EF08;Oxigênio dissolvido;2020-10-13 18:00:00;15,85;acima
+EF08;Oxigênio dissolvido;2020-10-13 19:00:00;15,61;acima
+EF08;Oxigênio dissolvido;2020-10-13 20:00:00;15,16;acima
+EF08;Oxigênio dissolvido;2020-10-13 21:00:00;15,12;acima
+EF08;Oxigênio dissolvido;2020-10-14 10:00:00;14,21;acima
+EF08;Oxigênio dissolvido;2020-10-14 11:00:00;15,09;acima
+EF08;Oxigênio dissolvido;2020-10-14 12:00:00;16,02;acima
+EF08;Oxigênio dissolvido;2020-10-14 13:00:00;17,11;acima
+EF08;Oxigênio dissolvido;2020-10-14 14:00:00;17,8;acima
+EF08;Oxigênio dissolvido;2020-10-14 15:00:00;18,09;acima
+EF08;Oxigênio dissolvido;2020-10-14 16:00:00;17,36;acima
+EF08;Oxigênio dissolvido;2020-10-14 17:00:00;16,69;acima
+EF08;Oxigênio dissolvido;2020-10-14 18:00:00;15,89;acima
+EF08;Oxigênio dissolvido;2020-10-14 19:00:00;15,47;acima
+EF08;Oxigênio dissolvido;2020-10-14 20:00:00;15,11;acima
+EF08;Oxigênio dissolvido;2020-10-14 21:00:00;14,81;acima
+EF08;Oxigênio dissolvido;2020-10-14 22:00:00;14,54;acima
+EF08;Oxigênio dissolvido;2020-10-14 23:00:00;14,17;acima
+EF08;Oxigênio dissolvido;2020-11-07 13:00:00;14,32;acima
+EF08;Oxigênio dissolvido;2020-11-07 14:00:00;14,49;acima
+EF08;Oxigênio dissolvido;2020-11-07 15:00:00;14,46;acima
+EF08;Oxigênio dissolvido;2020-11-07 16:00:00;15,03;acima
+EF08;Oxigênio dissolvido;2020-11-07 17:00:00;14,5;acima
+EF08;Oxigênio dissolvido;2020-11-08 10:00:00;14,14;acima
+EF08;Oxigênio dissolvido;2020-11-08 11:00:00;14,88;acima
+EF08;Oxigênio dissolvido;2020-11-08 12:00:00;14,7;acima
+EF08;Oxigênio dissolvido;2020-11-08 13:00:00;14,96;acima
+EF08;Oxigênio dissolvido;2020-11-08 14:00:00;15,45;acima
+EF08;Oxigênio dissolvido;2020-11-08 15:00:00;15,98;acima
+EF08;Oxigênio dissolvido;2020-11-08 16:00:00;16,25;acima
+EF08;Oxigênio dissolvido;2020-11-08 17:00:00;16,12;acima
+EF08;Oxigênio dissolvido;2020-11-08 18:00:00;15,83;acima
+EF08;Oxigênio dissolvido;2020-11-08 19:00:00;15,42;acima
+EF08;Oxigênio dissolvido;2020-11-08 20:00:00;15,26;acima
+EF08;Oxigênio dissolvido;2020-11-08 21:00:00;14,79;acima
+EF08;Oxigênio dissolvido;2020-11-09 13:00:00;14,16;acima
+EF08;Oxigênio dissolvido;2020-11-09 14:00:00;14,51;acima
+EF08;Oxigênio dissolvido;2020-11-09 15:00:00;14,66;acima
+EF08;Oxigênio dissolvido;2021-02-19 15:00:00;14,07;acima
+EF08;Oxigênio dissolvido;2021-03-13 16:00:00;14,3;acima
+EF08;Oxigênio dissolvido;2021-03-14 14:00:00;14,84;acima
+EF08;Oxigênio dissolvido;2021-03-14 15:00:00;14,95;acima
+EF08;Oxigênio dissolvido;2021-03-14 16:00:00;15,22;acima
+EF08;Oxigênio dissolvido;2021-03-14 17:00:00;14,97;acima
+EF08;Oxigênio dissolvido;2021-03-14 18:00:00;14,18;acima
+EF08;Oxigênio dissolvido;2021-03-15 13:00:00;14,21;acima
+EF08;Oxigênio dissolvido;2021-04-24 12:00:00;14,19;acima
+EF08;Oxigênio dissolvido;2021-04-24 13:00:00;15,29;acima
+EF08;Oxigênio dissolvido;2021-04-24 14:00:00;16,15;acima
+EF08;Oxigênio dissolvido;2021-04-24 15:00:00;16,4;acima
+EF08;Oxigênio dissolvido;2021-04-24 16:00:00;16,62;acima
+EF08;Oxigênio dissolvido;2021-04-24 17:00:00;16,31;acima
+EF08;Oxigênio dissolvido;2021-04-24 18:00:00;15,81;acima
+EF08;Oxigênio dissolvido;2021-04-24 19:00:00;15,32;acima
+EF08;Oxigênio dissolvido;2021-04-24 20:00:00;14,5;acima
+EF08;Oxigênio dissolvido;2021-04-25 15:00:00;15,0;acima
+EF08;Oxigênio dissolvido;2021-04-25 16:00:00;15,15;acima
+EF08;Oxigênio dissolvido;2021-04-25 17:00:00;16,21;acima
+EF08;Oxigênio dissolvido;2021-04-25 18:00:00;16,78;acima
+EF08;Oxigênio dissolvido;2021-04-25 19:00:00;15,03;acima
+EF08;Oxigênio dissolvido;2021-04-25 20:00:00;14,18;acima
+EF08;Oxigênio dissolvido;2021-04-26 12:00:00;14,2;acima
+EF08;Oxigênio dissolvido;2021-04-26 13:00:00;16,36;acima
+EF08;Oxigênio dissolvido;2021-04-26 14:00:00;16,64;acima
+EF08;Oxigênio dissolvido;2021-04-26 15:00:00;14,57;acima
+EF08;Oxigênio dissolvido;2021-04-28 17:00:00;14,08;acima
+EF08;Oxigênio dissolvido;2021-08-18 16:00:00;16,31;acima
+EF08;Oxigênio dissolvido;2021-08-18 17:00:00;14,44;acima
+EF08;Oxigênio dissolvido;2021-08-18 18:00:00;15,01;acima
+EF08;Oxigênio dissolvido;2021-08-18 19:00:00;15,98;acima
+EF08;Oxigênio dissolvido;2021-08-18 20:00:00;15,8;acima
+EF08;Oxigênio dissolvido;2021-08-18 21:00:00;14,9;acima
+EF08;Oxigênio dissolvido;2021-08-18 22:00:00;14,31;acima
+EF08;Oxigênio dissolvido;2021-08-18 23:00:00;14,45;acima
+EF08;Oxigênio dissolvido;2021-08-19 00:00:00;14,45;acima
+EF08;Oxigênio dissolvido;2021-08-19 01:00:00;14,1;acima
+EF08;Oxigênio dissolvido;2021-08-19 03:00:00;14,15;acima
+EF08;Oxigênio dissolvido;2021-08-19 22:00:00;14,84;acima
+EF08;Oxigênio dissolvido;2021-08-19 23:00:00;14,22;acima
+EF08;Oxigênio dissolvido;2021-08-20 00:00:00;14,01;acima
+EF08;Oxigênio dissolvido;2021-08-20 01:00:00;15,98;acima
+EF08;Oxigênio dissolvido;2021-08-20 02:00:00;15,78;acima
+EF08;Oxigênio dissolvido;2021-08-20 03:00:00;14,78;acima
+EF08;Oxigênio dissolvido;2021-08-20 04:00:00;14,38;acima
+EF08;Oxigênio dissolvido;2021-08-21 14:00:00;14,43;acima
+EF08;Oxigênio dissolvido;2021-08-21 15:00:00;14,77;acima
+EF08;Oxigênio dissolvido;2021-08-21 16:00:00;15,18;acima
+EF08;Oxigênio dissolvido;2021-08-21 17:00:00;14,87;acima
+EF08;Oxigênio dissolvido;2021-08-21 18:00:00;14,33;acima
+EF08;Oxigênio dissolvido;2021-08-21 19:00:00;14,05;acima
+EF08;Oxigênio dissolvido;2021-09-04 12:00:00;14,05;acima
+EF08;Oxigênio dissolvido;2021-09-04 13:00:00;14,7;acima
+EF08;Oxigênio dissolvido;2021-09-04 14:00:00;15,38;acima
+EF08;Oxigênio dissolvido;2021-09-04 15:00:00;15,64;acima
+EF08;Oxigênio dissolvido;2021-09-04 16:00:00;15,77;acima
+EF08;Oxigênio dissolvido;2021-09-04 17:00:00;15,47;acima
+EF08;Oxigênio dissolvido;2021-09-04 18:00:00;14,39;acima
+EF08;Oxigênio dissolvido;2021-09-04 19:00:00;15,18;acima
+EF08;Oxigênio dissolvido;2021-09-04 20:00:00;14,91;acima
+EF08;Oxigênio dissolvido;2021-09-04 21:00:00;14,66;acima
+EF08;Oxigênio dissolvido;2021-09-04 22:00:00;14,38;acima
+EF08;Oxigênio dissolvido;2021-09-28 16:00:00;15,11;acima
+EF08;Oxigênio dissolvido;2021-09-28 17:00:00;15,41;acima
+EF08;Oxigênio dissolvido;2021-09-28 18:00:00;14,52;acima
+EF08;Oxigênio dissolvido;2021-09-28 19:00:00;14,06;acima
+EF08;Oxigênio dissolvido;2021-11-06 16:00:00;14,2;acima
+EF08;Oxigênio dissolvido;2021-11-06 17:00:00;14,31;acima
+EF08;Oxigênio dissolvido;2022-01-20 16:00:00;14,26;acima
+EF08;Oxigênio dissolvido;2022-01-21 16:00:00;14,24;acima
+EF08;Oxigênio dissolvido;2022-01-21 17:00:00;15,27;acima
+EF08;Oxigênio dissolvido;2022-01-21 18:00:00;16,01;acima
+EF08;Oxigênio dissolvido;2022-01-21 19:00:00;15,28;acima
+EF08;Oxigênio dissolvido;2022-01-21 20:00:00;14,39;acima
+EF08;Oxigênio dissolvido;2022-01-21 21:00:00;14,08;acima
+EF08;Oxigênio dissolvido;2022-01-22 15:00:00;14,58;acima
+EF08;Oxigênio dissolvido;2022-01-22 16:00:00;14,6;acima
+EF08;Oxigênio dissolvido;2022-01-22 17:00:00;15,34;acima
+EF08;Oxigênio dissolvido;2022-01-22 18:00:00;14,71;acima
+EF08;Oxigênio dissolvido;2022-01-22 19:00:00;14,13;acima
+EF08;Oxigênio dissolvido;2022-07-23 15:00:00;14,18;acima
+EF08;Oxigênio dissolvido;2022-07-23 16:00:00;14,48;acima
+EF08;Oxigênio dissolvido;2022-07-23 17:00:00;15,62;acima
+EF08;Oxigênio dissolvido;2022-07-23 18:00:00;14,84;acima
+EF08;Oxigênio dissolvido;2022-07-24 19:00:00;14,07;acima
+EF08;Oxigênio dissolvido;2022-07-25 16:00:00;14,97;acima
+EF08;Oxigênio dissolvido;2022-07-25 17:00:00;15,99;acima
+EF08;Oxigênio dissolvido;2022-07-25 18:00:00;16,05;acima
+EF08;Oxigênio dissolvido;2022-07-25 19:00:00;15,36;acima
+EF08;Oxigênio dissolvido;2022-07-25 20:00:00;14,32;acima
+EF08;Oxigênio dissolvido;2022-08-03 13:00:00;15,67;acima
+EF08;Oxigênio dissolvido;2022-08-03 14:00:00;14,16;acima
+EF08;Oxigênio dissolvido;2022-08-03 15:00:00;15,05;acima
+EF08;Oxigênio dissolvido;2022-08-03 16:00:00;14,43;acima
+EF08;Oxigênio dissolvido;2022-08-14 20:00:00;14,1;acima
+EF08;Oxigênio dissolvido;2022-08-25 17:00:00;14,06;acima
+EF08;Oxigênio dissolvido;2022-08-25 18:00:00;14,34;acima
+EF08;Oxigênio dissolvido;2022-08-26 11:00:00;14,16;acima
+EF08;Oxigênio dissolvido;2022-08-26 12:00:00;14,34;acima
+EF08;Oxigênio dissolvido;2022-08-26 13:00:00;14,93;acima
+EF08;Oxigênio dissolvido;2022-08-26 14:00:00;16,26;acima
+EF08;Oxigênio dissolvido;2022-08-26 15:00:00;17,7;acima
+EF08;Oxigênio dissolvido;2022-08-26 16:00:00;18,15;acima
+EF08;Oxigênio dissolvido;2022-08-26 17:00:00;17,46;acima
+EF08;Oxigênio dissolvido;2022-08-26 18:00:00;16,89;acima
+EF08;Oxigênio dissolvido;2022-08-26 19:00:00;16,49;acima
+EF08;Oxigênio dissolvido;2022-08-26 20:00:00;17,13;acima
+EF08;Oxigênio dissolvido;2022-08-26 21:00:00;16,49;acima
+EF08;Oxigênio dissolvido;2022-08-26 22:00:00;16,08;acima
+EF08;Oxigênio dissolvido;2022-08-26 23:00:00;16,05;acima
+EF08;Oxigênio dissolvido;2022-08-27 00:00:00;15,78;acima
+EF08;Oxigênio dissolvido;2022-08-27 01:00:00;15,17;acima
+EF08;Oxigênio dissolvido;2022-08-27 02:00:00;15,13;acima
+EF08;Oxigênio dissolvido;2022-08-27 03:00:00;15,01;acima
+EF08;Oxigênio dissolvido;2022-08-27 04:00:00;14,85;acima
+EF08;Oxigênio dissolvido;2022-08-27 05:00:00;14,62;acima
+EF08;Oxigênio dissolvido;2022-08-27 06:00:00;14,2;acima
+EF08;Oxigênio dissolvido;2022-08-27 10:00:00;14,12;acima
+EF08;Oxigênio dissolvido;2022-08-28 11:00:00;14,06;acima
+EF08;Oxigênio dissolvido;2022-08-28 12:00:00;14,2;acima
+EF08;Oxigênio dissolvido;2022-09-21 12:00:00;14,44;acima
+EF08;Oxigênio dissolvido;2022-09-21 13:00:00;16,55;acima
+EF08;Oxigênio dissolvido;2022-09-21 14:00:00;15,86;acima
+EF08;Oxigênio dissolvido;2022-09-21 15:00:00;15,82;acima
+EF08;Oxigênio dissolvido;2022-09-21 16:00:00;15,04;acima
+EF08;Oxigênio dissolvido;2022-10-02 13:00:00;14,29;acima
+EF08;Oxigênio dissolvido;2022-10-02 14:00:00;15,95;acima
+EF08;Oxigênio dissolvido;2022-10-02 15:00:00;15,15;acima
+EF08;Oxigênio dissolvido;2022-10-02 16:00:00;15,47;acima
+EF08;Oxigênio dissolvido;2022-10-02 17:00:00;14,25;acima
+EF08;Oxigênio dissolvido;2022-10-05 13:00:00;14,19;acima
+EF08;Oxigênio dissolvido;2022-10-05 14:00:00;14,88;acima
+EF08;Oxigênio dissolvido;2022-10-05 15:00:00;14,34;acima
+EF08;Oxigênio dissolvido;2022-10-23 13:00:00;14,39;acima
+EF08;Oxigênio dissolvido;2022-10-23 14:00:00;14,48;acima
+EF08;Oxigênio dissolvido;2022-10-23 17:00:00;14,19;acima
+EF08;Oxigênio dissolvido;2022-11-10 13:00:00;15,23;acima
+EF08;Oxigênio dissolvido;2022-11-10 14:00:00;15,72;acima
+EF08;Oxigênio dissolvido;2022-11-10 15:00:00;15,58;acima
+EF08;Oxigênio dissolvido;2022-11-10 16:00:00;15,11;acima
+EF08;Oxigênio dissolvido;2022-11-10 17:00:00;14,92;acima
+EF08;Oxigênio dissolvido;2022-11-10 18:00:00;14,37;acima
+EF08;Oxigênio dissolvido;2022-12-09 16:00:00;15,68;acima
+EF08;Oxigênio dissolvido;2022-12-09 17:00:00;15,39;acima
+EF08;Oxigênio dissolvido;2022-12-09 18:00:00;15,55;acima
+EF08;Oxigênio dissolvido;2022-12-09 19:00:00;14,59;acima
+EF08;Oxigênio dissolvido;2022-12-10 17:00:00;14,68;acima
+EF08;Oxigênio dissolvido;2022-12-10 18:00:00;16,24;acima
+EF08;Oxigênio dissolvido;2022-12-10 19:00:00;15,87;acima
+EF08;Oxigênio dissolvido;2022-12-10 20:00:00;14,46;acima
+EF08;Oxigênio dissolvido;2023-07-24 13:00:00;14,59;acima
+EF08;Oxigênio dissolvido;2023-07-24 23:00:00;14,19;acima
+EF08;Oxigênio dissolvido;2023-07-25 01:00:00;14,31;acima
+EF08;Oxigênio dissolvido;2023-07-25 19:00:00;14,02;acima
+EF08;Oxigênio dissolvido;2023-07-25 20:00:00;15,45;acima
+EF08;Oxigênio dissolvido;2023-07-25 21:00:00;15,02;acima
+EF08;Oxigênio dissolvido;2023-07-25 22:00:00;14,66;acima
+EF08;Oxigênio dissolvido;2023-07-25 23:00:00;14,27;acima
+EF08;Oxigênio dissolvido;2023-07-26 00:00:00;14,51;acima
+EF08;Oxigênio dissolvido;2023-07-26 01:00:00;14,44;acima
+EF08;Oxigênio dissolvido;2023-07-26 02:00:00;14,3;acima
+EF08;Oxigênio dissolvido;2023-07-26 03:00:00;14,06;acima
+EF08;Oxigênio dissolvido;2023-08-03 15:00:00;14,34;acima
+EF08;Oxigênio dissolvido;2023-08-31 16:00:00;14,43;acima
+EF08;Oxigênio dissolvido;2023-08-31 17:00:00;14,06;acima
+EF08;Oxigênio dissolvido;2023-09-01 13:00:00;15,82;acima
+EF08;Oxigênio dissolvido;2023-09-01 14:00:00;16,58;acima
+EF08;Oxigênio dissolvido;2023-09-01 15:00:00;16,78;acima
+EF08;Oxigênio dissolvido;2023-09-01 16:00:00;16,56;acima
+EF08;Oxigênio dissolvido;2023-09-01 17:00:00;16,77;acima
+EF08;Oxigênio dissolvido;2023-09-01 18:00:00;16,23;acima
+EF08;Oxigênio dissolvido;2023-09-01 19:00:00;15,46;acima
+EF08;Oxigênio dissolvido;2023-09-01 20:00:00;14,92;acima
+EF08;Oxigênio dissolvido;2023-09-01 21:00:00;14,76;acima
+EF08;Oxigênio dissolvido;2023-09-01 22:00:00;14,88;acima
+EF08;Oxigênio dissolvido;2023-09-01 23:00:00;14,83;acima
+EF08;Oxigênio dissolvido;2023-09-02 00:00:00;14,76;acima
+EF08;Oxigênio dissolvido;2023-09-02 01:00:00;14,4;acima
+EF08;Oxigênio dissolvido;2023-09-02 02:00:00;14,06;acima
+EF08;Oxigênio dissolvido;2023-09-26 15:00:00;14,79;acima
+EF08;Oxigênio dissolvido;2023-09-26 16:00:00;15,49;acima
+EF08;Oxigênio dissolvido;2023-09-26 17:00:00;15,28;acima
+EF08;Oxigênio dissolvido;2023-09-26 18:00:00;14,68;acima
+EF08;Oxigênio dissolvido;2023-09-26 19:00:00;14,54;acima
+EF08;Oxigênio dissolvido;2023-09-26 20:00:00;14,02;acima
+EF08;Oxigênio dissolvido;2023-10-27 12:00:00;14,23;acima
+EF08;Oxigênio dissolvido;2023-10-31 14:00:00;15,06;acima
+EF08;Oxigênio dissolvido;2023-11-08 14:00:00;14,8;acima
+EF08;Oxigênio dissolvido;2023-11-08 15:00:00;15,19;acima
+EF08;Oxigênio dissolvido;2023-11-08 16:00:00;15,39;acima
+EF08;Oxigênio dissolvido;2023-11-08 17:00:00;15,44;acima
+EF08;Oxigênio dissolvido;2023-11-08 18:00:00;15,57;acima
+EF08;Oxigênio dissolvido;2023-11-08 19:00:00;15,02;acima
+EF08;Oxigênio dissolvido;2023-11-08 22:00:00;14,46;acima
+EF08;Oxigênio dissolvido;2024-02-06 12:00:00;14,42;acima
+EF08;Oxigênio dissolvido;2024-02-06 13:00:00;14,99;acima
+EF08;Oxigênio dissolvido;2024-02-06 14:00:00;15,31;acima
+EF08;Oxigênio dissolvido;2024-02-06 15:00:00;15,66;acima
+EF08;Oxigênio dissolvido;2024-02-06 16:00:00;15,61;acima
+EF08;Oxigênio dissolvido;2024-02-06 17:00:00;15,54;acima
+EF08;Oxigênio dissolvido;2024-02-06 18:00:00;14,97;acima
+EF08;Oxigênio dissolvido;2024-02-06 19:00:00;14,1;acima
+EF08;Oxigênio dissolvido;2024-02-07 13:00:00;14,71;acima
+EF08;Oxigênio dissolvido;2024-02-07 14:00:00;15,97;acima
+EF08;Oxigênio dissolvido;2024-02-07 15:00:00;16,2;acima
+EF08;Oxigênio dissolvido;2024-02-07 16:00:00;16,04;acima
+EF08;Oxigênio dissolvido;2024-02-07 17:00:00;15,34;acima
+EF08;Oxigênio dissolvido;2024-02-07 18:00:00;14,57;acima
+EF08;Oxigênio dissolvido;2024-02-07 19:00:00;14,02;acima
+EF08;Oxigênio dissolvido;2024-02-08 12:00:00;14,37;acima
+EF08;Oxigênio dissolvido;2024-02-08 13:00:00;15,05;acima
+EF08;Oxigênio dissolvido;2024-02-08 14:00:00;15,26;acima
+EF08;Oxigênio dissolvido;2024-02-08 15:00:00;15,34;acima
+EF08;Oxigênio dissolvido;2024-02-08 16:00:00;15,24;acima
+EF08;Oxigênio dissolvido;2024-02-08 17:00:00;15,05;acima
+EF08;Oxigênio dissolvido;2024-02-08 18:00:00;15,44;acima
+EF08;Oxigênio dissolvido;2024-02-08 19:00:00;15,01;acima
+EF08;Oxigênio dissolvido;2024-02-08 20:00:00;14,1;acima
+EF08;Oxigênio dissolvido;2024-02-09 16:00:00;14,09;acima
+EF08;Oxigênio dissolvido;2024-03-31 11:00:00;14,29;acima
+EF08;Oxigênio dissolvido;2024-03-31 12:00:00;18,24;acima
+EF08;Oxigênio dissolvido;2024-03-31 13:00:00;20,67;acima
+EF08;Oxigênio dissolvido;2024-03-31 14:00:00;22,11;acima
+EF08;Oxigênio dissolvido;2024-03-31 15:00:00;21,02;acima
+EF08;Oxigênio dissolvido;2024-03-31 16:00:00;21,8;acima
+EF08;Oxigênio dissolvido;2024-03-31 17:00:00;18,6;acima
+EF08;Oxigênio dissolvido;2024-03-31 18:00:00;16,14;acima
+EF08;Oxigênio dissolvido;2024-07-17 15:00:00;14,46;acima
+EF08;Oxigênio dissolvido;2024-07-17 16:00:00;14,75;acima
+EF08;Oxigênio dissolvido;2024-07-17 17:00:00;14,54;acima
+EF08;Oxigênio dissolvido;2024-07-17 18:00:00;14,24;acima
+EF08;Oxigênio dissolvido;2024-07-17 19:00:00;14,06;acima
+EF08;Oxigênio dissolvido;2024-07-17 20:00:00;14,15;acima
+EF08;Oxigênio dissolvido;2024-07-18 11:00:00;14,55;acima
+EF08;Oxigênio dissolvido;2024-07-18 12:00:00;15,57;acima
+EF08;Oxigênio dissolvido;2024-07-18 13:00:00;16,5;acima
+EF08;Oxigênio dissolvido;2024-07-18 14:00:00;16,86;acima
+EF08;Oxigênio dissolvido;2024-07-18 15:00:00;16,79;acima
+EF08;Oxigênio dissolvido;2024-07-18 16:00:00;16,3;acima
+EF08;Oxigênio dissolvido;2024-07-18 17:00:00;16,12;acima
+EF08;Oxigênio dissolvido;2024-07-18 18:00:00;15,92;acima
+EF08;Oxigênio dissolvido;2024-07-18 19:00:00;15,75;acima
+EF08;Oxigênio dissolvido;2024-07-18 20:00:00;15,37;acima
+EF08;Oxigênio dissolvido;2024-07-18 21:00:00;14,94;acima
+EF08;Oxigênio dissolvido;2024-07-18 22:00:00;14,73;acima
+EF08;Oxigênio dissolvido;2024-07-18 23:00:00;14,48;acima
+EF08;Oxigênio dissolvido;2024-07-19 00:00:00;14,42;acima
+EF08;Oxigênio dissolvido;2024-07-19 12:00:00;14,11;acima
+EF08;Oxigênio dissolvido;2024-07-19 13:00:00;15,07;acima
+EF08;Oxigênio dissolvido;2024-07-19 14:00:00;15,28;acima
+EF08;Oxigênio dissolvido;2024-07-19 15:00:00;14,26;acima
+EF08;Oxigênio dissolvido;2024-07-19 16:00:00;14,54;acima
+EF08;Oxigênio dissolvido;2024-07-19 17:00:00;14,44;acima
+EF08;Oxigênio dissolvido;2024-07-19 18:00:00;14,63;acima
+EF08;Oxigênio dissolvido;2024-07-19 19:00:00;14,26;acima
+EF08;Oxigênio dissolvido;2024-07-19 20:00:00;14,52;acima
+EF08;Oxigênio dissolvido;2024-07-19 21:00:00;14,12;acima
+EF08;Oxigênio dissolvido;2024-07-20 11:00:00;14,33;acima
+EF08;Oxigênio dissolvido;2024-07-20 12:00:00;15,14;acima
+EF08;Oxigênio dissolvido;2024-07-20 13:00:00;15,26;acima
+EF08;Oxigênio dissolvido;2024-07-20 14:00:00;15,81;acima
+EF08;Oxigênio dissolvido;2024-07-20 15:00:00;16,32;acima
+EF08;Oxigênio dissolvido;2024-07-20 16:00:00;16,44;acima
+EF08;Oxigênio dissolvido;2024-07-20 17:00:00;15,84;acima
+EF08;Oxigênio dissolvido;2024-07-20 18:00:00;14,99;acima
+EF08;Oxigênio dissolvido;2024-07-20 19:00:00;14,44;acima
+EF08;Oxigênio dissolvido;2024-07-21 18:00:00;14,27;acima
+EF08;Oxigênio dissolvido;2024-07-23 14:00:00;14,6;acima
+EF08;Oxigênio dissolvido;2024-07-23 15:00:00;14,77;acima
+EF08;Oxigênio dissolvido;2024-07-23 16:00:00;14,51;acima
+EF08;Oxigênio dissolvido;2024-07-23 17:00:00;14,32;acima
+EF08;Oxigênio dissolvido;2024-07-23 18:00:00;14,18;acima
+EF08;Oxigênio dissolvido;2024-07-27 18:00:00;14,47;acima
+EF08;Oxigênio dissolvido;2024-07-27 19:00:00;14,82;acima
+EF08;Oxigênio dissolvido;2024-07-27 20:00:00;14,38;acima
+EF08;Oxigênio dissolvido;2024-08-17 13:00:00;14,87;acima
+EF08;Oxigênio dissolvido;2024-08-17 14:00:00;16,21;acima
+EF08;Oxigênio dissolvido;2024-08-17 15:00:00;16,75;acima
+EF08;Oxigênio dissolvido;2024-08-17 16:00:00;14,83;acima
+EF08;Oxigênio dissolvido;2024-08-17 17:00:00;14,89;acima
+EF08;Oxigênio dissolvido;2024-08-18 02:00:00;14,38;acima
+EF08;Oxigênio dissolvido;2024-08-18 20:00:00;14,09;acima
+EF08;Oxigênio dissolvido;2024-08-18 22:00:00;14,27;acima
+EF08;Oxigênio dissolvido;2024-08-19 01:00:00;14,92;acima
+EF08;Oxigênio dissolvido;2024-08-19 02:00:00;14,73;acima
+EF08;Oxigênio dissolvido;2024-08-19 13:00:00;14,26;acima
+EF08;Oxigênio dissolvido;2024-08-19 14:00:00;15,12;acima
+EF08;Oxigênio dissolvido;2024-08-19 15:00:00;15,89;acima
+EF08;Oxigênio dissolvido;2024-08-19 16:00:00;15,76;acima
+EF08;Oxigênio dissolvido;2024-08-19 17:00:00;15,87;acima
+EF08;Oxigênio dissolvido;2024-08-19 19:00:00;15,0;acima
+EF08;Oxigênio dissolvido;2024-08-19 20:00:00;14,6;acima
+EF08;Oxigênio dissolvido;2024-08-19 21:00:00;14,41;acima
+EF08;Oxigênio dissolvido;2024-08-30 11:00:00;14,83;acima
+EF08;Oxigênio dissolvido;2024-08-30 12:00:00;15,4;acima
+EF08;Oxigênio dissolvido;2024-08-30 13:00:00;15,76;acima
+EF08;Oxigênio dissolvido;2024-08-30 14:00:00;14,94;acima
+EF08;Oxigênio dissolvido;2024-08-30 15:00:00;14,89;acima
+EF08;Oxigênio dissolvido;2024-08-30 16:00:00;15,06;acima
+EF08;Oxigênio dissolvido;2024-08-30 17:00:00;15,27;acima
+EF08;Oxigênio dissolvido;2024-08-30 18:00:00;14,94;acima
+EF08;Oxigênio dissolvido;2024-08-30 19:00:00;14,97;acima
+EF08;Oxigênio dissolvido;2024-08-30 20:00:00;14,68;acima
+EF08;Oxigênio dissolvido;2024-08-30 21:00:00;14,44;acima
+EF08;Oxigênio dissolvido;2024-08-30 23:00:00;14,54;acima
+EF08;Oxigênio dissolvido;2024-08-31 00:00:00;14,14;acima
+EF08;Oxigênio dissolvido;2024-08-31 01:00:00;14,23;acima
+EF08;Oxigênio dissolvido;2024-08-31 10:00:00;14,4;acima
+EF08;Oxigênio dissolvido;2024-08-31 11:00:00;15,04;acima
+EF08;Oxigênio dissolvido;2024-08-31 12:00:00;15,65;acima
+EF08;Oxigênio dissolvido;2024-08-31 13:00:00;16,25;acima
+EF08;Oxigênio dissolvido;2024-08-31 14:00:00;16,65;acima
+EF08;Oxigênio dissolvido;2024-08-31 15:00:00;16,76;acima
+EF08;Oxigênio dissolvido;2024-08-31 16:00:00;17,06;acima
+EF08;Oxigênio dissolvido;2024-08-31 17:00:00;16,91;acima
+EF08;Oxigênio dissolvido;2024-08-31 18:00:00;16,19;acima
+EF08;Oxigênio dissolvido;2024-08-31 19:00:00;16,02;acima
+EF08;Oxigênio dissolvido;2024-08-31 20:00:00;16,28;acima
+EF08;Oxigênio dissolvido;2024-08-31 21:00:00;16,33;acima
+EF08;Oxigênio dissolvido;2024-08-31 22:00:00;15,88;acima
+EF08;Oxigênio dissolvido;2024-08-31 23:00:00;15,22;acima
+EF08;Oxigênio dissolvido;2024-09-01 00:00:00;15,08;acima
+EF08;Oxigênio dissolvido;2024-09-01 01:00:00;14,81;acima
+EF08;Oxigênio dissolvido;2024-09-01 02:00:00;14,31;acima
+EF08;Oxigênio dissolvido;2024-09-02 12:00:00;14,35;acima
+EF08;Oxigênio dissolvido;2024-09-02 13:00:00;16,16;acima
+EF08;Oxigênio dissolvido;2024-09-02 14:00:00;15,75;acima
+EF08;Oxigênio dissolvido;2024-09-02 15:00:00;15,69;acima
+EF08;Oxigênio dissolvido;2024-09-02 16:00:00;15,87;acima
+EF08;Oxigênio dissolvido;2024-09-02 17:00:00;16,4;acima
+EF08;Oxigênio dissolvido;2024-09-02 18:00:00;16,18;acima
+EF08;Oxigênio dissolvido;2024-09-02 19:00:00;15,75;acima
+EF08;Oxigênio dissolvido;2024-09-02 20:00:00;15,37;acima
+EF08;Oxigênio dissolvido;2024-09-02 21:00:00;14,92;acima
+EF08;Oxigênio dissolvido;2024-09-02 22:00:00;14,54;acima
+EF08;Oxigênio dissolvido;2024-09-02 23:00:00;14,44;acima
+EF08;Oxigênio dissolvido;2024-09-03 00:00:00;14,17;acima
+EF08;Oxigênio dissolvido;2024-09-03 13:00:00;15,8;acima
+EF08;Oxigênio dissolvido;2024-09-03 14:00:00;17,2;acima
+EF08;Oxigênio dissolvido;2024-09-03 15:00:00;17,59;acima
+EF08;Oxigênio dissolvido;2024-09-03 16:00:00;18,74;acima
+EF08;Oxigênio dissolvido;2024-09-03 17:00:00;17,78;acima
+EF08;Oxigênio dissolvido;2024-09-03 18:00:00;17,07;acima
+EF08;Oxigênio dissolvido;2024-09-03 19:00:00;16,4;acima
+EF08;Oxigênio dissolvido;2024-09-03 20:00:00;16,33;acima
+EF08;Oxigênio dissolvido;2024-09-03 21:00:00;16,66;acima
+EF08;Oxigênio dissolvido;2024-09-03 22:00:00;16,59;acima
+EF08;Oxigênio dissolvido;2024-09-03 23:00:00;16,48;acima
+EF08;Oxigênio dissolvido;2024-09-04 00:00:00;16,07;acima
+EF08;Oxigênio dissolvido;2024-09-04 01:00:00;15,63;acima
+EF08;Oxigênio dissolvido;2024-09-04 02:00:00;15,14;acima
+EF08;Oxigênio dissolvido;2024-09-04 03:00:00;14,94;acima
+EF08;Oxigênio dissolvido;2024-09-04 04:00:00;14,71;acima
+EF08;Oxigênio dissolvido;2024-09-04 05:00:00;14,55;acima
+EF08;Oxigênio dissolvido;2024-09-04 06:00:00;14,37;acima
+EF08;Oxigênio dissolvido;2024-09-04 07:00:00;14,46;acima
+EF08;Oxigênio dissolvido;2024-09-04 08:00:00;14,56;acima
+EF08;Oxigênio dissolvido;2024-09-04 09:00:00;14,97;acima
+EF08;Oxigênio dissolvido;2024-09-04 10:00:00;15,06;acima
+EF08;Oxigênio dissolvido;2024-09-04 11:00:00;15,23;acima
+EF08;Oxigênio dissolvido;2024-09-14 14:00:00;14,25;acima
+EF08;Oxigênio dissolvido;2024-09-14 15:00:00;15,7;acima
+EF08;Oxigênio dissolvido;2024-09-14 16:00:00;15,68;acima
+EF08;Oxigênio dissolvido;2024-09-14 17:00:00;14,92;acima
+EF08;Oxigênio dissolvido;2024-09-14 18:00:00;14,23;acima
+EF08;Oxigênio dissolvido;2024-09-23 18:00:00;14,44;acima
+EF08;Oxigênio dissolvido;2024-09-23 19:00:00;14,62;acima
+EF08;Oxigênio dissolvido;2024-09-24 11:00:00;15,27;acima
+EF08;Oxigênio dissolvido;2024-09-24 12:00:00;15,93;acima
+EF08;Oxigênio dissolvido;2024-09-24 13:00:00;16,72;acima
+EF08;Oxigênio dissolvido;2024-09-24 14:00:00;17,62;acima
+EF08;Oxigênio dissolvido;2024-09-24 15:00:00;18,02;acima
+EF08;Oxigênio dissolvido;2024-09-24 16:00:00;17,32;acima
+EF08;Oxigênio dissolvido;2024-09-24 17:00:00;17,72;acima
+EF08;Oxigênio dissolvido;2024-09-24 18:00:00;18,52;acima
+EF08;Oxigênio dissolvido;2024-09-24 19:00:00;17,61;acima
+EF08;Oxigênio dissolvido;2024-09-24 20:00:00;16,25;acima
+EF08;Oxigênio dissolvido;2024-09-24 21:00:00;15,81;acima
+EF08;Oxigênio dissolvido;2024-09-24 22:00:00;15,52;acima
+EF08;Oxigênio dissolvido;2024-09-24 23:00:00;15,4;acima
+EF08;Oxigênio dissolvido;2024-09-25 00:00:00;15,26;acima
+EF08;Oxigênio dissolvido;2024-09-25 01:00:00;14,82;acima
+EF08;Oxigênio dissolvido;2024-09-25 02:00:00;14,23;acima
+EF08;Oxigênio dissolvido;2024-09-25 15:00:00;15,84;acima
+EF08;Oxigênio dissolvido;2024-09-25 16:00:00;16,49;acima
+EF08;Oxigênio dissolvido;2024-09-25 17:00:00;18,15;acima
+EF08;Oxigênio dissolvido;2024-09-25 18:00:00;18,64;acima
+EF08;Oxigênio dissolvido;2024-09-25 19:00:00;18,65;acima
+EF08;Oxigênio dissolvido;2024-09-25 20:00:00;18,18;acima
+EF08;Oxigênio dissolvido;2024-09-25 21:00:00;17,41;acima
+EF08;Oxigênio dissolvido;2024-09-25 22:00:00;16,86;acima
+EF08;Oxigênio dissolvido;2024-09-25 23:00:00;16,25;acima
+EF08;Oxigênio dissolvido;2024-09-26 00:00:00;16,07;acima
+EF08;Oxigênio dissolvido;2024-09-26 01:00:00;15,11;acima
+EF08;Oxigênio dissolvido;2024-09-26 02:00:00;15,44;acima
+EF08;Oxigênio dissolvido;2024-09-26 03:00:00;15,04;acima
+EF08;Oxigênio dissolvido;2024-09-26 04:00:00;14,51;acima
+EF08;Oxigênio dissolvido;2024-09-30 14:00:00;14,15;acima
+EF08;Oxigênio dissolvido;2024-09-30 15:00:00;14,38;acima
+EF08;Oxigênio dissolvido;2024-09-30 16:00:00;14,53;acima
+EF08;Oxigênio dissolvido;2024-09-30 17:00:00;14,19;acima
+EF08;Oxigênio dissolvido;2024-10-06 13:00:00;14,82;acima
+EF08;Oxigênio dissolvido;2024-10-06 14:00:00;16,12;acima
+EF08;Oxigênio dissolvido;2024-10-06 15:00:00;16,74;acima
+EF08;Oxigênio dissolvido;2024-10-06 16:00:00;16,79;acima
+EF08;Oxigênio dissolvido;2024-10-06 17:00:00;16,53;acima
+EF08;Oxigênio dissolvido;2024-10-06 18:00:00;15,25;acima
+EF08;Oxigênio dissolvido;2024-10-06 19:00:00;14,29;acima
+EF08;Oxigênio dissolvido;2024-10-07 10:00:00;14,14;acima
+EF08;Oxigênio dissolvido;2024-10-07 11:00:00;14,76;acima
+EF08;Oxigênio dissolvido;2024-10-07 12:00:00;15,98;acima
+EF08;Oxigênio dissolvido;2024-10-07 13:00:00;17,25;acima
+EF08;Oxigênio dissolvido;2024-10-07 14:00:00;17,68;acima
+EF08;Oxigênio dissolvido;2024-10-07 15:00:00;17,01;acima
+EF08;Oxigênio dissolvido;2024-10-07 16:00:00;18,45;acima
+EF08;Oxigênio dissolvido;2024-10-07 17:00:00;19,37;acima
+EF08;Oxigênio dissolvido;2024-10-07 18:00:00;17,77;acima
+EF08;Oxigênio dissolvido;2024-10-07 19:00:00;17,1;acima
+EF08;Oxigênio dissolvido;2024-10-07 20:00:00;16,45;acima
+EF08;Oxigênio dissolvido;2024-10-07 21:00:00;16,63;acima
+EF08;Oxigênio dissolvido;2024-10-07 22:00:00;16,16;acima
+EF08;Oxigênio dissolvido;2024-10-07 23:00:00;15,8;acima
+EF08;Oxigênio dissolvido;2024-10-08 00:00:00;15,56;acima
+EF08;Oxigênio dissolvido;2024-10-08 01:00:00;14,86;acima
+EF08;Oxigênio dissolvido;2024-10-08 02:00:00;14,25;acima
+EF08;Oxigênio dissolvido;2024-10-08 14:00:00;15,28;acima
+EF08;Oxigênio dissolvido;2024-10-08 15:00:00;16,91;acima
+EF08;Oxigênio dissolvido;2024-10-08 16:00:00;17,82;acima
+EF08;Oxigênio dissolvido;2024-10-08 17:00:00;16,4;acima
+EF08;Oxigênio dissolvido;2024-10-08 18:00:00;15,19;acima
+EF08;Oxigênio dissolvido;2024-10-10 12:00:00;16,31;acima
+EF08;Oxigênio dissolvido;2024-10-10 13:00:00;17,72;acima
+EF08;Oxigênio dissolvido;2024-10-10 14:00:00;19,06;acima
+EF08;Oxigênio dissolvido;2024-10-10 15:00:00;18,07;acima
+EF08;Oxigênio dissolvido;2024-10-10 16:00:00;18,0;acima
+EF08;Oxigênio dissolvido;2024-10-10 17:00:00;18,46;acima
+EF08;Oxigênio dissolvido;2024-10-10 18:00:00;17,55;acima
+EF08;Oxigênio dissolvido;2024-10-10 19:00:00;16,82;acima
+EF08;Oxigênio dissolvido;2024-10-10 20:00:00;16,2;acima
+EF08;Oxigênio dissolvido;2024-10-10 21:00:00;15,63;acima
+EF08;Oxigênio dissolvido;2024-10-10 22:00:00;15,12;acima
+EF08;Oxigênio dissolvido;2024-10-15 13:00:00;14,4;acima
+EF08;Oxigênio dissolvido;2024-10-15 14:00:00;17,95;acima
+EF08;Oxigênio dissolvido;2024-10-15 15:00:00;19,66;acima
+EF08;Oxigênio dissolvido;2024-10-15 16:00:00;18,89;acima
+EF08;Oxigênio dissolvido;2024-10-15 17:00:00;18,06;acima
+EF08;Oxigênio dissolvido;2024-10-15 18:00:00;16,2;acima
+EF08;Oxigênio dissolvido;2024-10-15 19:00:00;15,61;acima
+EF08;Oxigênio dissolvido;2024-10-15 20:00:00;15,48;acima
+EF08;Oxigênio dissolvido;2024-10-15 21:00:00;14,61;acima
+EF08;Oxigênio dissolvido;2024-10-16 10:00:00;14,03;acima
+EF08;Oxigênio dissolvido;2024-10-16 11:00:00;16,32;acima
+EF08;Oxigênio dissolvido;2024-10-16 12:00:00;17,66;acima
+EF08;Oxigênio dissolvido;2024-10-16 13:00:00;18,52;acima
+EF08;Oxigênio dissolvido;2024-10-16 14:00:00;20,54;acima
+EF08;Oxigênio dissolvido;2024-10-16 15:00:00;21,13;acima
+EF08;Oxigênio dissolvido;2024-10-16 16:00:00;20,79;acima
+EF08;Oxigênio dissolvido;2024-10-16 17:00:00;19,33;acima
+EF08;Oxigênio dissolvido;2024-10-16 18:00:00;18,45;acima
+EF08;Oxigênio dissolvido;2024-10-16 19:00:00;19,39;acima
+EF08;Oxigênio dissolvido;2024-10-16 20:00:00;18,38;acima
+EF08;Oxigênio dissolvido;2024-10-16 21:00:00;17,52;acima
+EF08;Oxigênio dissolvido;2024-10-16 22:00:00;17,09;acima
+EF08;Oxigênio dissolvido;2024-10-16 23:00:00;16,64;acima
+EF08;Oxigênio dissolvido;2024-10-17 00:00:00;16,57;acima
+EF08;Oxigênio dissolvido;2024-10-17 01:00:00;16,19;acima
+EF08;Oxigênio dissolvido;2024-10-17 02:00:00;15,76;acima
+EF08;Oxigênio dissolvido;2024-10-17 03:00:00;15,24;acima
+EF08;Oxigênio dissolvido;2024-10-17 04:00:00;14,64;acima
+EF08;Oxigênio dissolvido;2024-10-17 05:00:00;14,43;acima
+EF08;Oxigênio dissolvido;2024-10-17 06:00:00;14,24;acima
+EF08;Oxigênio dissolvido;2024-10-17 07:00:00;14,85;acima
+EF08;Oxigênio dissolvido;2024-10-17 08:00:00;15,97;acima
+EF08;Oxigênio dissolvido;2024-10-17 09:00:00;18,75;acima
+EF08;Oxigênio dissolvido;2024-10-17 10:00:00;20,75;acima
+EF08;Oxigênio dissolvido;2024-10-17 11:00:00;22,18;acima
+EF08;Oxigênio dissolvido;2024-10-17 12:00:00;23,42;acima
+EF08;Oxigênio dissolvido;2024-10-17 13:00:00;23,44;acima
+EF08;Oxigênio dissolvido;2024-10-17 14:00:00;22,58;acima
+EF08;Oxigênio dissolvido;2024-10-17 15:00:00;20,61;acima
+EF08;Oxigênio dissolvido;2024-10-17 16:00:00;19,72;acima
+EF08;Oxigênio dissolvido;2024-10-17 17:00:00;20,2;acima
+EF08;Oxigênio dissolvido;2024-10-17 18:00:00;20,05;acima
+EF08;Oxigênio dissolvido;2024-10-17 19:00:00;19,36;acima
+EF08;Oxigênio dissolvido;2024-10-17 20:00:00;18,88;acima
+EF08;Oxigênio dissolvido;2024-10-17 21:00:00;18,92;acima
+EF08;Oxigênio dissolvido;2024-10-17 22:00:00;17,54;acima
+EF08;Oxigênio dissolvido;2024-10-17 23:00:00;17,07;acima
+EF08;Oxigênio dissolvido;2024-10-18 00:00:00;16,46;acima
+EF08;Oxigênio dissolvido;2024-10-18 01:00:00;15,6;acima
+EF08;Oxigênio dissolvido;2024-10-18 02:00:00;14,98;acima
+EF08;Oxigênio dissolvido;2024-10-18 03:00:00;14,57;acima
+EF08;Oxigênio dissolvido;2024-10-18 04:00:00;14,94;acima
+EF08;Oxigênio dissolvido;2024-10-18 05:00:00;14,78;acima
+EF08;Oxigênio dissolvido;2024-10-18 06:00:00;14,3;acima
+EF08;Oxigênio dissolvido;2024-10-18 07:00:00;15,09;acima
+EF08;Oxigênio dissolvido;2024-10-18 08:00:00;16,61;acima
+EF08;Oxigênio dissolvido;2024-10-18 09:00:00;18,14;acima
+EF08;Oxigênio dissolvido;2024-10-18 10:00:00;18,91;acima
+EF08;Oxigênio dissolvido;2024-10-18 11:00:00;20,0;acima
+EF08;Oxigênio dissolvido;2024-10-18 12:00:00;20,76;acima
+EF08;Oxigênio dissolvido;2024-10-18 13:00:00;19,5;acima
+EF08;Oxigênio dissolvido;2024-10-18 14:00:00;18,7;acima
+EF08;Oxigênio dissolvido;2024-10-18 15:00:00;18,1;acima
+EF08;Oxigênio dissolvido;2024-10-18 16:00:00;18,05;acima
+EF08;Oxigênio dissolvido;2024-10-18 17:00:00;18,24;acima
+EF08;Oxigênio dissolvido;2024-10-18 18:00:00;17,87;acima
+EF08;Oxigênio dissolvido;2024-10-18 19:00:00;17,58;acima
+EF08;Oxigênio dissolvido;2024-10-18 20:00:00;17,43;acima
+EF08;Oxigênio dissolvido;2024-10-18 21:00:00;17,43;acima
+EF08;Oxigênio dissolvido;2024-10-18 22:00:00;16,79;acima
+EF08;Oxigênio dissolvido;2024-10-18 23:00:00;16,11;acima
+EF08;Oxigênio dissolvido;2024-10-19 00:00:00;15,47;acima
+EF08;Oxigênio dissolvido;2024-10-19 01:00:00;14,89;acima
+EF08;Oxigênio dissolvido;2024-10-19 02:00:00;14,41;acima
+EF08;Oxigênio dissolvido;2024-10-19 03:00:00;14,02;acima
+EF08;Oxigênio dissolvido;2024-10-21 14:00:00;14,19;acima
+EF08;Oxigênio dissolvido;2024-10-21 16:00:00;14,56;acima
+EF08;Oxigênio dissolvido;2024-10-21 17:00:00;14,28;acima
+EF08;Oxigênio dissolvido;2024-10-22 16:00:00;16,52;acima
+EF08;Oxigênio dissolvido;2024-10-22 17:00:00;17,89;acima
+EF08;Oxigênio dissolvido;2024-10-22 18:00:00;16,34;acima
+EF08;Oxigênio dissolvido;2024-10-22 19:00:00;14,37;acima
+EF08;Oxigênio dissolvido;2024-10-22 20:00:00;14,53;acima
+EF08;Oxigênio dissolvido;2024-10-22 21:00:00;15,38;acima
+EF08;Oxigênio dissolvido;2024-10-22 22:00:00;15,28;acima
+EF08;Oxigênio dissolvido;2024-10-22 23:00:00;15,34;acima
+EF08;Oxigênio dissolvido;2024-10-23 00:00:00;14,64;acima
+EF08;Oxigênio dissolvido;2024-10-23 08:00:00;14,04;acima
+EF08;Oxigênio dissolvido;2024-10-23 11:00:00;14,11;acima
+EF08;Oxigênio dissolvido;2024-10-23 14:00:00;16,91;acima
+EF08;Oxigênio dissolvido;2024-10-23 15:00:00;17,67;acima
+EF08;Oxigênio dissolvido;2024-10-23 16:00:00;17,4;acima
+EF08;Oxigênio dissolvido;2024-10-23 17:00:00;19,39;acima
+EF08;Oxigênio dissolvido;2024-10-23 18:00:00;18,13;acima
+EF08;Oxigênio dissolvido;2024-10-23 19:00:00;17,67;acima
+EF08;Oxigênio dissolvido;2024-10-23 20:00:00;17,77;acima
+EF08;Oxigênio dissolvido;2024-10-23 21:00:00;16,73;acima
+EF08;Oxigênio dissolvido;2024-10-23 22:00:00;15,9;acima
+EF08;Oxigênio dissolvido;2024-10-23 23:00:00;15,35;acima
+EF08;Oxigênio dissolvido;2024-10-24 00:00:00;14,52;acima
+EF08;Oxigênio dissolvido;2024-10-24 01:00:00;14,08;acima
+EF08;Oxigênio dissolvido;2024-10-26 12:00:00;15,94;acima
+EF08;Oxigênio dissolvido;2024-10-26 13:00:00;18,9;acima
+EF08;Oxigênio dissolvido;2024-10-26 14:00:00;17,28;acima
+EF08;Oxigênio dissolvido;2024-10-26 15:00:00;16,54;acima
+EF08;Oxigênio dissolvido;2024-10-26 16:00:00;16,21;acima
+EF08;Oxigênio dissolvido;2024-10-26 17:00:00;15,51;acima
+EF08;Oxigênio dissolvido;2024-10-26 18:00:00;14,35;acima
+EF08;Oxigênio dissolvido;2024-10-26 19:00:00;14,15;acima
+EF08;Oxigênio dissolvido;2024-10-30 12:00:00;14,59;acima
+EF08;Oxigênio dissolvido;2024-10-30 13:00:00;14,89;acima
+EF08;Oxigênio dissolvido;2024-10-30 14:00:00;15,45;acima
+EF08;Oxigênio dissolvido;2024-10-30 15:00:00;15,24;acima
+EF08;Oxigênio dissolvido;2024-10-30 16:00:00;14,88;acima
+EF08;Oxigênio dissolvido;2024-10-30 17:00:00;14,49;acima
+EF08;Oxigênio dissolvido;2024-10-31 11:00:00;14,98;acima
+EF08;Oxigênio dissolvido;2024-10-31 12:00:00;15,96;acima
+EF08;Oxigênio dissolvido;2024-10-31 13:00:00;15,83;acima
+EF08;Oxigênio dissolvido;2024-10-31 14:00:00;17,56;acima
+EF08;Oxigênio dissolvido;2024-10-31 15:00:00;19,88;acima
+EF08;Oxigênio dissolvido;2024-10-31 16:00:00;19,14;acima
+EF08;Oxigênio dissolvido;2024-10-31 17:00:00;17,88;acima
+EF08;Oxigênio dissolvido;2024-10-31 18:00:00;17,04;acima
+EF08;Oxigênio dissolvido;2024-10-31 19:00:00;16,63;acima
+EF08;Oxigênio dissolvido;2024-10-31 20:00:00;16,03;acima
+EF08;Oxigênio dissolvido;2024-10-31 21:00:00;15,35;acima
+EF08;Oxigênio dissolvido;2024-10-31 22:00:00;15,13;acima
+EF08;Oxigênio dissolvido;2024-10-31 23:00:00;14,65;acima
+EF08;Oxigênio dissolvido;2024-11-01 00:00:00;14,01;acima
+EF08;Oxigênio dissolvido;2024-11-01 13:00:00;15,17;acima
+EF08;Oxigênio dissolvido;2024-11-01 14:00:00;14,5;acima
+EF08;Oxigênio dissolvido;2024-11-01 15:00:00;18,38;acima
+EF08;Oxigênio dissolvido;2024-11-01 16:00:00;20,54;acima
+EF08;Oxigênio dissolvido;2024-11-01 17:00:00;20,41;acima
+EF08;Oxigênio dissolvido;2024-11-01 18:00:00;20,2;acima
+EF08;Oxigênio dissolvido;2024-11-01 19:00:00;19,72;acima
+EF08;Oxigênio dissolvido;2024-11-01 20:00:00;19,06;acima
+EF08;Oxigênio dissolvido;2024-11-01 21:00:00;18,64;acima
+EF08;Oxigênio dissolvido;2024-11-01 22:00:00;17,87;acima
+EF08;Oxigênio dissolvido;2024-11-01 23:00:00;17,38;acima
+EF08;Oxigênio dissolvido;2024-11-02 00:00:00;16,63;acima
+EF08;Oxigênio dissolvido;2024-11-02 01:00:00;15,75;acima
+EF08;Oxigênio dissolvido;2024-11-02 02:00:00;14,14;acima
+EF08;Oxigênio dissolvido;2024-11-02 17:00:00;17,48;acima
+EF08;Oxigênio dissolvido;2024-11-02 18:00:00;16,63;acima
+EF08;Oxigênio dissolvido;2024-11-03 12:00:00;16,16;acima
+EF08;Oxigênio dissolvido;2024-11-03 18:00:00;16,86;acima
+EF08;Oxigênio dissolvido;2024-11-03 19:00:00;16,61;acima
+EF08;Oxigênio dissolvido;2024-11-03 20:00:00;15,96;acima
+EF08;Oxigênio dissolvido;2024-11-03 21:00:00;15,42;acima
+EF08;Oxigênio dissolvido;2024-11-05 17:00:00;15,75;acima
+EF08;Oxigênio dissolvido;2024-11-05 18:00:00;16,1;acima
+EF08;Oxigênio dissolvido;2024-11-05 19:00:00;16,11;acima
+EF08;Oxigênio dissolvido;2024-11-05 20:00:00;14,77;acima
+EF08;Oxigênio dissolvido;2024-12-19 16:00:00;14,09;acima
+EF08;Oxigênio dissolvido;2025-02-09 13:00:00;14,37;acima
+EF08;Oxigênio dissolvido;2025-02-23 14:00:00;14,92;acima
+EF08;Oxigênio dissolvido;2025-02-23 15:00:00;15,19;acima
+EF08;Oxigênio dissolvido;2025-02-28 15:00:00;14,01;acima
+EF08;Oxigênio dissolvido;2025-03-08 17:00:00;14,26;acima
+EF08;Oxigênio dissolvido;2025-07-16 16:00:00;14,1;acima
+EF08;Oxigênio dissolvido;2025-08-07 16:00:00;14,05;acima
+EF08;Oxigênio dissolvido;2025-08-07 17:00:00;14,1;acima
+EF08;Oxigênio dissolvido;2025-08-08 13:00:00;14,37;acima
+EF08;Oxigênio dissolvido;2025-09-30 13:00:00;14,52;acima
+EF08;Oxigênio dissolvido;2025-09-30 14:00:00;15,82;acima
+EF08;Oxigênio dissolvido;2025-09-30 15:00:00;16,72;acima
+EF08;Oxigênio dissolvido;2025-09-30 16:00:00;17,46;acima
+EF08;Oxigênio dissolvido;2025-09-30 17:00:00;17,08;acima
+EF08;Oxigênio dissolvido;2025-09-30 18:00:00;15,93;acima
+EF08;Oxigênio dissolvido;2025-09-30 19:00:00;15,06;acima
+EF08;Oxigênio dissolvido;2025-09-30 20:00:00;14,71;acima
+EF08;Oxigênio dissolvido;2025-09-30 21:00:00;14,3;acima
+EF08;Oxigênio dissolvido;2025-11-12 14:00:00;14,42;acima
+EF08;Oxigênio dissolvido;2025-11-12 15:00:00;14,75;acima
+EF08;Oxigênio dissolvido;2025-11-12 16:00:00;14,51;acima
+EF08;Oxigênio dissolvido;2025-11-12 17:00:00;14,87;acima
+EF08;Oxigênio dissolvido;2025-11-12 18:00:00;14,6;acima
+EF08;Oxigênio dissolvido;2025-11-12 19:00:00;14,12;acima
+EF08;Oxigênio dissolvido;2025-11-12 20:00:00;14,62;acima
+EF08;Oxigênio dissolvido;2025-11-13 12:00:00;15,07;acima
+EF08;Oxigênio dissolvido;2025-11-13 13:00:00;14,99;acima
+EF08;Oxigênio dissolvido;2025-11-13 14:00:00;15,22;acima
+EF08;Oxigênio dissolvido;2025-11-13 15:00:00;15,42;acima
+EF08;Oxigênio dissolvido;2025-11-13 16:00:00;16,31;acima
+EF08;Oxigênio dissolvido;2025-11-13 17:00:00;16,57;acima
+EF08;Oxigênio dissolvido;2025-11-13 18:00:00;16,09;acima
+EF08;Oxigênio dissolvido;2025-11-13 19:00:00;15,27;acima
+EF08;Oxigênio dissolvido;2025-11-13 20:00:00;15,18;acima
+EF08;Oxigênio dissolvido;2025-11-13 21:00:00;14,75;acima
+EF08;Oxigênio dissolvido;2025-11-13 22:00:00;14,28;acima
+EF08;Oxigênio dissolvido;2025-11-19 16:00:00;14,64;acima
+EF08;Oxigênio dissolvido;2025-11-21 12:00:00;14,58;acima
+EF08;Oxigênio dissolvido;2025-11-21 13:00:00;15,59;acima
+EF08;Oxigênio dissolvido;2025-11-21 14:00:00;16,67;acima
+EF08;Oxigênio dissolvido;2025-11-21 15:00:00;17,39;acima
+EF08;Oxigênio dissolvido;2025-11-21 16:00:00;17,32;acima
+EF08;Oxigênio dissolvido;2025-11-21 17:00:00;17,52;acima
+EF08;Oxigênio dissolvido;2025-11-21 18:00:00;17,24;acima
+EF08;Oxigênio dissolvido;2025-11-21 19:00:00;16,71;acima
+EF08;Oxigênio dissolvido;2025-11-21 20:00:00;16,77;acima
+EF08;Oxigênio dissolvido;2025-11-21 21:00:00;16,17;acima
+EF08;Oxigênio dissolvido;2025-11-21 22:00:00;15,63;acima
+EF08;Oxigênio dissolvido;2025-11-21 23:00:00;14,88;acima
+EF08;Oxigênio dissolvido;2025-11-22 00:00:00;14,93;acima
+EF08;Oxigênio dissolvido;2025-11-22 01:00:00;14,73;acima
+EF08;Oxigênio dissolvido;2025-11-22 02:00:00;14,32;acima
+EF08;Oxigênio dissolvido;2025-11-22 08:00:00;14,77;acima
+EF08;Oxigênio dissolvido;2025-11-22 10:00:00;16,26;acima
+EF08;Oxigênio dissolvido;2025-11-22 11:00:00;17,78;acima
+EF08;Oxigênio dissolvido;2025-11-22 12:00:00;17,25;acima
+EF08;Oxigênio dissolvido;2025-11-22 13:00:00;17,39;acima
+EF08;Oxigênio dissolvido;2025-11-22 14:00:00;18,66;acima
+EF08;Oxigênio dissolvido;2025-11-22 15:00:00;18,54;acima
+EF08;Oxigênio dissolvido;2025-11-22 16:00:00;20,02;acima
+EF08;Oxigênio dissolvido;2025-11-22 17:00:00;25,1;acima
+EF08;Oxigênio dissolvido;2025-11-22 18:00:00;24,05;acima
+EF08;Oxigênio dissolvido;2025-11-22 19:00:00;20,37;acima
+EF08;Oxigênio dissolvido;2025-11-22 20:00:00;17,16;acima
+EF08;Oxigênio dissolvido;2025-11-22 21:00:00;15,21;acima
+EF08;Oxigênio dissolvido;2025-11-22 22:00:00;14,24;acima
+EF08;Oxigênio dissolvido;2025-11-28 15:00:00;14,22;acima
+EF08;Oxigênio dissolvido;2025-11-29 13:00:00;14,07;acima
+EF08;Oxigênio dissolvido;2025-11-29 14:00:00;14,43;acima
+EF08;Oxigênio dissolvido;2025-11-29 15:00:00;14,81;acima
+EF08;Oxigênio dissolvido;2025-11-29 16:00:00;14,67;acima
+EF08;Oxigênio dissolvido;2025-11-29 17:00:00;14,83;acima
+EF08;Oxigênio dissolvido;2025-11-29 18:00:00;14,99;acima
+EF08;Oxigênio dissolvido;2025-11-29 19:00:00;14,12;acima
+EF08;Oxigênio dissolvido;2025-11-30 10:00:00;14,12;acima
+EF08;Oxigênio dissolvido;2025-11-30 11:00:00;14,74;acima
+EF08;Oxigênio dissolvido;2025-11-30 12:00:00;15,0;acima
+EF08;Oxigênio dissolvido;2025-11-30 13:00:00;14,93;acima
+EF08;Oxigênio dissolvido;2025-11-30 14:00:00;14,79;acima
+EF08;Oxigênio dissolvido;2025-11-30 15:00:00;15,58;acima
+EF08;Oxigênio dissolvido;2025-11-30 16:00:00;15,07;acima
+EF08;Oxigênio dissolvido;2025-11-30 17:00:00;14,25;acima
+EF08;Oxigênio dissolvido;2025-12-01 14:00:00;14,44;acima
+EF08;Oxigênio dissolvido;2025-12-01 15:00:00;14,12;acima
+EF08;Oxigênio dissolvido;2025-12-01 17:00:00;15,49;acima
+EF08;Oxigênio dissolvido;2025-12-01 18:00:00;14,47;acima
+EF08;Oxigênio dissolvido;2025-12-03 15:00:00;14,13;acima
+EF08;Oxigênio dissolvido;2025-12-05 13:00:00;14,41;acima
+EF08;Oxigênio dissolvido;2025-12-05 14:00:00;14,85;acima
+EF08;Oxigênio dissolvido;2025-12-05 15:00:00;15,12;acima
+EF08;Oxigênio dissolvido;2025-12-05 16:00:00;14,53;acima
+EF08;Oxigênio dissolvido;2025-12-05 18:00:00;14,31;acima
+EF08;Oxigênio dissolvido;2025-12-06 11:00:00;14,66;acima
+EF08;Oxigênio dissolvido;2025-12-06 12:00:00;14,83;acima
+EF08;Oxigênio dissolvido;2025-12-06 13:00:00;15,67;acima
+EF08;Oxigênio dissolvido;2025-12-06 14:00:00;15,97;acima
+EF08;Oxigênio dissolvido;2025-12-06 15:00:00;16,22;acima
+EF08;Oxigênio dissolvido;2025-12-06 16:00:00;15,64;acima
+EF08;Oxigênio dissolvido;2025-12-06 17:00:00;15,48;acima
+EF08;Oxigênio dissolvido;2025-12-06 18:00:00;15,24;acima
+EF08;Oxigênio dissolvido;2025-12-06 19:00:00;15,01;acima
+EF08;Oxigênio dissolvido;2025-12-06 20:00:00;14,34;acima
+EF08;Oxigênio dissolvido;2025-12-06 21:00:00;14,14;acima
+EF08;Oxigênio dissolvido;2025-12-07 16:00:00;14,11;acima
+EF08;Oxigênio dissolvido;2025-12-24 14:00:00;15,24;acima
+EF08;Oxigênio dissolvido;2025-12-24 15:00:00;15,1;acima
+EF08;Oxigênio dissolvido;2025-12-24 16:00:00;15,01;acima
+EF08;Oxigênio dissolvido;2025-12-24 17:00:00;14,88;acima
+EF08;Oxigênio dissolvido;2025-12-24 18:00:00;15,13;acima
+EF08;Oxigênio dissolvido;2025-12-24 19:00:00;14,54;acima
+EF08;Oxigênio dissolvido;2025-12-24 20:00:00;14,08;acima
+EF08;Oxigênio dissolvido;2025-12-25 09:00:00;14,84;acima
+EF08;Oxigênio dissolvido;2025-12-25 10:00:00;15,57;acima
+EF08;Oxigênio dissolvido;2025-12-25 11:00:00;16,19;acima
+EF08;Oxigênio dissolvido;2025-12-25 12:00:00;16,96;acima
+EF08;Oxigênio dissolvido;2025-12-25 13:00:00;17,4;acima
+EF08;Oxigênio dissolvido;2025-12-25 14:00:00;18,14;acima
+EF08;Oxigênio dissolvido;2025-12-25 15:00:00;19,19;acima
+EF08;Oxigênio dissolvido;2025-12-25 16:00:00;19,4;acima
+EF08;Oxigênio dissolvido;2025-12-25 17:00:00;19,14;acima
+EF08;Oxigênio dissolvido;2025-12-25 18:00:00;18,67;acima
+EF08;Oxigênio dissolvido;2025-12-25 19:00:00;18,75;acima
+EF08;Oxigênio dissolvido;2025-12-25 20:00:00;19,21;acima
+EF08;Oxigênio dissolvido;2025-12-25 21:00:00;18,19;acima
+EF08;Oxigênio dissolvido;2025-12-25 22:00:00;17,49;acima
+EF08;Oxigênio dissolvido;2025-12-25 23:00:00;17,57;acima
+EF08;Oxigênio dissolvido;2025-12-26 00:00:00;17,12;acima
+EF08;Oxigênio dissolvido;2025-12-26 01:00:00;16,02;acima
+EF08;Oxigênio dissolvido;2025-12-26 02:00:00;15,59;acima
+EF08;Oxigênio dissolvido;2025-12-26 03:00:00;14,77;acima
+EF08;Oxigênio dissolvido;2025-12-26 08:00:00;14,39;acima
+EF08;Oxigênio dissolvido;2025-12-26 09:00:00;15,63;acima
+EF08;Oxigênio dissolvido;2025-12-26 10:00:00;17,48;acima
+EF08;Oxigênio dissolvido;2025-12-26 11:00:00;18,15;acima
+EF08;Oxigênio dissolvido;2025-12-26 12:00:00;17,35;acima
+EF08;Oxigênio dissolvido;2025-12-26 13:00:00;18,36;acima
+EF08;Oxigênio dissolvido;2025-12-26 14:00:00;19,31;acima
+EF08;Oxigênio dissolvido;2025-12-26 15:00:00;20,25;acima
+EF08;Oxigênio dissolvido;2025-12-26 16:00:00;20,15;acima
+EF08;Oxigênio dissolvido;2025-12-26 17:00:00;18,31;acima
+EF08;Oxigênio dissolvido;2025-12-26 18:00:00;18,04;acima
+EF08;Oxigênio dissolvido;2025-12-26 19:00:00;18,03;acima
+EF08;Oxigênio dissolvido;2025-12-26 20:00:00;16,85;acima
+EF08;Oxigênio dissolvido;2025-12-26 21:00:00;16,07;acima
+EF08;Oxigênio dissolvido;2025-12-26 22:00:00;15,76;acima
+EF08;Oxigênio dissolvido;2025-12-26 23:00:00;15,12;acima
+EF08;Oxigênio dissolvido;2025-12-27 00:00:00;14,99;acima
+EF08;Oxigênio dissolvido;2025-12-27 01:00:00;15,41;acima
+EF08;Oxigênio dissolvido;2025-12-27 02:00:00;15,26;acima
+EF08;Oxigênio dissolvido;2025-12-27 03:00:00;14,94;acima
+EF08;Oxigênio dissolvido;2025-12-27 04:00:00;14,55;acima
+EF08;Oxigênio dissolvido;2025-12-27 05:00:00;14,19;acima
+EF08;Oxigênio dissolvido;2025-12-27 07:00:00;14,41;acima
+EF08;Oxigênio dissolvido;2025-12-27 08:00:00;15,67;acima
+EF08;Oxigênio dissolvido;2025-12-27 09:00:00;16,64;acima
+EF08;Oxigênio dissolvido;2025-12-27 10:00:00;15,42;acima
+EF08;Oxigênio dissolvido;2025-12-27 11:00:00;15,19;acima
+EF08;Oxigênio dissolvido;2025-12-27 12:00:00;15,18;acima
+EF08;Oxigênio dissolvido;2025-12-27 13:00:00;15,35;acima
+EF08;Oxigênio dissolvido;2025-12-27 14:00:00;16,84;acima
+EF08;Oxigênio dissolvido;2025-12-27 15:00:00;17,96;acima
+EF08;Oxigênio dissolvido;2025-12-27 16:00:00;17,8;acima
+EF08;Oxigênio dissolvido;2025-12-27 17:00:00;16,65;acima
+EF08;Oxigênio dissolvido;2025-12-27 18:00:00;16,53;acima
+EF08;Oxigênio dissolvido;2025-12-27 19:00:00;16,29;acima
+EF08;Oxigênio dissolvido;2025-12-27 20:00:00;16,02;acima
+EF08;Oxigênio dissolvido;2025-12-27 21:00:00;15,51;acima
+EF08;Oxigênio dissolvido;2025-12-27 22:00:00;14,95;acima
+EF08;Oxigênio dissolvido;2025-12-27 23:00:00;14,98;acima
+EF08;Oxigênio dissolvido;2025-12-28 12:00:00;15,42;acima
+EF08;Oxigênio dissolvido;2025-12-28 13:00:00;16,02;acima
+EF08;Oxigênio dissolvido;2025-12-28 14:00:00;16,86;acima
+EF08;Oxigênio dissolvido;2025-12-28 15:00:00;16,95;acima
+EF08;Oxigênio dissolvido;2025-12-28 16:00:00;15,86;acima
+EF08;Oxigênio dissolvido;2025-12-28 17:00:00;16,63;acima
+EF08;Oxigênio dissolvido;2025-12-28 18:00:00;16,85;acima
+EF08;Oxigênio dissolvido;2025-12-28 19:00:00;16,6;acima
+EF08;Oxigênio dissolvido;2025-12-28 20:00:00;16,03;acima
+EF08;Oxigênio dissolvido;2025-12-28 21:00:00;15,66;acima
+EF08;Oxigênio dissolvido;2025-12-28 22:00:00;15,44;acima
+EF08;Oxigênio dissolvido;2025-12-28 23:00:00;15,45;acima
+EF08;Oxigênio dissolvido;2025-12-29 00:00:00;14,94;acima
+EF08;Oxigênio dissolvido;2025-12-29 10:00:00;15,62;acima
+EF08;Oxigênio dissolvido;2025-12-29 11:00:00;16,7;acima
+EF08;Oxigênio dissolvido;2025-12-29 12:00:00;17,13;acima
+EF08;Oxigênio dissolvido;2025-12-29 13:00:00;17,55;acima
+EF08;Oxigênio dissolvido;2025-12-29 14:00:00;18,61;acima
+EF08;Oxigênio dissolvido;2025-12-29 15:00:00;20,5;acima
+EF08;Oxigênio dissolvido;2025-12-29 16:00:00;20,4;acima
+EF08;Oxigênio dissolvido;2025-12-29 17:00:00;17,6;acima
+EF08;Oxigênio dissolvido;2025-12-29 18:00:00;18,2;acima
+EF08;Oxigênio dissolvido;2025-12-29 19:00:00;17,85;acima
+EF08;Oxigênio dissolvido;2025-12-29 20:00:00;17,24;acima
+EF08;Oxigênio dissolvido;2025-12-29 21:00:00;16,94;acima
+EF08;Oxigênio dissolvido;2025-12-29 22:00:00;16,63;acima
+EF08;Oxigênio dissolvido;2025-12-29 23:00:00;16,09;acima
+EF08;Oxigênio dissolvido;2025-12-30 00:00:00;15,54;acima
+EF08;Oxigênio dissolvido;2025-12-30 01:00:00;15,34;acima
+EF08;Oxigênio dissolvido;2025-12-30 02:00:00;14,68;acima
+EF08;Oxigênio dissolvido;2025-12-30 16:00:00;15,05;acima
+EF08;Oxigênio dissolvido;2025-12-30 17:00:00;16,33;acima
+EF08;Oxigênio dissolvido;2025-12-30 18:00:00;16,06;acima
+EF08;Oxigênio dissolvido;2025-12-30 19:00:00;15,91;acima
+EF08;Oxigênio dissolvido;2025-12-30 20:00:00;15,15;acima
+EF08;Oxigênio dissolvido;2025-12-30 21:00:00;14,51;acima
+EF08;Oxigênio dissolvido;2026-03-27 18:00:00;14,12;acima
+EF08;pH;2019-01-12 14:00:00;10,51;acima
+EF08;pH;2019-01-12 17:00:00;10,52;acima
+EF08;pH;2019-01-12 18:00:00;10,51;acima
+EF08;pH;2019-01-31 15:00:00;10,55;acima
+EF08;pH;2019-01-31 16:00:00;10,53;acima
+EF08;pH;2019-01-31 17:00:00;10,53;acima
+EF08;pH;2019-02-01 16:00:00;10,68;acima
+EF08;pH;2019-02-01 17:00:00;10,64;acima
+EF08;pH;2019-02-01 18:00:00;10,58;acima
+EF08;pH;2019-02-01 19:00:00;10,52;acima
+EF08;pH;2019-02-02 17:00:00;10,57;acima
+EF08;pH;2019-02-02 18:00:00;10,59;acima
+EF08;pH;2019-02-02 19:00:00;10,58;acima
+EF08;pH;2024-03-31 14:00:00;10,69;acima
+EF08;pH;2024-03-31 15:00:00;10,66;acima
+EF08;pH;2024-03-31 16:00:00;10,74;acima
+EF08;pH;2024-03-31 17:00:00;10,51;acima
+EF08;pH;2024-10-16 16:00:00;10,51;acima
+EF08;pH;2024-10-17 11:00:00;10,54;acima
+EF08;pH;2024-10-17 12:00:00;10,62;acima
+EF08;pH;2024-10-17 13:00:00;10,67;acima
+EF08;pH;2024-10-17 14:00:00;10,74;acima
+EF08;pH;2024-10-17 15:00:00;10,76;acima
+EF08;pH;2024-10-17 16:00:00;10,76;acima
+EF08;pH;2024-10-17 17:00:00;10,72;acima
+EF08;pH;2024-10-17 18:00:00;10,66;acima
+EF08;pH;2024-10-17 19:00:00;10,58;acima
+EF08;pH;2024-10-17 20:00:00;10,53;acima
+EF08;pH;2024-10-18 11:00:00;10,56;acima
+EF08;pH;2024-10-18 12:00:00;10,64;acima
+EF08;pH;2024-10-18 13:00:00;10,65;acima
+EF08;pH;2024-10-18 14:00:00;10,66;acima
+EF08;pH;2024-10-18 15:00:00;10,64;acima
+EF08;pH;2024-10-18 16:00:00;10,6;acima
+EF08;pH;2024-10-18 17:00:00;10,59;acima
+EF08;pH;2024-10-18 18:00:00;10,57;acima
+EF08;pH;2024-10-18 19:00:00;10,54;acima
+EF08;pH;2024-10-18 20:00:00;10,52;acima
+EF08;pH;2024-11-01 16:00:00;10,58;acima
+EF08;pH;2024-11-01 17:00:00;10,6;acima
+EF08;pH;2024-11-01 18:00:00;10,59;acima
+EF08;pH;2024-11-01 19:00:00;10,58;acima
+EF08;pH;2024-11-01 20:00:00;10,53;acima
+EF08;pH;2025-02-23 14:00:00;11,01;acima
+EF08;pH;2025-02-23 15:00:00;11,44;acima
+EF08;pH;2025-02-23 16:00:00;11,36;acima
+EF08;pH;2025-02-23 17:00:00;11,16;acima
+EF08;pH;2025-02-23 18:00:00;11,07;acima
+EF08;pH;2025-02-23 19:00:00;10,76;acima
+EF08;pH;2025-02-28 13:00:00;10,56;acima
+EF08;pH;2025-02-28 14:00:00;10,76;acima
+EF08;pH;2025-02-28 15:00:00;10,8;acima
+EF08;pH;2025-02-28 16:00:00;10,78;acima
+EF08;pH;2025-02-28 17:00:00;10,74;acima
+EF08;pH;2025-02-28 18:00:00;10,74;acima
+EF08;pH;2025-02-28 19:00:00;10,73;acima
+EF08;pH;2025-12-26 13:00:00;10,52;acima
+EF08;pH;2025-12-26 14:00:00;10,55;acima
+EF08;pH;2025-12-26 15:00:00;10,59;acima
+EF08;pH;2025-12-26 16:00:00;10,61;acima
+EF08;pH;2025-12-26 17:00:00;10,6;acima
+EF08;pH;2025-12-26 18:00:00;10,58;acima
+EF08;pH;2025-12-29 14:00:00;10,53;acima
+EF08;pH;2025-12-29 17:00:00;10,54;acima
+EF08;pH;2025-12-29 18:00:00;10,56;acima
+EF08;pH;2025-12-29 19:00:00;10,56;acima
+EF08;pH;2025-12-29 20:00:00;10,56;acima
+EF08;pH;2025-12-29 21:00:00;10,54;acima
+EF08;pH;2025-12-29 22:00:00;10,52;acima
+EF08;Turbidez;2017-04-16 18:00:00;1033,33;acima
+EF08;Turbidez;2026-05-26 23:00:00;-0,01;abaixo
+EF08;Turbidez;2026-05-27 00:00:00;-0,04;abaixo
+EF08;Turbidez;2026-05-27 01:00:00;-0,07;abaixo
