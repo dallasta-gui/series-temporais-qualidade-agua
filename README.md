@@ -74,8 +74,8 @@ DeepAR e XGBoost (AutoGluon-TimeSeries), Prophet e SARIMA são treinados em cada
 Requer Python 3.10 ou superior.
 
 ```bash
-git clone <url-do-repositorio>
-cd <pasta-do-repositorio>
+git clone https://github.com/dallasta-gui/series-temporais-qualidade-agua.git
+cd series-temporais-qualidade-agua
 pip install -r requirements.txt
 jupyter notebook notebooks/
 ```
@@ -85,8 +85,8 @@ Execute os notebooks em ordem (01 → 04): cada um lê os arquivos gerados pelo 
 No Google Colab, clone o repositório e mude para a pasta dele antes de abrir os notebooks:
 
 ```python
-!git clone <url-do-repositorio>
-%cd <pasta-do-repositorio>
+!git clone https://github.com/dallasta-gui/series-temporais-qualidade-agua.git
+%cd series-temporais-qualidade-agua
 !pip install -q prophet autogluon.timeseries
 ```
 
