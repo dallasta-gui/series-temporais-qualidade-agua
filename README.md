@@ -108,3 +108,9 @@ Os CSVs usam `;` como separador e vírgula decimal, como os arquivos da CETESB. 
 - As séries preenchidas são geradas sobre o período completo, então STL, Prophet e a hierarquia usam informação do período de teste ao preencher falhas do treino (vazamento indireto). Os valores imputados nunca são usados como verdade, e o efeito atinge todos os conjuntos, exceto o Baseline I.
 - O SARIMA é ajustado só nos últimos 60 dias do treino, por custo computacional.
 - Os testes por variável têm n = 6 estações e, portanto, pouco poder estatístico.
+
+## Declaração de uso de IA generativa
+
+Foi utilizada uma ferramenta de inteligência artificial generativa (Claude Code, da Anthropic, com o modelo Claude Opus 5.5) como apoio na organização e refatoração do código, na padronização dos nomes e textos em português e na redação desta documentação.
+
+Todas as decisões técnicas e científicas são dos autores: escolha dos dados, critérios e limiares do controle de qualidade, desenho da imputação hierárquica, estratégia de validação, modelos de previsão, métricas, testes estatísticos e interpretação dos resultados. Os autores revisaram o conteúdo produzido com apoio da ferramenta e são integralmente responsáveis por ele.
